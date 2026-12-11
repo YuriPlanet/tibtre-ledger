@@ -60,11 +60,10 @@ Generated from [`LEDGER.csv`](LEDGER.csv) - 193 grant(s), 5501 tibtre in circula
 
 ## Owed from donations
 
-Generated from [`DONATIONS.csv`](DONATIONS.csv) - 81.70 euros shared out, 0.00 paid, 81.70 still owed. A payout is made once someone is owed at least 20 euros.
+Generated from [`DONATIONS.csv`](DONATIONS.csv) - 81.70 euros shared out, 29.67 paid, 52.03 still owed. A payout is made once someone is owed at least 20 euros.
 
 | Contributor | Share (euros) | Paid (euros) | Owed (euros) | Ready to pay |
 |---|---|---|---|---|
-| zzzzzzzh321 | 29.67 | 0.00 | 29.67 | yes |
 | libi | 11.14 | 0.00 | 11.14 |  |
 | 1372704087 | 8.99 | 0.00 | 8.99 |  |
 | Krisztiaan | 6.49 | 0.00 | 6.49 |  |
@@ -100,3 +99,4 @@ Generated from [`DONATIONS.csv`](DONATIONS.csv) - 81.70 euros shared out, 0.00 p
 | VVoidV | 0.01 | 0.00 | 0.01 |  |
 | wenrui1245 | 0.01 | 0.00 | 0.01 |  |
 | wulusai2333 | 0.01 | 0.00 | 0.01 |  |
+| zzzzzzzh321 | 29.67 | 29.67 | 0.00 |  |
