@@ -60,29 +60,43 @@ Generated from [`LEDGER.csv`](LEDGER.csv) - 193 grant(s), 5501 tibtre in circula
 
 ## Owed from donations
 
-Generated from [`DONATIONS.csv`](DONATIONS.csv) - 80.00 euros shared out, 0.00 paid, 80.00 still owed. A payout is made once someone is owed at least 20 euros.
+Generated from [`DONATIONS.csv`](DONATIONS.csv) - 81.70 euros shared out, 0.00 paid, 81.70 still owed. A payout is made once someone is owed at least 20 euros.
 
 | Contributor | Share (euros) | Paid (euros) | Owed (euros) | Ready to pay |
 |---|---|---|---|---|
-| zzzzzzzh321 | 29.36 | 0.00 | 29.36 | yes |
-| libi | 10.69 | 0.00 | 10.69 |  |
-| 1372704087 | 8.82 | 0.00 | 8.82 |  |
-| Krisztiaan | 6.42 | 0.00 | 6.42 |  |
-| EncoreAlpha | 5.54 | 0.00 | 5.54 |  |
-| 996666925 | 3.40 | 0.00 | 3.40 |  |
-| DavidTanner | 2.48 | 0.00 | 2.48 |  |
-| HaoJun0823 | 2.44 | 0.00 | 2.44 |  |
-| baixiong443 | 2.06 | 0.00 | 2.06 |  |
-| CCDawn | 1.99 | 0.00 | 1.99 |  |
-| AdrianLuo-X | 1.76 | 0.00 | 1.76 |  |
-| flitting | 1.53 | 0.00 | 1.53 |  |
-| ckbk456 | 1.15 | 0.00 | 1.15 |  |
-| iamapig120 | 0.92 | 0.00 | 0.92 |  |
+| zzzzzzzh321 | 29.67 | 0.00 | 29.67 | yes |
+| libi | 11.14 | 0.00 | 11.14 |  |
+| 1372704087 | 8.99 | 0.00 | 8.99 |  |
+| Krisztiaan | 6.49 | 0.00 | 6.49 |  |
+| EncoreAlpha | 5.64 | 0.00 | 5.64 |  |
+| 996666925 | 3.45 | 0.00 | 3.45 |  |
+| HaoJun0823 | 2.55 | 0.00 | 2.55 |  |
+| DavidTanner | 2.51 | 0.00 | 2.51 |  |
+| baixiong443 | 2.08 | 0.00 | 2.08 |  |
+| CCDawn | 2.02 | 0.00 | 2.02 |  |
+| AdrianLuo-X | 1.78 | 0.00 | 1.78 |  |
+| flitting | 1.55 | 0.00 | 1.55 |  |
+| ckbk456 | 1.16 | 0.00 | 1.16 |  |
+| iamapig120 | 0.95 | 0.00 | 0.95 |  |
 | ckbk123 | 0.38 | 0.00 | 0.38 |  |
 | 1152207863 | 0.31 | 0.00 | 0.31 |  |
 | adamanteye | 0.15 | 0.00 | 0.15 |  |
 | jamesulip | 0.15 | 0.00 | 0.15 |  |
 | luckyvermeil | 0.15 | 0.00 | 0.15 |  |
-| Flactine | 0.11 | 0.00 | 0.11 |  |
+| Flactine | 0.12 | 0.00 | 0.12 |  |
 | himhp | 0.11 | 0.00 | 0.11 |  |
 | yeungtuzi | 0.08 | 0.00 | 0.08 |  |
+| spy442299 | 0.04 | 0.00 | 0.04 |  |
+| hathlife | 0.03 | 0.00 | 0.03 |  |
+| icharge | 0.03 | 0.00 | 0.03 |  |
+| jhaizhou-ops | 0.03 | 0.00 | 0.03 |  |
+| yychatgpt0521-oss | 0.03 | 0.00 | 0.03 |  |
+| ain-soph | 0.02 | 0.00 | 0.02 |  |
+| Dave-he | 0.02 | 0.00 | 0.02 |  |
+| 928274 | 0.01 | 0.00 | 0.01 |  |
+| deftdawg | 0.01 | 0.00 | 0.01 |  |
+| jarvis-jhk | 0.01 | 0.00 | 0.01 |  |
+| munument1 | 0.01 | 0.00 | 0.01 |  |
+| VVoidV | 0.01 | 0.00 | 0.01 |  |
+| wenrui1245 | 0.01 | 0.00 | 0.01 |  |
+| wulusai2333 | 0.01 | 0.00 | 0.01 |  |
