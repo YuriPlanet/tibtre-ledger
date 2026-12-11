@@ -1,41 +1,62 @@
 # Tibtre balances
 
-Generated from [`LEDGER.csv`](LEDGER.csv) - 146 grant(s), 4107.5 tibtre in circulation. Do not edit by hand; run `python tally.py`.
+Generated from [`LEDGER.csv`](LEDGER.csv) - 193 grant(s), 5501 tibtre in circulation. Do not edit by hand; run `python tally.py`.
 
 | # | Contributor | Tibtre | Work |
 |---|---|---|---|
-| 1 | hrusten | 2614 | multiplayer, code cleanup and speed, gameplay, menus and controls, graphics, tests and tools, docs, maps and terrain, sound and video, map triggers and AI scripts, research, earlier code |
-| 2 | zzzzzzzh321 | 395.5 | gameplay, map triggers and AI scripts, graphics, menus and controls, sound and video, community, legal, maps and terrain, tests and tools, code cleanup and speed, earlier code |
-| 3 | libi | 375.5 | multiplayer, gameplay, code cleanup and speed, menus and controls, maps and terrain, graphics, tests and tools, sound and video |
-| 4 | 1372704087 | 121 | gameplay, menus and controls, graphics, tests and tools, code cleanup and speed, docs, sound and video, earlier code |
-| 5 | HaoJun0823 | 95 | menus and controls, gameplay, graphics, community, legal, tests and tools, maps and terrain, sound and video |
-| 6 | EncoreAlpha | 92.5 | gameplay, graphics, menus and controls, community, legal, multiplayer, tests and tools, maps and terrain, code cleanup and speed, research, sound and video, earlier code |
+| 1 | hrusten | 3314 | multiplayer, code cleanup and speed, gameplay, menus and controls, graphics, tests and tools, docs, maps and terrain, map triggers and AI scripts, sound and video, research, earlier code |
+| 2 | libi | 575.5 | multiplayer, menus and controls, gameplay, code cleanup and speed, graphics, tests and tools, docs, maps and terrain, sound and video |
+| 3 | zzzzzzzh321 | 395.5 | gameplay, map triggers and AI scripts, graphics, menus and controls, sound and video, community, legal, maps and terrain, tests and tools, code cleanup and speed, earlier code |
+| 4 | 1372704087 | 221 | gameplay, menus and controls, graphics, code cleanup and speed, tests and tools, docs, map triggers and AI scripts, sound and video, earlier code |
+| 5 | HaoJun0823 | 143 | gameplay, menus and controls, graphics, tests and tools, community, legal, docs, maps and terrain, sound and video |
+| 6 | EncoreAlpha | 126 | gameplay, multiplayer, graphics, menus and controls, code cleanup and speed, community, legal, docs, tests and tools, maps and terrain, research, sound and video, earlier code |
 | 7 | Krisztiaan | 84 | gameplay, graphics, tests and tools, earlier code |
-| 8 | 996666925 | 48.5 | menus and controls, graphics, community, legal, gameplay, map triggers and AI scripts, code cleanup and speed, tests and tools, maps and terrain, earlier code |
-| 9 | spy442299 | 41.5 | maps and terrain, code cleanup and speed, gameplay, menus and controls, tests and tools |
-| 10 | DavidTanner | 32.5 | menus and controls, earlier code |
-| 11 | CCDawn | 30.5 | gameplay, tests and tools, graphics, menus and controls, code cleanup and speed, docs |
-| 12 | baixiong443 | 27 | gameplay, graphics, map triggers and AI scripts |
-| 13 | AdrianLuo-X | 23 | gameplay, multiplayer, legal, menus and controls, graphics, map triggers and AI scripts, tests and tools |
-| 14 | flitting | 20 | map triggers and AI scripts, gameplay, tests and tools, graphics, menus and controls |
-| 15 | icharge | 19.5 | docs, tests and tools |
-| 16 | iamapig120 | 15.5 | menus and controls, legal, sound and video, multiplayer, docs |
-| 17 | ckbk456 | 15 | gameplay, graphics, menus and controls, map triggers and AI scripts, sound and video, maps and terrain, tests and tools, code cleanup and speed |
-| 18 | yychatgpt0521-oss | 11 | graphics, gameplay, map triggers and AI scripts, code cleanup and speed, menus and controls |
-| 19 | Flactine | 8.5 | graphics, menus and controls, sound and video |
-| 20 | hathlife | 7.5 | menus and controls, multiplayer |
-| 21 | 928274 | 6 | graphics, gameplay |
-| 22 | ckbk123 | 5 | sound and video, gameplay, menus and controls, tests and tools |
-| 23 | 1152207863 | 4 | community |
-| 24 | adamanteye | 2 | menus and controls |
-| 25 | hamad-saif | 2 | gameplay, menus and controls |
-| 26 | jamesulip | 2 | menus and controls, tests and tools |
-| 27 | jarvis-jhk | 2 | menus and controls |
-| 28 | luckyvermeil | 2 | menus and controls |
-| 29 | himhp | 1.5 | multiplayer, gameplay |
-| 30 | yeungtuzi | 1.5 | map triggers and AI scripts, maps and terrain |
-| 31 | noobtech777 | 1 | gameplay |
-| 32 | VVoidV | 1 | menus and controls |
+| 8 | 996666925 | 67.5 | menus and controls, graphics, gameplay, tests and tools, community, legal, maps and terrain, code cleanup and speed, map triggers and AI scripts, earlier code |
+| 9 | spy442299 | 55 | maps and terrain, graphics, menus and controls, code cleanup and speed, gameplay, tests and tools |
+| 10 | hathlife | 43 | menus and controls, graphics, multiplayer, code cleanup and speed |
+| 11 | jhaizhou-ops | 42.5 | docs, graphics, tests and tools, menus and controls, code cleanup and speed |
+| 12 | icharge | 37 | docs, multiplayer, gameplay, sound and video, menus and controls, tests and tools |
+| 13 | CCDawn | 33.5 | gameplay, tests and tools, graphics, menus and controls, code cleanup and speed, docs |
+| 14 | DavidTanner | 32.5 | menus and controls, earlier code |
+| 15 | iamapig120 | 31.5 | menus and controls, legal, graphics, multiplayer, sound and video, map triggers and AI scripts, tests and tools, docs |
+| 16 | yychatgpt0521-oss | 31.5 | gameplay, code cleanup and speed, menus and controls, graphics, map triggers and AI scripts |
+| 17 | Dave-he | 28.5 | tests and tools, gameplay, code cleanup and speed, graphics, multiplayer, menus and controls, docs |
+| 18 | baixiong443 | 27 | gameplay, graphics, map triggers and AI scripts |
+| 19 | ain-soph | 23.5 | gameplay |
+| 20 | AdrianLuo-X | 23 | gameplay, multiplayer, legal, menus and controls, graphics, map triggers and AI scripts, tests and tools |
+| 21 | flitting | 20 | map triggers and AI scripts, gameplay, tests and tools, graphics, menus and controls |
+| 22 | jarvis-jhk | 16 | gameplay, menus and controls, graphics |
+| 23 | munument1 | 15.5 | docs |
+| 24 | ckbk456 | 15 | gameplay, graphics, menus and controls, map triggers and AI scripts, sound and video, maps and terrain, tests and tools, code cleanup and speed |
+| 25 | deftdawg | 11 | gameplay, menus and controls |
+| 26 | Flactine | 9.5 | menus and controls, graphics, sound and video |
+| 27 | VVoidV | 8.5 | gameplay, menus and controls, graphics, sound and video |
+| 28 | wulusai2333 | 8.5 | gameplay, menus and controls, graphics |
+| 29 | 928274 | 7.5 | graphics, gameplay, tests and tools |
+| 30 | wenrui1245 | 6 | gameplay |
+| 31 | ckbk123 | 5 | sound and video, gameplay, menus and controls, tests and tools |
+| 32 | yeungtuzi | 4.5 | docs, map triggers and AI scripts, menus and controls, maps and terrain |
+| 33 | 1152207863 | 4 | community |
+| 34 | Diauo | 4 | menus and controls |
+| 35 | icdada | 4 | menus and controls, gameplay, tests and tools |
+| 36 | Marukon | 4 | menus and controls |
+| 37 | adamanteye | 2 | menus and controls |
+| 38 | hamad-saif | 2 | gameplay, menus and controls |
+| 39 | hsyysy | 2 | sound and video, code cleanup and speed, menus and controls |
+| 40 | jamesulip | 2 | menus and controls, tests and tools |
+| 41 | luckyvermeil | 2 | menus and controls |
+| 42 | AIRsLight | 1.5 | code cleanup and speed |
+| 43 | himhp | 1.5 | multiplayer, gameplay |
+| 44 | ToyosatomiminoMiko | 1.5 | gameplay |
+| 45 | Fisheatingcats | 1 | gameplay |
+| 46 | leosnake2208 | 1 | maps and terrain |
+| 47 | liaowake | 1 | tests and tools |
+| 48 | noobtech777 | 1 | gameplay |
+| 49 | TC999 | 1 | graphics |
+| 50 | tyrad | 1 | graphics |
+| 51 | xmanter | 1 | gameplay |
+| 52 | zhonglijiezhao | 1 | gameplay |
+| 53 | SITUVNgcd | 0.5 | docs |
 
 ## Owed from donations
 

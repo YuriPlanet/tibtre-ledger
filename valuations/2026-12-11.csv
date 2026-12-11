@@ -1,0 +1,946 @@
+item,id,category,type,size,base,difficulty,quality,value,note
+#4108,T-C117,code,tools,L,4,1.5,1,6,Implement read-only telemetry dashboard streaming whole-map GPU rendering and mixed audio over local socket; x1.5 renderer
+#4146,T-3F83,code,interface,S,0.75,1,1,0.75,Intercept Cmd+Q on macOS during active matches to close open overlays or open the pause menu while keeping Cmd+Q quitting from menus
+#4350,T-0012,code,interface,L,4,1,1,4,Migrates Android to GameActivity and wires platform IME text input across menus; lobbies; and in-match chat
+#4436,T-EB53,code,gameplay,S,0.75,1,1,0.75,Adds opt-in periodic autosave for campaign and skirmish matches via [VERA] AutosaveMinutes=
+#4575,T-3F83,docs,docs,guide,2,1,1,2,Add a guide covering building and tuning and running and profiling VERA20k on 64-bit ARM Linux
+#4576,T-452E,code,gameplay,M,2,1.5,1,3,Add a driver policy for externally controlled computer houses covering Hard AI grants and credit drips and wallet floors and build-time scaling with save migration and network room guards; x1.5 sim internals
+#4653,T-379F,docs,docs,guide,2,1,1,2,Publish bilingual draft RFC 0001 and API specification for sandboxed Wasm extension modules
+#4663,T-83DE,code,tools,S,0.75,1,1,0.75,Update online capture harness to follow reopened room rematches and observe the first committed tactical frame
+#4664,T-379F,code,gameplay,S,0.75,1.5,1,1.125,Fix enemy rank insignia visibility and disguise checks to match Phobos rules; x1.5 RE of gamemd code
+#4738,T-379F,code,tools,S,0.75,1,1,0.75,Split performance overlay world draw timing into frame snapshot terrain and objects with translations
+#4740+#4742+#4745,T-379F,code,cleanup,M,2,1.5,1,3,Optimize huge city map tick performance by sleeping empty garrisonable buildings reusing lent frame captures and skipping base reservation clones; x1.5 sim internals
+#4744,T-83DE,code,multiplayer,S,0.75,1,1,0.75,Poll the online lobby game list every 5 seconds instead of 30 and show an error if refresh stalls
+#4746,T-83DE,code,graphics,L,4,1.5,1,6,Fix five remaining SHP depth residuals including view-panning Z seed and raw versus RLE frame seeding to match retail drawing; x1.5 renderer
+#4747,T-83DE,code,cleanup,M,2,1.5,1,3,Encapsulate house unit counters and actor count flags behind the house tracking owner across spawn capture and destruction; x1.5 sim internals
+#4748,T-83DE,code,tools,XS,0.25,1,1,0.25,Fix three failing library tests in CI without altering game code
+#4749,T-83DE,code,multiplayer,S,0.75,1,1,0.75,Re-verify the local map when an online room reopens for a rematch so players do not stall on map readiness
+#4750,T-83DE,code,cleanup,XS,0.25,1,1,0.25,Move the all-house tech-tree recheck loop for trigger 106 onto the house array owner in reverse registration order
+#4751+#4756+#4758+#4768+#4775+#4778+#4782+#4787+#4793,T-F3DD,code,cleanup,L,4,1.5,1,6,Separate match execution topology; local view identity; and admitted rule policies from hardcoded game-mode checks across scenario setup; AI; diplomacy; and outcomes; x1.5 sim internals
+#4752,T-83DE,code,tools,XS,0.25,1,1,0.25,Log replay startup refusal once per segment instead of spamming during frame-zero network waits
+#4753,T-83DE,code,cleanup,M,2,1.5,1,3,Remove ineffective passenger write token and route carrier-link updates through the passenger owner across garrison and transport callers; x1.5 sim internals
+#4757+#4777,T-83DE,code,cleanup,reverted,0,1,1,0,Remove and subsequently restore five simulation ownership write tokens (mutually reverted)
+#4759,T-83DE,code,cleanup,S,0.75,1,1,0.75,Replace duplicate playfield and view-region checks in the random map generator with calls to the shared map owners
+#4760+#4772+#4788,T-83DE,code,cleanup,S,0.75,1,1,0.75,Consolidate theater INI reads theater lookups and human-player checks behind single canonical owners
+#4761,T-83DE,code,cleanup,S,0.75,1,1,0.75,Unify duplicate Bink frame audio-slot demuxing and MIX entry indexing loops
+#4762,T-83DE,code,cleanup,XS,0.25,1,1,0.25,Remove unused game-speed cache field and redundant LAN decoder roster call
+#4763,T-83DE,code,cleanup,XS,0.25,1,1,0.25,Route bridge rim and ramp repair bounds checks through the shared map size diamond predicate
+#4764,T-83DE,code,tools,XS,0.25,1,1,0.25,Add regression test verifying low-power Ares Battery hold behavior places its House Tag crate
+#4765,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Preserve missing source house on area damage instead of defaulting to the firer so Psychedelic warheads affect allies like retail; x1.5 RE of gamemd code
+#4766,T-83DE,code,tools,XS,0.25,1,1,0.25,Bump workspace crate and lockfile versions to 0.3.7 after the v0.3.6 release
+#4767,T-83DE,code,interface,S,0.75,1,1,0.75,Sync the in-game Game Controls speed slider with the simulation speed set by other players
+#4770,T-83DE,code,gameplay,S,0.75,1,1,0.75,Validate interned house and type IDs in replay files before playback instead of panicking on malformed replays
+#4771,T-83DE,code,cleanup,XS,0.25,1,1,0.25,Unify save-load and live string interner case-folding so duplicate names consistently resolve to the earliest ID
+#4773,T-83DE,code,cleanup,S,0.75,1.5,1,1.125,Give refinery storage totals and Ares ore-store availability single canonical owners; x1.5 sim internals
+#4774,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Use the shared Ares SW.Deferment parse for UnitDelivery with a 20-frame fallback matching Ares; x1.5 RE of gamemd code
+#4776,T-83DE,code,cleanup,S,0.75,1,1,0.75,Remove overwritten rules readers and unify tiberium growth and germination flags under one owner
+#4779,T-83DE,code,gameplay,M,2,1.5,1,3,Make [Basic] FillSilos=yes fill silos unit-by-unit under Ares rules and prevent infinite loops on malformed tiberium rules; x1.5 RE of gamemd code
+#4780,T-83DE,code,cleanup,S,0.75,1,1,0.75,Replace four copies of the retail allocated-cell walk with one shared playfield cursor
+#4781+#4812+#4813,T-83DE,code,interface,reverted,0,1,1,0,Add Windows DirectX 12 options toggle and update its help text before reverting the option completely
+#4783,T-83DE,code,interface,S,0.75,1,1,0.75,Align VERA Online Create Room labels and columns with Game Options and add hover help
+#4784,T-83DE,code,tools,S,0.75,1,1,0.75,Publish and verify the release multiplayer compatibility version in latest.json with localized mismatch messages
+#4785,T-379F,code,multiplayer,S,0.75,1,1,0.75,Allow up to 120 houses in single-human offline spawn launches without a relay
+#4786,T-83DE,code,tools,XS,0.25,1,1,0.25,Register the perf feature in capability tests and cover tooltips.rs in the browser workflow
+#4789,T-83DE,code,triggers,L,4,1.5,1,6,Unify overlay registry access across all gameplay contexts so discovery-triggered actions can place crates and reduce ore; x1.5 sim internals
+#4790,T-83DE,code,interface,XS,0.25,1,1,0.25,Clarify guest sign-in in the VERA Online Play button tooltip across all 11 languages
+#4791,T-83DE,code,interface,S,0.75,1,1,0.75,Widen the Create Room Max Players slider and default Watching to Live for custom rooms
+#4792,T-83DE,docs,docs,XS,0.25,1,1,0.25,Add Rust borrowing and ownership guidelines to AGENTS.md and review checklists
+#4794,T-83DE,code,graphics,M,2,1.5,1,3,Restrict cell relighting to retail trigger and superweapon lighting events so height-changed cells do not jump early; x1.5 RE of gamemd code
+#4795,T-83DE,code,interface,S,0.75,1,1,0.75,Read active language locale and reading direction directly in the text engine so live-reloaded translations update RTL and CJK shaping immediately
+#4796,T-83DE,code,cleanup,S,0.75,1,1,0.75,Consolidate duplicate client radar availability handlers into one owner and read human-player state from the simulation
+#4797,T-83DE,code,cleanup,S,0.75,1.5,1,1.125,Route eight lifecycle deselect paths through the simulation deselect owner and guard raw selection writes; x1.5 sim internals
+#4798,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Route Ares rubble kick-out and engineer rebuild reselection through the standard select admission path; x1.5 RE of gamemd code
+#4799,T-997B,code,gameplay,M,2,1.5,1,3,Promotes the Phobos building production queue and Shift-right-click batch drain to a first-party player option under [VERA] BuildingProductionQueue=; x1.5 sim internals
+#4800,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Update cached aircraft locomotor layer after chronosphere warp and reinforcement delivery so landed aircraft can take off again; x1.5 sim internals
+#4801+#4902,T-997B,code,interface,M,2,1,1,2,Adds the Convenience Help option and Ctrl+Alt+H hotkey for detailed EVA text and friendly repair/reload countdowns while fixing duplicate building rows
+#4802,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Rebind locomotor speed type movement zone and hover flags when a script or conversion changes a unit type in place; x1.5 sim internals
+#4803,T-997B,code,interface,M,2,1,1,2,Adds the rebindable Ctrl+D smart command hotkey resolving selections into nine ordinary unit or building interaction orders in single player
+#4804+#4833,T-83DE,code,graphics,M,2,1,1,2,Detect lost graphics devices cleanly with a localized driver message instead of silent black screens or raw panics
+#4805,T-83DE,code,interface,S,0.75,1,1,0.75,Align front-end Esc menu settings in two width-aware columns with a single button footer
+#4807,T-83DE,code,graphics,M,2,1.5,1,3,Replace per-pixel shader loop for left-edge clipped building z-shapes with a precomputed lookup table to stop older GPU timeouts; x1.5 renderer
+#4808,T-83DE,code,interface,M,2,1,1,2,Add a Skirmish Setups page to save load and delete named match configurations in SkirmishSetups.ini across 11 languages
+#4809,T-83DE,code,interface,S,0.75,1,1,0.75,Reset the menu movie clock on focus and visibility changes so tabbing back in resumes at normal speed
+#4810+#4817+#4832,T-83DE,code,gameplay,L,4,1,1,4,Add offline skirmish chat via Enter or Backspace and opt-in slash cheat commands supporting credits reveal and all mobile unit types
+#4814,T-83DE,code,graphics,M,2,1.5,1,3,Fix Bink movie white-block pixel artifacts audio sync and millisecond frame deadlines to match retail playback; x1.5 RE of gamemd code
+#4815,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Allow passengers to escape Crashable= transports destroyed on the ground by matching retail airborne-only crash checks; x1.5 RE of gamemd code
+#4816,T-83DE,code,tools,XS,0.25,1,1,0.25,Fix two CI library test failures involving the cheat mode architecture guard and GPU test build
+#4818,T-83DE,code,tools,XS,0.25,1,1,0.25,Bump workspace crate and lockfile versions to 0.3.8 after the v0.3.7 release
+#4819,T-83DE,code,multiplayer,S,0.75,1.5,1,1.125,Sync the Building Production Queue option across network rooms compatibility CRC and UI setup; x1.5 netcode
+#4820,T-592B,code,cleanup,S,0.75,1.5,1,1.125,Copies the already-built ally matrix into simulation presentation snapshots instead of rebuilding it every frame; x1.5 sim internals
+#4821+#4992,T-997B,code,interface,M,2,1,1,2,Redesigns the superweapon timer overlay to group rows by launch team with relation colors and filter by SW.ShowTimer=yes
+#4822+#4823+#4824+#4825,T-F3DD,code,multiplayer,L,4,1.5,1,6,Add source-scoped House control grants with lockstep command authorization; input and radar projection; and versioned snapshot and replay persistence; x1.5 sim internals
+#4826,T-C625,code,interface,S,0.75,1,1,0.75,Add double-click type selection when Right-Click Orders is enabled using the existing screen-pass unit matching with input guard rails
+#4827,T-592B,code,cleanup,S,0.75,1.5,1,1.125,Indexes Ares techno types by uppercase ID when rules load to avoid linear scans on every trigger check; x1.5 sim internals
+#4828,T-F3DD,docs,docs,guide,2,1,1,2,Draft the English and Simplified Chinese Behavior and Rule Engine RFC proposing unit effect state and multi-scope scenario rules behind a runtime switch
+#4829,T-F3DD,code,multiplayer,M,2,1.5,1,3,Replay Skirmish; Cooperative; and authored campaign lockstep matches from deterministic blueprints with checkpoint; hash; and score verification; x1.5 sim internals
+#4830,T-379F,docs,docs,guide,2,1,1,2,Add bilingual English and Chinese menu reference documentation covering all front-end and in-match screens
+#4831,T-F3DD,code,multiplayer,M,2,1.5,1,3,Separate relay watcher connections from playing sources; version LAN room options with mismatch rejection; and retain Coop continuation across sessions; x1.5 netcode
+#4834,T-83DE,code,graphics,M,2,1,1,2,Automatically retry on the alternate Windows graphics API after a startup graphics device loss
+#4835,T-83DE,docs,docs,XS,0.25,1,1,0.25,Document rank badge ladder delivery timing and rollback behavior when joining or returning to a game room
+#4836,T-83DE,code,multiplayer,S,0.75,1,1,0.75,Allow players to delete an online account using either their username or registered email
+#4837+#4852,T-F3DD,code,multiplayer,L,4,1.5,1,6,Enable authored multiplayer campaigns with a manifest parser; per-House carry-over; headless stage checks; LAN and WOL campaign rooms; narrative sync; and stage progression; x1.5 netcode
+#4838+#4909,T-83DE,code,graphics,S,0.75,1.5,1,1.125,Ship Microsoft DXC beside Windows builds and fall back to FXC when DXC hides older Shader Model 5.1 graphics cards; x1.5 renderer
+#4839,T-83DE,code,graphics,S,0.75,1.5,1,1.125,Cap texture dimension requests at 8192 px on non-Metal shared-memory GPUs to avoid DirectX 12 device loss; x1.5 renderer
+#4840,T-83DE,docs,docs,XS,0.25,1,1,0.25,Remove the thinks-aloud paragraph from AGENTS.md
+#4841,T-83DE,code,gameplay,L,4,1,1,4,Support loading extracted client mods in offline skirmish with mod.ini declarations and custom artwork across menus and HUD
+#4842,T-83DE,code,cleanup,M,2,1,1,2,Replace panicking slice reads with checked option-returning reads across all binary asset decoders
+#4843,T-83DE,code,maps,M,2,1,1,2,Save named random map generator seeds in the Random Maps folder and restore them from the map chooser
+#4844,T-83DE,code,multiplayer,M,2,1.5,1,3,Move online lobby map uploads and downloads onto a background worker so room events keep flowing; x1.5 netcode
+#4845,T-83DE,code,multiplayer,S,0.75,1.5,1,1.125,Keep players seated in their current online room if an attempt to join another room is refused; x1.5 netcode
+#4846,T-83DE,code,multiplayer,S,0.75,1,1,0.75,Warn online lobby players when the Watch list fails to refresh while keeping prior rows visible
+#4847,T-83DE,code,multiplayer,S,0.75,1.5,1,1.125,Renew online map download deadlines as verified chunks arrive and let guests retry failed downloads in-room; x1.5 netcode
+#4848,T-83DE,code,tools,S,0.75,1,1,0.75,Fix failing Windows CI library tests across replay versioning retail-gated autoload tests and super-timer localization keys
+#4849,T-F3DD,code,gameplay,XS,0.25,1,1,0.25,Accept Subterranean as an INI spelling alias for MovementZone alongside the original retail spelling
+#4850,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Count living passive human houses during the match-completion human scan to match retail rules; x1.5 RE of gamemd code
+#4851,T-F3DD,code,gameplay,S,0.75,1.5,1,1.125,Guard Construction Yard ground clicks with retail repack checks before issuing rally or sell orders; x1.5 RE of gamemd code
+#4853+#4866,T-83DE,code,gameplay,S,0.75,1,1,0.75,Allow spawning offline skirmish cheat units at a chosen battlefield cell by clicking after entering the command
+#4860,T-83DE,code,graphics,S,0.75,1.5,1,1.125,Fall back to PALETTE.PAL for Phobos DigitalDisplay SHP digits when Palette= fails to load; x1.5 RE of gamemd code
+#4861,T-83DE,code,tools,XS,0.25,1,1,0.25,Bump workspace crate versions to 0.3.9 after the v0.3.8 release
+#4862,T-379F,code,multiplayer,M,2,1.5,1,3,Implement read-only pure watch mode so launcher spectators follow relay matches without a game seat or slowing players; x1.5 netcode
+#4863,T-83DE,code,multiplayer,S,0.75,1.5,1,1.125,Eliminate panicking slice unwraps when decoding network events and relay protocol wire fields; x1.5 netcode
+#4864,T-83DE,code,cleanup,S,0.75,1,1,0.75,Bound INI inheritance expansion and validate byte offsets in rules loading to prevent panics and memory exhaustion
+#4865,T-83DE,code,cleanup,S,0.75,1,1,0.75,Eliminate panics on malformed map random-generator language and browser-storage inputs and fix theater tile key truncation
+#4867,T-83DE,code,cleanup,M,2,1.5,1,3,Remove per-scan and per-shot heap allocations in target scans and combat support queries; x1.5 sim internals
+#4868,T-83DE,code,interface,XS,0.25,1,1,0.25,Color lobby mismatch warning messages red so players notice differing game files
+#4869,T-83DE,code,cleanup,S,0.75,1,1,0.75,Eliminate per-frame presentation and audio buffer clones by borrowing or reusing retained buffers
+#4870,T-83DE,code,multiplayer,S,0.75,1.5,1,1.125,Send missing-map notices once per map selection instead of repeating on every lobby option change; x1.5 RE of gamemd code
+#4871+#4896,T-83DE,code,interface,M,2,1,1,2,Add ZIP and folder mod package import with multi-part reordering to the Mods menu across all shipped languages
+#4872,T-83DE,code,cleanup,S,0.75,1.5,1,1.125,Eliminate per-unit heap allocations on cell arrival sight refresh movement and path requests; x1.5 sim internals
+#4873,T-83DE,code,cleanup,S,0.75,1,1,0.75,Skip duplicate houses and handle malformed art or tile animation data cleanly at match load instead of panicking
+#4874,T-83DE,code,graphics,S,0.75,1,1,0.75,Detect hung graphics startup to switch backends automatically and add [VERA] GraphicsAPI= override
+#4875,T-83DE,code,tools,XS,0.25,1,1,0.25,Log the underlying DirectX 12 device removal reason when graphics device loss closes the game
+#4876,T-83DE,code,multiplayer,M,2,1,1,2,Display room matchup team sizes map name and spectator counts with hover details in the modern lobby
+#4877,T-83DE,code,tools,XS,0.25,1,1,0.25,Log per-frame render pass and command submission counts when pass counts reach new highs
+#4878,T-83DE,code,cleanup,S,0.75,1.5,1,1.125,Borrow simulation rules and entity entries in place instead of cloning to satisfy the borrow checker; x1.5 sim internals
+#4879,T-83DE,code,cleanup,M,2,1.5,1,3,Mutate simulation state through explicit &mut references instead of interior mutability and locks; x1.5 sim internals
+#4880,T-83DE,code,graphics,S,0.75,1.5,1,1.125,Flush command buffers every 8 render passes on shared-memory GPUs to avoid driver timeouts and log early frame timings; x1.5 renderer
+#4881,T-83DE,code,interface,S,0.75,1.5,1,1.125,Keep defeat notices visible during outcome audio waits and hold the victory banner before showing the skirmish score; x1.5 RE of gamemd code
+#4882,T-83DE,code,graphics,S,0.75,1.5,1,1.125,Disable naga loop bounding on three bounded-loop shaders to reduce GPU shader overhead; x1.5 renderer
+#4883+#4887,T-83DE,code,cleanup,L,4,1,1,4,Split all 28 source files over 5000 lines into submodules and enforce the line limit with an architecture guard
+#4884+#4914,T-83DE,code,cleanup,M,2,1.5,1,3,Resolve combat weapon and debris types through interner handles instead of per-shot and per-death name lookups; x1.5 sim internals
+#4885,T-83DE,code,gameplay,M,2,1.5,1,3,Add a masked evaluator for non-finite INI doubles in x87 math so extreme values do not panic mid-match; x1.5 sim internals
+#4886,T-83DE,code,cleanup,S,0.75,1,1,0.75,Bound Bink scaled blocks and oversized allocation fields in tile string-table and sprite decoders
+#4888,T-83DE,code,cleanup,S,0.75,1.5,1,1.125,Eliminate per-team per-house and per-walk heap allocations in AI economy and superweapon ticks; x1.5 sim internals
+#4889,T-83DE,code,cleanup,S,0.75,1,1,0.75,Cap map base NodeCount reads and guard invalid RollAngle values during map and rules loading
+#4890,T-3972,code,gameplay,S,0.75,1.5,1,1.125,Move airborne jumpjet sensor detection circles on every flight cell change instead of leaving them at the factory or touchdown cell; x1.5 sim internals
+#4892+#4895,T-83DE,code,graphics,S,0.75,1.5,1,1.125,Check GPU max texture dimensions before creating tile overlay chrome shroud and z-shape atlases; x1.5 renderer
+#4893,T-83DE,code,multiplayer,S,0.75,1.5,1,1.125,Send client game modification details at sign-in so multiplayer rooms can report specific mismatches; x1.5 netcode
+#4894,T-83DE,code,cleanup,S,0.75,1.5,1,1.125,Read trigger definitions and tag event chains in place instead of cloning per check; x1.5 sim internals
+#4897,T-83DE,code,cleanup,S,0.75,1,1,0.75,Bound [Sides] lists and session Country indices and build AnimType runtime keys in a single pass
+#4898,T-83DE,code,cleanup,S,0.75,1.5,1,1.125,Walk detach sweeps by id cursor and avoid id and string copies when spawning anims and publishing path grids; x1.5 sim internals
+#4899,T-83DE,code,multiplayer,M,2,1.5,1,3,Refuse invalid peer Scatter orders malformed LAN payloads and unknown snapshot entity ids without panicking; x1.5 netcode
+#4900,T-83DE,code,cleanup,S,0.75,1,1,0.75,Borrow sidebar views lobby member lists audio clips and staged sprites instead of copying them
+#4901,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Reject unfinishable map start-position counts cleanly instead of panicking or looping endlessly; x1.5 RE of gamemd code
+#4903,T-997B,code,maps,S,0.75,1,1,0.75,Derives random-map derelict candidates dynamically from active [AI] build lists instead of a fixed building table
+#4904,T-997B,code,maps,XS,0.25,1,1,0.25,Makes the random-map Civilians slider at zero also suppress urban district foot traffic
+#4905,T-997B,code,gameplay,S,0.75,1.5,1,1.125,Enforces house build limits when starting production on an idle factory line to match retail production checks; x1.5 RE of gamemd code
+#4906,T-83DE,code,cleanup,S,0.75,1.5,1,1.125,Share pathfinding precheck routes via Arc and walk structure blocking cells in place; x1.5 sim internals
+#4907,T-83DE,code,cleanup,M,2,1.5,1,3,Replace the mutex-wrapped main simulation RNG with plain &mut SimRng ownership across callers; x1.5 sim internals
+#4908,T-83DE,code,cleanup,S,0.75,1,1,0.75,Pass Ares feature flags from asset owners instead of reading test-gated global switches
+#4910,T-83DE,code,graphics,S,0.75,1.5,1,1.125,Build sidebar chrome atlases lazily for the active side only to cut GPU memory usage; x1.5 renderer
+#4911,T-83DE,code,cleanup,M,2,1,1,2,Replace GameEntity Deref inheritance with explicit .seldom field access across the codebase
+#4912,T-83DE,code,tools,S,0.75,1,1,0.75,Add source-scan architecture guards pinning worker-pool cell access shared sim state locks and Deref usage
+#4913,T-83DE,code,cleanup,S,0.75,1,1,0.75,Replace thread-local cursor state and renderer camera RwLock with explicit returned and owned values
+#4915+#4931,T-83DE,code,cleanup,S,0.75,1.5,1,1.125,Borrow interned keys and rules strings in place and move saved sidebar parts without cloning while preserving simulation order; x1.5 sim internals
+#4916,T-83DE,code,cleanup,S,0.75,1.5,1,1.125,Look up animation type configs via versioned table handles instead of per-visit name lookups; x1.5 sim internals
+#4918,T-E773,code,interface,XS,0.25,1,1,0.25,Persist map favorites through the platform filesystem on Web so writes match reads
+#4919,T-E773,code,interface,S,0.75,1,1,0.75,Download PNG screenshots from the composed browser canvas on the screenshot hotkey for Web builds
+#4920,T-E773,code,tools,S,0.75,1,1,0.75,Retain the latest diagnostic replay segment in browser storage across reloads with download fallback and exit flush in the Web host
+#4921,T-379F,code,graphics,S,0.75,1.5,1,1.125,Add desktop OpenGL fallback when no GPU qualifies for Vulkan or DirectX 12; x1.5 renderer
+#4922+#4947,T-379F,code,multiplayer,M,2,1,1,2,Report multiplayer rules agreement in structured parts including Building Production Queue so players can identify differing files and settings
+#4923,T-379F,code,tools,S,0.75,1,1,0.75,Add CLI version flag and browser version export returning build identity JSON without requiring game assets
+#4924,T-379F,code,tools,XS,0.25,1,1,0.25,Switch the WebAssembly package workflow to manual dispatch only matching desktop build workflows
+#4925,T-379F,code,tools,XS,0.25,1,1,0.25,Fix WebAssembly build errors from conditional imports in live service and GPU modules
+#4926,T-83DE,code,tools,M,2,1,1,2,Add architecture guards and Clippy lints pinning panic sites across 79 outside-data modules and require explicit reasons on suppressed warnings
+#4927+#4943+#4945+#4946,T-83DE,code,cleanup,M,2,1.5,1,3,Validate saved interned IDs to reject damaged saves cleanly plus refuse missing RMG cliffs and closed LAN visits without panicking and update affected tests; x1.5 sim internals
+#4928,T-997B,code,gameplay,L,4,1.5,1,6,Adds original Red Alert 2 mode behind -ra2 covering base archives and palettes plus Boot Camp campaign UI and RA2 garrison; mind-control; Armory; and Hospital rules; x1.5 RE of gamemd code
+#4930+#4941,T-83DE,code,cleanup,L,4,1.5,1,6,Refactor FrameEffects and client boundaries from shared RefCell owners to reborrowed mutable references across the simulation frame; x1.5 sim internals
+#4932+#4942,T-83DE,code,cleanup,M,2,1,1,2,Store rules sound names in a RuleSet table so sound events carry compact Copy IDs instead of heap-allocated strings
+#4934+#4948,T-83DE,code,cleanup,M,2,1.5,1,3,Bound INI and rules loop counts above retail maximums and validate saved team state plus peer and relay packet reads; x1.5 sim internals
+#4935,T-83DE,code,cleanup,M,2,1.5,1,3,Inline the simulation RNG table and remove per-event allocations in vision team script and animation hot paths; x1.5 sim internals
+#4937+#4940,T-83DE,code,graphics,S,0.75,1,1,0.75,Allocate the performance panel depth texture only when shown and drop shell and main menu chrome atlases during active matches
+#4938+#4944,T-83DE,code,graphics,S,0.75,1,1,0.75,Support GraphicsAPI=opengl in VERA.INI and skip failed APIs during startup fallback while showing a localized notice box
+#4939,T-83DE,code,cleanup,S,0.75,1,1,0.75,Replace three locked or static client flags with plain fields and document ownership reasons on remaining shared client state
+#4949,T-EBB5,code,graphics,S,0.75,1,1,0.75,Fix debug skirmish aborts on first draw and box selection by capturing infantry cell data and sorting display order before detaching the presentation snapshot
+#4950+#4970,T-83DE,code,interface,M,2,1,1,2,Add Quick team setup and Bulk seat actions dropdown menus to Skirmish and multiplayer game rooms with localized labels
+#4951,T-83DE,code,graphics,M,2,1.5,1,3,Pack per-frame draw pieces into two flat buffers with spans instead of allocating a vector per drawn object; x1.5 renderer
+#4952+#4953+#4959,T-83DE,code,interface,M,2,1,1,2,Give the online lobby games list the full page height with hover status details and move chat and players to a dedicated page
+#4954+#4955,T-83DE,code,tools,XS,0.25,1,1,0.25,Bump workspace crate and lockfile versions after v0.3.9 to 0.4.0 for the next release cycle
+#4956,T-83DE,code,tools,XS,0.25,1,1,0.25,Allow two previously merged maintainer AGENTS.md commits in the PR guard script
+#4957,T-83DE,docs,docs,XS,0.25,1,1,0.25,List the VERA20K organization admins under Contributing in README.md
+#4958,T-83DE,code,graphics,S,0.75,1.5,1,1.125,Prefer DirectX 12 when Vulkan first enumerates an Intel GPU to avoid Intel Vulkan driver startup hangs; x1.5 renderer
+#4960+#4962+#4969,T-83DE,code,interface,S,0.75,1,1,0.75,Add a Graphics API selector to Windows Display options and tidy Display row grouping plus in-place Keyboard page opening
+#4961,T-379F,code,multiplayer,S,0.75,1.5,1,1.125,Slow the relay clock when a player stays persistently behind even with quick simulation ticks; x1.5 netcode
+#4963,T-83DE,code,interface,S,0.75,1,1,0.75,Move player badges into the left margin ahead of names in the online game room
+#4964,T-83DE,code,interface,S,0.75,1,1,0.75,Blend member colors for multiplayer room team headers when no single color family holds a majority
+#4965+#4975,T-83DE,code,interface,M,2,1,1,2,Add a second Game Options page in multiplayer rooms exposing Tech Level Bases Fog of War Multi-Engineer and Harvester Truce
+#4966,T-83DE,code,interface,S,0.75,1,1,0.75,Add room search plus Hide full and Hide locked filters and Join Any Game to the online lobby
+#4967,T-83DE,code,interface,S,0.75,1,1,0.75,Remove unreadable font downscaling in shell text rendering to truncate cleanly like retail and shorten localized status help
+#4968,T-379F,code,cleanup,S,0.75,1.5,1,1.125,Expand simulation ally matrix rows to support over 64 houses without falling back to slow map lookups; x1.5 sim internals
+#4971,T-83DE,code,interface,S,0.75,1,1,0.75,Arrange multiplayer room team groups in two columns on 16:9 or wider windows with pinned column headers
+#4972,T-EBB5,code,interface,S,0.75,1,1,0.75,Restore sidebar Menu and Diplomacy dialog buttons after loading a saved skirmish from the main menu
+#4973+#5108,T-379F,code,interface,XL,8,1,1,8,Extract standalone vera20k-gui retained UI crate and migrate all out-of-game menus front-end shell and in-match HUD onto one input router and painter
+#4976,T-379F,code,cleanup,S,0.75,1.5,1,1.125,Eliminate redundant bridge and movement checks in pathfinding base-zone rebuilds; x1.5 sim internals
+#4977+#4978,T-83DE,code,maps,M,2,1,1,2,Discover .map and .mpr files in the Maps folder and load classic RA2 folder mod rules and loose or MIX multiplayer maps
+#4979,T-83DE,code,maps,M,2,1,1,2,Default new map exports downloads and room transfers to .map with SHA-256 deduplication and legacy .yrm wire compatibility
+#4980,T-83DE,code,gameplay,M,2,1.5,1,3,Fix train rail pathfinding step extension occupied-track handling and linked-car speed and stop propagation; x1.5 sim internals
+#4981,T-83DE,code,gameplay,L,4,1.5,1,6,Implement map tunnel routing entry transit exit clearance and underground visual hiding for ground units infantry and linked trains; x1.5 sim internals
+#4982,T-83DE,code,graphics,S,0.75,1,1,0.75,Add a High refresh rate in battle Display option and frame-pace redraws up to monitor refresh with fallback under load
+#4983+#4994+#5160+#5308,T-379F,code,multiplayer,L,4,1.5,1,6,Implement and tune continuous whole-rate relay pacing across protocol client and replay tests to prevent slow PCs from stalling behind; x1.5 netcode
+#4984,T-83DE,code,graphics,S,0.75,1.5,1,1.125,Hide building sprites for InvisibleInGame=yes structures even when player-owned while keeping terrain lighting; x1.5 RE of gamemd code
+#4985,T-83DE,code,graphics,S,0.75,1.5,1,1.125,Disable wgpu indirect-call validation and tolerate GPU timer shader failure to fix Intel Iris Pro Mac startup; x1.5 renderer
+#4986,T-83DE,code,tools,S,0.75,1,1,0.75,Update five test fixtures and guard pins across jumpjet maps lobby buttons sidebar squeeze and architecture checks
+#4988,T-83DE,code,tools,XS,0.25,1,1,0.25,Ignore the timing-flaky continuous pacing relay test pending investigation
+#4989,T-83DE,code,tools,XS,0.25,1,1,0.25,Share and apply the loopback settle helper in the campaign stage relay test to fix macOS UDP timing flakiness
+#4990,T-83DE,code,interface,M,2,1,1,2,Add the VERA Online welcome dialog with live player count polling and one-click guest play preserving remembered accounts
+#4991,T-83DE,code,tools,XS,0.25,1,1,0.25,Bump workspace crate and lockfile versions to 0.4.1 after the v0.4.0 release
+#4993,T-997B,code,interface,S,0.75,1,1,0.75,Expands the skirmish Team dropdown from 4 to 15 teams and widens scrolling team lists so option captions stay visible
+#4995,T-997B,code,sound,S,0.75,1,1,0.75,Adds optional player-supplied WAV and AUD in-match background music from a musics folder controlled by music.ini
+#4996,T-E773,code,interface,S,0.75,1,1,0.75,Keep the LAN lobby visible behind the Create Game modal picker with matching shell scaling and outside-click blocking
+#4998,T-E773,code,interface,S,0.75,1,1,0.75,Apply the compact cursor scale on visible modern online lobbies and rooms while restoring fitted cursor scaling on foreground Options pages
+#4999+#5186,T-E773,code,interface,M,2,1,1,2,Group launcher settings into categorized pages in the retained GUI and polish Options navigation and Keyboard transitions
+#5000,T-83DE,code,tools,S,0.75,1,1,0.75,Allow VERA_WEB_ORIGIN in the browser gateway to accept a comma-separated list of HTTPS origins for CORS and WebSockets
+#5001,T-C3BF,code,gameplay,L,4,1.5,1,6,Make Observer House spectating work in offline skirmish and classic network games by revealing the map and radar while keeping AI opponents fighting and fixing observer tooltips and airborne unit picking; x1.5 sim internals
+#5002,T-BDA4,code,gameplay,L,4,1.5,1,6,Keep high bridge decks level over uneven terrain across map loading; simulation height queries and presentation rendering; x1.5 sim internals
+#5004,T-83DE,code,tools,XS,0.25,1,1,0.25,Tag the custom music tests with the audio test group cfg attribute
+#5005+#5021,T-EBB5,code,gameplay,L,4,1,1,4,Add older-save conversion and loading from v0.3.8 onward with backup creation; Load Game UI; rules validation and compatibility fixture tests
+#5006+#5007+#5200,T-C117,code,gameplay,M,2,1.5,1,3,Use 64-bit squared lepton distances on oversized maps across miner and combat kernels while keeping retail 32-bit wrap on standard maps; x1.5 sim internals
+#5008,T-83DE,code,tools,S,0.75,1,1,0.75,Run save-load tests on an 8 MiB stack to prevent debug-build stack overflows on Apple Silicon
+#5009,T-EBB5,code,sound,XS,0.25,1,1,0.25,Prevent Windows exit panics when audio sinks drop after stderr closes
+#5010,T-83DE,code,multiplayer,S,0.75,1.5,1,1.125,Cap LAN lobby game and player observation tables globally and per IPv4 address to prevent table flooding; x1.5 netcode
+#5011,T-83DE,code,graphics,L,4,1.5,1,6,Render Ares SHP vehicles with multi-facing water and change-type sprites plus Moving Alpha Lights and unlimbo glows; x1.5 renderer
+#5012,T-83DE,docs,docs,XS,0.25,1,1,0.25,Document the lobby account rename endpoint and 30-day old-name hold with localized sign-in error text
+#5013,T-83DE,code,multiplayer,S,0.75,1.5,1,1.125,Answer resent or late watcher Leave packets with matching LEAVE_ACKs at the relay so games avoid 60-second resend stalls; x1.5 netcode
+#5014,T-83DE,code,tools,S,0.75,1,1,0.75,Add shared JSON test fixtures pinning lobby start rejection messages and account validation rules
+#5015,T-83DE,code,cleanup,S,0.75,1,1,0.75,Replace mod-specific type names in test fixtures and docs with neutral placeholders
+#5016,T-83DE,code,multiplayer,S,0.75,1.5,1,1.125,Consolidate relay hop last-heard timestamps onto one monotonic clock and unify Leave limits; x1.5 netcode
+#5017,T-83DE,code,multiplayer,S,0.75,1.5,1,1.125,Skip relay keepalive PINGs while a hop actively trades traffic both ways; x1.5 netcode
+#5018,T-83DE,code,tools,XS,0.25,1,1,0.25,Fix two failing Python tool tests for Windows signing metadata and core crate features
+#5019,T-83DE,code,multiplayer,M,2,1.5,1,3,Track campaign stage control batches by their own ACKed sequences instead of waiting for the full global queue to drain; x1.5 netcode
+#5020,T-83DE,code,multiplayer,S,0.75,1.5,1,1.125,Display in-match chat under the sender's admitted roster name and colour instead of the truncated packet name; x1.5 netcode
+#5022,T-83DE,code,multiplayer,S,0.75,1,1,0.75,Route LAN guest choice updates through the shared room setup owner so room bans apply in LAN matches
+#5023,T-83DE,code,multiplayer,S,0.75,1,1,0.75,Store the lobby campaign_rooms capability flag on the visit state so reopened campaign rooms keep it
+#5024,T-83DE,code,multiplayer,S,0.75,1,1,0.75,Time the lapsed relay pass reconnect notice from local grant receipt instead of comparing server expiry to the PC clock
+#5025+#5027,T-83DE,code,cleanup,S,0.75,1,1,0.75,Remove guessed numbered mod file discovery so custom rules filenames are declared in mod.ini while reverting mod-specific refusal
+#5026,T-83DE,code,multiplayer,S,0.75,1,1,0.75,Unify the agreed INI root list across rules digests and Quick Match original-game checks
+#5028,T-83DE,code,multiplayer,S,0.75,1,1,0.75,Decide network match personal Options switches in one shared session method across loading and start agreement
+#5029,T-83DE,code,multiplayer,S,0.75,1.5,1,1.125,Consolidate relay client ordering certificate validation into one admission rule and keep per-match ordering across renewals; x1.5 netcode
+#5030,T-83DE,code,cleanup,S,0.75,1.5,1,1.125,Move relay pace lag judgment into one shared relay-protocol owner read by both the game and pace replays; x1.5 netcode
+#5031,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Parse Pip= and OccupyPip= using Ares rules when Ares mode is active; x1.5 RE of gamemd code
+#5032,T-83DE,code,interface,S,0.75,1.5,1,1.125,Draw Ares radial range indicator rings for selected non-building units with HasRadialIndicator=yes; x1.5 RE of gamemd code
+#5033,T-83DE,code,multiplayer,M,2,1,1,2,Load retail theater INI and terrain tiles in unmodded network matches even when extra tile packs are present locally
+#5034,T-83DE,code,graphics,S,0.75,1.5,1,1.125,Apply Ares AlternateTheaterArt=yes image lookups when the art INI defines a matching theater section; x1.5 RE of gamemd code
+#5035,T-83DE,research,research,fact,1,1.5,1,1.5,Verify retail StartInMultiplayer.WithConst starting yard opening behavior and update the scenario bootstrap test and docs; x1.5 RE of gamemd code
+#5036,T-83DE,docs,docs,XS,0.25,1,1,0.25,Update Ares hook docs to mark WaterImage= parsing and rendering as ported
+#5037,T-997B,code,interface,S,0.75,1,1,0.75,Adds 1-based seat numbers colored by occupied or empty state beside each row in the skirmish player roster
+#5038,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Allow Ares EMP pulses to deactivate units using the Tunnel mover; x1.5 RE of gamemd code
+#5039,T-997B,docs,docs,translation,2.03,1,1,2.03,Adapts the README and 1240-line UI language pack into Traditional Chinese zh-TW (~1350 equivalent source words) with switcher links
+#5040,T-CE4D,code,gameplay,XS,0.25,1,1,0.25,Accept the NPatch Extended DisableAIParallelProduction key as a fallback for DisableParallelAIQueues with tests and documentation
+#5041,T-83DE,code,tools,S,0.75,1,1,0.75,Pin relay link and downlink wire-reader panic sites in the outside-data architecture guard
+#5042,T-83DE,code,tools,XS,0.25,1,1,0.25,Run the relay crate tests in the services pull-request workflow
+#5043,T-83DE,docs,docs,XS,0.25,1,1,0.25,Correct the relay bandwidth-compaction spec on unauthenticated 4-byte tag rate limits and logging
+#5044,T-83DE,docs,docs,S,0.75,1,1,0.75,Update networking and menu docs to reflect guest sign-in and 5-second room list polling
+#5045,T-83DE,code,multiplayer,XS,0.25,1,1,0.25,Name the marked relay federation link magic constant and assert link version separation at compile time
+#5046,T-83DE,code,multiplayer,S,0.75,1.5,1,1.125,Reject retail reserved roster sentinel names during LAN room join checks; x1.5 RE of gamemd code
+#5047,T-83DE,code,cleanup,M,2,1,1,2,Move shared alignment and zoom geometry structs from render into ui to fix failing layer-dependency guards
+#5048,T-83DE,code,multiplayer,M,2,1,1,2,Compare the Ares setting and file names in network agreement only where they affect match simulation
+#5052+#5106,T-E773,code,interface,S,0.75,1,1,0.75,Widen front-end right-panel headings and standard column buttons to a shared 114 px caption fit
+#5053,T-E773,code,interface,S,0.75,1,1,0.75,Apply and save settings immediately on the modern online lobby Options page and reorganize audio and translation controls
+#5056,T-83DE,code,gameplay,M,2,1.5,1,3,Port Ares AllowParallelAIQueues=no serial AI production per factory category; x1.5 RE of gamemd code
+#5057,T-83DE,code,tools,XS,0.25,1,1,0.25,Run the prerequisite-loss snapshot replay test on a larger stack to stop libtest stack overflow
+#5058,T-83DE,code,tools,XS,0.25,1,1,0.25,Update the draw record size ceiling and font fill test so client tests pass on main
+#5059,T-83DE,code,cleanup,S,0.75,1,1,0.75,Share one event body-length table in sim command definitions across packet serialization and target records
+#5060,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Port healer infantry self-click Area Guard behavior and Ares NoSelfGuardArea=yes; x1.5 RE of gamemd code
+#5061,T-83DE,code,cleanup,XS,0.25,1,1,0.25,Centralize relay link acknowledgement intervals and default RTT constants into one owner
+#5062,T-83DE,docs,docs,XS,0.25,1,1,0.25,Document that automatic team balancing shipped in 0.3.2 and clarify lobby rollback visit state
+#5063,T-83DE,docs,docs,XS,0.25,1,1,0.25,Update Ares building hook docs to record tunnel self-click unload parity
+#5064,T-83DE,code,interface,XS,0.25,1,1,0.25,Translate the two new online Options page headings into nine shipped languages
+#5065,T-83DE,code,cleanup,S,0.75,1,1,0.75,Build the room agreement JSON body once and share one fake lobby helper across live service tests
+#5066,T-83DE,code,tools,S,0.75,1,1,0.75,Add unit tests for fixed high-bridge deck cell entries and document level bridge decks
+#5067,T-83DE,code,cleanup,S,0.75,1,1,0.75,Remove unreachable LAN setup branches along with their unused localization strings and doc lines
+#5068,T-83DE,code,gameplay,M,2,1.5,1,3,Port landed moving aircraft spin-and-stop behavior when deactivated by Ares EMP; x1.5 RE of gamemd code
+#5069,T-E773,code,interface,S,0.75,1,1,0.75,Scale the modern online room pre-match connection check popup and hit regions to match the fitted room layout
+#5070+#5072,T-83DE,code,gameplay,M,2,1,1,2,Ship RA2 Mode in every desktop build with an Options checkbox and aligned Game Options layout
+#5071+#5076,T-83DE,code,multiplayer,M,2,1.5,1,3,Certify simulation-read picture and model file properties at network match start and report conflicting local files on refusal; x1.5 netcode
+#5073,T-83DE,code,cleanup,S,0.75,1,1,0.75,Split oversized init test module and fix raw INI walks and test-group assignments on main
+#5074,T-83DE,code,interface,S,0.75,1.5,1,1.125,Port Ares EMP-deactivated deployer NoDeploy cursor and self-click precedence; x1.5 RE of gamemd code
+#5075,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Apply retail ground-plus-four railing height during high-bridge mouse picking; x1.5 RE of gamemd code
+#5077,T-83DE,code,gameplay,M,2,1.5,1,3,Port retail healer infantry cursor actions and click orders across enemies damaged infantry and allies; x1.5 RE of gamemd code
+#5078,T-83DE,code,interface,S,0.75,1.5,1,1.125,Evaluate Ares deactivated and EMP head actions before Shift-click ToggleSelect; x1.5 RE of gamemd code
+#5079,T-83DE,code,multiplayer,S,0.75,1,1,0.75,Load retail AI INI rules in unmodded human-only network matches regardless of local aimd.ini edits
+#5080+#5139,T-C117,code,gameplay,L,4,1.5,1,6,Add Kratos Auto On Off launch and mod switches with standing and crawling infantry firing offsets plus save compatibility; x1.5 RE of gamemd code
+#5081,T-379F,code,graphics,S,0.75,1,1,0.75,Fix text layout panic when shaping lines with leading trailing or consecutive tabs
+#5084,T-83DE,code,tools,XS,0.25,1,1,0.25,Bump workspace and package versions to 0.4.2 following the v0.4.1 release
+#5085,T-83DE,code,multiplayer,S,0.75,1,1,0.75,Exclude client-only font movie string-table and screen-image files from mod pre-match rules digests
+#5086,T-83DE,code,interface,S,0.75,1,1,0.75,Render a dark macOS window title bar featuring the VERA20K emblem and logo
+#5087,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Preserve map crates when loading a saved game in Ares mode; x1.5 RE of gamemd code
+#5088,T-83DE,research,research,fact,1,1,1,1,Document disposition and parity reasons for 32 Ares plumbing hooks and deactivated click behavior
+#5089,T-83DE,code,interface,S,0.75,1.5,1,1.125,Allow starting skirmish matches without opposing teams when Ares mode is active; x1.5 RE of gamemd code
+#5090,T-83DE,code,gameplay,M,2,1.5,1,3,Port retail power-toggle targeting mode and the Ares TogglePower hotkey command; x1.5 RE of gamemd code
+#5091,T-83DE,code,interface,S,0.75,1.5,1,1.125,Port Ares NOSTR: inline string labels and document remaining CSF loader hook dispositions; x1.5 RE of gamemd code
+#5092,T-83DE,code,interface,S,0.75,1.5,1,1.125,Port Ares bottom-left release note and FPS counter battlefield lines with the FPSCounter hotkey; x1.5 RE of gamemd code
+#5093,T-997B,code,gameplay,S,0.75,1.5,1,1.125,Enforces retail repair target checks and uncontrollable slave or trench order gates inside the simulation command receiver; x1.5 RE of gamemd code
+#5094,T-83DE,code,graphics,S,0.75,1.5,1,1.125,Hide the harvester ore-gather overlay while disabled by EMP in Ares games; x1.5 RE of gamemd code
+#5095,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Allow Crazy Ivan in Ares games to enter an allied Grinder for recycling unless force-fire is held; x1.5 RE of gamemd code
+#5096,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Match original healer cursor and order behavior for non-healing weapons Alt-over-trees and shrouded cells; x1.5 RE of gamemd code
+#5097,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Require a powered factory before ready buildings can be placed or selected in Ares games; x1.5 RE of gamemd code
+#5098,T-83DE,docs,docs,XS,0.25,1,1,0.25,Correct the Ares hook tracking docs for the gap toggle behavior and remove an obsolete residual entry
+#5099,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Start an Ares building upgrade cash-production timer immediately when placed instead of waiting one full delay; x1.5 RE of gamemd code
+#5100,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Read a map house Degrades= setting as a nullable override over its country rule in Ares games; x1.5 RE of gamemd code
+#5101,T-83DE,code,interface,XS,0.25,1,1,0.25,Swap the macOS title bar logo PNGs to the blue VERA20K emblem at 1x and 2x
+#5102,T-83DE,code,gameplay,M,2,1.5,1,3,Add the Tiberian Sun Type=IonCannon superweapon with INI loading cursor EVA cues AI firing and tests; x1.5 RE of gamemd code
+#5104,T-592B,code,gameplay,XS,0.25,1.5,1,0.375,Assigns the paradrop targeting cursor action to Ares ParaDrop and AmerParaDrop support powers so clicks select a drop zone; x1.5 RE of gamemd code
+#5105,T-0012,code,interface,XS,0.25,1,1,0.25,Fixes the VERA Online login page heading so the full title reveals instead of truncating
+#5110,T-83DE,code,gameplay,L,4,1.5,1,6,Port Firestorm breakable cracking and regrowing ice mechanics for snow theaters that supply ice tiles; x1.5 RE of gamemd code
+#5111,T-83DE,code,gameplay,M,2,1.5,1,3,Match Firestorm terrain deformation corner-sinking rules and meteor crater denting; x1.5 RE of gamemd code
+#5112,T-83DE,code,gameplay,M,2,1.5,1,3,Port Firestorm limpet mines with LimpetFactor= slowdown shared sight removal on heal or depot repair and tests; x1.5 RE of gamemd code
+#5113,T-83DE,code,sound,S,0.75,1.5,1,1.125,Play BounceSound= and ExpireSound= on bouncing debris animations and voxel debris over solid ground or bridges; x1.5 RE of gamemd code
+#5115,T-57FD,code,tools,S,0.75,1,1,0.75,Updates build cache receipts to record lock-holding checkouts so cached executables and objects are reclaimed once those checkouts unlock
+#5116,T-57FD,code,tools,XS,0.25,1,1,0.25,Reaps deferred child test processes in one pass at the end of a cargo_run execution
+#5117,T-57FD,code,tools,M,2,1,1,2,Adds nine stock Yuri's Revenge end-to-end parity checks with a runner and fixtures covering menus gameplay MCV deploy and save-load
+#5118,T-57FD,docs,docs,XS,0.25,1,1,0.25,Corrects code comments in house diplomacy explaining how remote disconnect takeover and paranoia rules apply across game modes
+#5119,T-57FD,code,multiplayer,S,0.75,1.5,1,1.125,Separates single-room retirement from periodic failed-removal retries in the relay journal so ending rooms avoids repeated retries on the clock thread; x1.5 netcode
+#5121,T-57FD,docs,docs,S,0.75,1,1,0.75,Documents the pathfinding algorithm survey alongside release profiling measurements and experiment outcomes
+#5122,T-57FD,code,cleanup,S,0.75,1,1,0.75,Computes retail-compatible SHA-1 digests in place over caller buffers to avoid copying large MIX archives and map blobs
+#5123,T-57FD,code,gameplay,S,0.75,1.5,1,1.125,Scans MIX archive indices from start to finish and keeps the first matching entry to match retail duplicate-ID resolution; x1.5 RE of gamemd code
+#5124,T-57FD,code,cleanup,S,0.75,1.5,1,1.125,Sorts and deduplicates path-batch requests in place instead of allocating a temporary map on every search pass; x1.5 sim internals
+#5125,T-57FD,code,cleanup,S,0.75,1.5,1,1.125,Precomputes the pathfinding A* heuristic square-root table from integer inputs instead of running float emulation per node; x1.5 sim internals
+#5126+#5153+#5156+#5163,T-83DE,code,maps,L,4,1,1,4,Ship the Ice Lake skirmish map and 240 original snow ice and shoreline tiles as loose Terrain files with VeraIce=yes loading across platforms
+#5127,T-997B,code,gameplay,S,0.75,1.5,1,1.125,Gates Cloning Vat entry and refund in -ra2 mode to infantry so vehicles are refused while keeping YR Grinding= intact; x1.5 sim internals
+#5128,T-57FD,code,gameplay,S,0.75,1.5,1,1.125,Excludes local presentation animations from the incremental pointer-expiry index to match full refreshes and retail listener cleanup; x1.5 sim internals
+#5129,T-57FD,code,graphics,S,0.75,1,1,0.75,Caps decoded SHP RLE frame buffers at 16 MiB and uses fallible allocation to avoid panics on malformed sprites
+#5131,T-57FD,code,interface,M,2,1,1,2,Retries primary factory rotation after temporary input locks or full command queues while preserving the in-flight guard across selection changes
+#5132+#5138,T-83DE,code,maps,M,2,1,1,2,Add the Arctic Circle 16 - Ice Passages map variant with ice crossings and install it as a loose skirmish map across platforms
+#5133,T-57FD,code,gameplay,S,0.75,1.5,1,1.125,Uses masked float-to-integer conversion for delayed building death timers so overflowing multipliers produce a zero delay matching retail behavior; x1.5 RE of gamemd code
+#5134,T-46EC,docs,docs,XS,0.25,1,1,0.25,Update the modding guide and twelve README translations to clarify the 120-player offline and 30-player network limits
+#5135,T-57FD,code,gameplay,M,2,1.5,1,3,Routes Capture Eaten and Rescue missions on aircraft through shared foot-mission handlers matching retail behavior and consolidates rescue and threat-range helpers; x1.5 sim internals
+#5137,T-57FD,code,tools,L,4,1,1,4,Adds the vera20k-play headless skirmish CLI speaking a versioned JSON Lines protocol over stdio for automated match control and observation
+#5140,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Add Kratos AAOnly projectile rule rejecting shots at non-airborne targets; x1.5 RE of gamemd code
+#5141,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Compute session simulated time from native frame count instead of host tick step so client headless and capture match; x1.5 sim internals
+#5142,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Add Kratos ShowMeTheMoney warhead rule crediting or charging the attacking house on area damage; x1.5 RE of gamemd code
+#5143,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Add Kratos NoMoneyNoTalk weapon gate requiring firing house funds with DontNeedMoney bypass; x1.5 RE of gamemd code
+#5144,T-C117,code,cleanup,S,0.75,1.5,1,1.125,Skip redundant round-trip cell attribute recalculations when a foot movement query cell differs from the marked cell; x1.5 sim internals
+#5145,T-C117,docs,docs,S,0.75,1,1,0.75,Document 30-house simulation frame profiling breakdown and failed path-batching attempts in sim-thread docs
+#5146,T-57FD,code,interface,S,0.75,1,1,0.75,Paints closed skirmish dropdowns directly from the selected caption and swatch without rebuilding popup rows each frame
+#5147,T-57FD,code,cleanup,S,0.75,1,1,0.75,Replaces repeated ruleset scans with exact-case indexed lookups during object-type projection
+#5148,T-57FD,code,multiplayer,S,0.75,1.5,1,1.125,Unifies LAN guest pick decoding and host room-row parsing through one shared reader with range validation; x1.5 netcode
+#5149,T-57FD,code,multiplayer,S,0.75,1.5,1,1.125,Renders WOL lobby seat rows matching the host's admitted seat count and enforces valid team-count bounds; x1.5 netcode
+#5150,T-57FD,code,graphics,M,2,1.5,1,3,Keeps radar and rally-line positions accurate during camera jumps between simulation ticks while deferring body-lighting work until visibility culling passes; x1.5 renderer
+#5152,T-379F,code,multiplayer,S,0.75,1,1,0.75,Allow human players in launcher spawn launches to share an explicit start position and control one house
+#5154,T-83DE,docs,docs,XS,0.25,1,1,0.25,Update comments in random map generator options to note that Civilians at 0 drops urban foot traffic
+#5155,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Add Kratos frozen status with Wreck type rule disabling targets movement and rotation; x1.5 RE of gamemd code
+#5157,T-83DE,code,cleanup,S,0.75,1.5,1,1.125,Eliminate per-tick particle allocation lists and replace string lookups for weapons alliances and purifiers with handles or IDs; x1.5 sim internals
+#5158,T-EBB5,code,interface,S,0.75,1,1,0.75,Expand random map dialog report layout so wrapped fairness text is no longer clipped vertically
+#5159,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Sell owned custom Wall=yes overlays when placing a gate over them in Ares games; x1.5 RE of gamemd code
+#5161,T-83DE,code,cleanup,S,0.75,1,1,0.75,Pass interned type and owner IDs down command production and animation spawn paths instead of cloning strings
+#5162,T-EBB5,code,interface,S,0.75,1,1,0.75,Update the random map dialog progress bar as each generation stage completes
+#5164+#5184,T-83DE,code,cleanup,M,2,1.5,1,3,Track dirty entity expiry-reference flags and apply incremental updates to the expiry listener index instead of re-reading every mutable entity; x1.5 sim internals
+#5165,T-83DE,code,cleanup,S,0.75,1.5,1,1.125,Update smoke particle children and animation frames in place in storage instead of copying out and back each tick; x1.5 sim internals
+#5166,T-83DE,code,cleanup,M,2,1.5,1,3,Index teams by slot and expired-object references so object expiry skips scanning unrelated teams; x1.5 sim internals
+#5167,T-83DE,code,cleanup,M,2,1.5,1,3,Let the simulation thread execute pooled parallel batch items via work-stealing instead of sleeping on workers; x1.5 sim internals
+#5168,T-83DE,code,cleanup,S,0.75,1.5,1,1.125,Evaluate cell-entry blocker facts lazily on demand and restrict blocker-plane logging to buildings; x1.5 sim internals
+#5169+#5175+#5178+#5179+#5181+#5182+#5218+#5221+#5222+#5223,T-83DE,code,cleanup,L,4,1,1,4,Narrow function parameters across online client match runtime presentation shell pages input and diagnostics to take specific state owners instead of AppState
+#5170,T-83DE,code,gameplay,L,4,1.5,1,6,Port Firestorm web weapons with infantry struggle and prone states BehavesLike=Web particles rendering atlas and tests; x1.5 RE of gamemd code
+#5171+#5176+#5177+#5195,T-83DE,code,cleanup,L,4,1.5,1,6,Build copy-on-write forking infrastructure across the entity store world fields and cell grids as groundwork for parallel object turns; x1.5 sim internals
+#5172,T-C117,code,gameplay,M,2,1,1,2,Replace compile-time NPatch build flags with runtime per-game rule switch triggered by NPatch INI keys
+#5173,T-83DE,code,cleanup,S,0.75,1.5,1,1.125,Skip empty fire-visit commits and targetless weapon visits early without changing simulation results; x1.5 sim internals
+#5174,T-83DE,code,tools,M,2,1,1,2,Add a 20000-unit 30-house battle scale benchmark map generator sim-bench runner client frame profiler and benchmark doc
+#5180,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Cap blocked unit way-round A* expansions and re-path budgets to prevent stalls in large traffic jams; x1.5 sim internals
+#5183,T-379F,code,gameplay,XL,8,1.5,1,12,Implement RFC 0001 phase 1 deterministic sandboxed Wasm simulation extension host with Rust SDK and example mods; x1.5 sim internals
+#5185,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Stagger patrol team target scans across their period and process due scans in parallel batches; x1.5 sim internals
+#5188,T-83DE,code,cleanup,M,2,1,1,2,Halve client main-thread frame CPU cost on the scale benchmark via parallel presentation prep and faster radar geometry
+#5189,T-997B,code,gameplay,S,0.75,1.5,1,1.125,Replaces the fixed 20-entry per-victim kill table with direct totals so matches above 20 houses do not corrupt kill and loss counts; x1.5 sim internals
+#5190,T-83DE,code,cleanup,M,2,1.5,1,3,Move purely cosmetic particle systems out of lockstep simulation into presentation objects when enabled; x1.5 sim internals
+#5191,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Run team updates on per-team turns when target-scan batching is active instead of recomputing every frame; x1.5 sim internals
+#5192,T-83DE,code,cleanup,XS,0.25,1.5,1,0.375,Prefetch upcoming entity records a few slots ahead during the live object pass; x1.5 sim internals
+#5193,T-0012,code,interface,S,0.75,1,1,0.75,Reads Android display cutouts and rounded corner radii to keep the message lane and performance overlay clear
+#5196+#5212,T-83DE,code,cleanup,S,0.75,1.5,1,1.125,Skip no-op per-frame AI visits for steady units and infantry including injured or target-holding ones by counting elapsed frames; x1.5 sim internals
+#5197,T-C117,code,interface,S,0.75,1,1,0.75,Share skirmish team choice list with label lookup so extended team slots E through O display labels instead of blanks
+#5198,T-83DE,code,cleanup,S,0.75,1.5,1,1.125,Give each object turn its own deterministic RNG stream when enabled so parallel turns avoid shared-RNG ordering dependencies; x1.5 sim internals
+#5199,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Construct and link locomotors unconditionally on unit creation to prevent panics when placing zero-speed units via reinforcements; x1.5 RE of gamemd code
+#5201+#5203,T-83DE,code,tools,S,0.75,1,1,0.75,Fix the Determinism CI workflow by setting a custom User-Agent for retail data downloads and running the Wasm job on Node 24
+#5202+#5281+#5321+#5415,T-F3DD,code,gameplay,L,4,1.5,1,6,Integrate built-in Ares 3.0p1 gameplay; superweapon; EMP; laser fence; transport; and INI fixes for Base-for-modders with Ares off alongside the V3.5 compatibility index; x1.5 RE of gamemd code
+#5204,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Keep pathfinding alive when MovementZone parses as invalid by treating it as no cell found; x1.5 sim internals
+#5205,T-C117,code,graphics,S,0.75,1.5,1,1.125,Honor Phobos ArtImageSwap global rule for unit and building SHP and VXL visual asset loading; x1.5 RE of gamemd code
+#5207+#5312+#5729+#5730,T-1D2F,code,graphics,L,4,1.5,1,6,Adds optional HD-2D art pack rendering for battlefield sprites terrain overlays voxels and sidebar with off-thread pack loading and 100% zoom support; x1.5 renderer
+#5208,T-BDA4,code,maps,S,0.75,1,1,0.75,Raise the map waypoint limit from 702 to 18278 using three-letter AAA through ZZZ labels across map loading; triggers and team scripts
+#5209,T-E773,code,interface,XS,0.25,1,1,0.25,Hide fixed emblem captions on the classic RA2 New Campaign screen while preserving Yuri's Revenge captions and hover help
+#5210,T-83DE,code,cleanup,XS,0.25,1.5,1,0.375,Cache country name lookups on RuleSet so trigger tag dispatch avoids repeated linear scans; x1.5 sim internals
+#5211+#5213,T-E773,code,triggers,S,0.75,1.5,1,1.125,Dispatch Team Leaves Map events only through active Logic tags matching retail behavior and remove the obsolete ALL02S Chapel trigger workaround; x1.5 RE of gamemd code
+#5214,T-E773,code,interface,XS,0.25,1,1,0.25,Use active Allied or Soviet faction background artwork on classic RA2 in-game save and delete prompts
+#5215,T-83DE,code,interface,S,0.75,1,1,0.75,Remove the Join Any Game button from the online lobby while restoring row layout and keeping room filters
+#5216,T-83DE,code,interface,S,0.75,1,1,0.75,Start the update check earlier at startup so the update prompt appears before the main menu slides in
+#5217,T-83DE,docs,docs,S,0.75,1,1,0.75,Document player-addable mods maps music HD art packs and language files in the English and 11 translated READMEs
+#5219,T-83DE,docs,docs,XS,0.25,1,1,0.25,Update the Kratos credit wording to Kratos Authors across six README legal and doc files
+#5220+#5324,T-0012,code,interface,M,2,1,1,2,Adds Android mod launcher shortcuts and Mods page ZIP or folder management with localized prompts and fixed dialog cursor depth
+#5224+#5228+#5229+#5230+#5231+#5234+#5238+#5240+#5241+#5243+#5247+#5248+#5249,T-83DE,code,cleanup,L,4,1,1,4,Refactor client presentation frontend input lobby and match runtime functions to borrow specific owners instead of AppState and return shell transition steps
+#5226+#5236,T-83DE,code,tools,S,0.75,1,1,0.75,Prune stale Cargo inspection records for deleted executables and reclaim abandoned host builds of non-standard profiles
+#5227,T-83DE,code,tools,S,0.75,1,1,0.75,Align core-only test feature flags with workspace Wasm extension dependencies so core tests reuse the workspace test binary
+#5232,T-83DE,code,cleanup,S,0.75,1.5,1,1.125,Return a typed pause-change value from scenario pause and resume services across triggers replay and client runtime; x1.5 sim internals
+#5235,T-83DE,docs,docs,XS,0.25,1,1,0.25,Document owner-passing rules and the simulation systems restructure in AGENTS.md
+#5237,T-592B,code,gameplay,S,0.75,1.5,1,1.125,Routes the Iron Curtain through the Ares Protect superweapon handler so SW.Animation and its Report sound play properly; x1.5 RE of gamemd code
+#5242,T-83DE,code,tools,XS,0.25,1,1,0.25,Update the superweapon cameo press test to use Type=ForceShield instead of Type=IronCurtain for the Ares custom-action check
+#5245,T-379F,code,gameplay,L,4,1.5,1,6,Add RFC 0001 phase 1 Wasm simulation control points covering combat movement AI pathfinding births and triggers; x1.5 sim internals
+#5246,T-379F,code,tools,M,2,1,1,2,Add the Control Bench integration test mod exercising nearly all phase 1 Wasm control points in a full match
+#5250+#5357,T-C117,code,gameplay,L,4,1.5,1,6,Implement queued NPExt bug-fix inventory behind NPatch data and launch switches with regression tests and docs; x1.5 RE of gamemd code
+#5251+#5253,T-379F,code,interface,L,4,1.5,1,6,Implement RFC 0001 phase 2 client UI Wasm module runtime with view-gated simulation reads Rust SDK bindings and examples; x1.5 sim internals
+#5254,T-3972,code,tools,XS,0.25,1,1,0.25,Add regression tests pinning decloaked and zero-progress CloakingSpeed visibility windows as opaque under sensor grids
+#5255,T-379F,code,cleanup,S,0.75,1,1,0.75,Give worker pool threads named identities and 8 MiB stacks to prevent stack overflow crashes in large matches
+#5256,T-456D,code,tools,S,0.75,1,1,0.75,Add a GitHub Actions workflow to build and verify and upload the Android ARM64 test APK
+#5257,T-83DE,code,tools,XS,0.25,1,1,0.25,Validate Chrono Miner unloading and credit gain across a bounded cleared-pad frame window in the retail smoke expectations
+#5258,T-83DE,code,tools,S,0.75,1,1,0.75,Update the map observation tool and expectations to read command-bar thumb activation events
+#5259,T-83DE,code,tools,S,0.75,1,1,0.75,Run Wasm extensions via Wasmtime Pulley on macOS so mods work under Apple's hardened runtime and test it in CI
+#5260,T-83DE,code,cleanup,S,0.75,1,1,0.75,Restore rules and UI layer boundaries for building power drain Android chat layout and limpet speed flags and update architecture guards
+#5261,T-83DE,code,tools,S,0.75,1,1,0.75,Add a wasmi Wasm extension backend for standalone WASI tools so the WASI determinism benchmark runs guest modules
+#5263,T-83DE,code,tools,XS,0.25,1,1,0.25,Record the bounded Wasm message indexing operations in the outside-data architecture guard
+#5264+#5266+#5271+#5273+#5278+#5280,T-83DE,code,tools,M,2,1,1,2,Add profile-guided optimization to release installer builds across Windows macOS and Linux using headless simulation training
+#5265,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Fix quick-save crash in stock matches by enforcing module projectile path checks at snapshot load and migration instead of layout walking; x1.5 sim internals
+#5267,T-83DE,code,tools,XS,0.25,1,1,0.25,Enable the Civilians slider in the urban RMG trace test fixture
+#5268,T-83DE,code,multiplayer,XS,0.25,1,1,0.25,Update sequenced relay loopback test to feed measured tick costs into continuous pacing
+#5269,T-83DE,code,interface,XS,0.25,1,1,0.25,Shorten Kratos setting help text across all 12 translations to fit the status line
+#5270,T-83DE,code,tools,XS,0.25,1,1,0.25,Normalize CRLF line endings in renderer draw-order source guards for Windows checkouts
+#5272,T-E346,code,gameplay,S,0.75,1.5,1,1.125,Stop dead aircraft from entering the airfield dock radio handshake before deferred teardown to prevent stack overflow crashes; x1.5 sim internals
+#5274,T-379F,code,tools,L,4,1,1,4,Add AssemblyScript TypeScript SDK CLI tooling 26 examples and bilingual tutorials for Wasm modules
+#5275,T-379F,docs,docs,guide,2,1,1,2,Add comprehensive English and Chinese user guides tutorials and Rust SDK reference for Wasm modules
+#5276,T-379F,docs,docs,S,0.75,1,1,0.75,Align bilingual RFC 0001 and API specification with the implemented 0.1.0 Wasm module behavior
+#5279,T-C117,code,cleanup,M,2,1.5,1,3,Sync only dirty cells to presentation copy via changed bitmap and shard house cloning across sim worker pool; x1.5 sim internals
+#5282+#5283+#5284+#5285+#5286,T-83DE,docs,docs,S,0.75,1,1,0.75,Add a Media section with featured community channels and videos plus admin credits and folder layout updates across all 12 READMEs and LEGAL.md
+#5287,T-83DE,code,tools,XS,0.25,1,1,0.25,Bump desktop core and Android crate versions to 0.4.3 for post-release development
+#5288,T-83DE,docs,docs,XS,0.25,1,1,0.25,Use admin display names and capitalize RA20K.com on the QQ badge across all 12 READMEs
+#5289+#5291,T-83DE,code,interface,M,2,1,1,2,Add gallery category filtering under Online Maps in the host map picker with localized folder names across all 12 languages
+#5290,T-83DE,code,tools,XS,0.25,1,1,0.25,Select Xcode 26.3 for macOS release builds and verify SDK 26+ linkage on packaged binaries
+#5292,T-C117,code,cleanup,S,0.75,1.5,1,1.125,Batch post-turn sleep quiet and steady checks and consolidate ground corridor entity lookups; x1.5 sim internals
+#5293+#5294,T-83DE,docs,docs,XS,0.25,1,1,0.25,Switch the Discord online-members badge to Badgen data with Shields flat PNG styling across all 12 READMEs
+#5296,T-E773,code,interface,S,0.75,1,1,0.75,Move the desktop RA2 and Yuri's Revenge edition switch to the main menu with confirmation relaunch and localization
+#5297+#5298+#5304+#5305,T-379F,code,graphics,L,4,1.5,1,6,Add RFC 0001 0.2.0 Wasm battlefield visuals including object tints kept animations door holds image overrides status templates and map markers; x1.5 renderer
+#5299,T-0012,code,interface,M,2,1,1,2,Forwards Android hardware mouse and touchpad pointer events over JNI and fixes list and trackbar touch dragging
+#5300,T-E346,code,interface,M,2,1,1,2,Add Alt+T team colours mode splitting hostile units; radar dots and superweapon timers by team
+#5301,T-0012,code,interface,S,0.75,1,1,0.75,Adds an Add Parts flow on the Mods page to merge new ZIP or folder content into an already installed mod
+#5302,T-0012,code,cleanup,XS,0.25,1,1,0.25,Fixes the Android thread wrapper to raise stacks below 8 MiB without shrinking larger requests or breaking caller stacks
+#5306,T-0012,code,interface,S,0.75,1,1,0.75,Resyncs the Android IME buffer on rejected characters and handles UTF-16 caret and non-BMP boundaries for CJK input
+#5307,T-0012,code,interface,S,0.75,1,1,0.75,Replaces OS-gated LAN chat send button branches with a shared touch-send layout capability across platforms
+#5309,T-83DE,code,gameplay,M,2,1.5,1,3,Remove the legacy native AI driver and restore retail player-event dispatch AI decisions factory timing and difficulty grants while preserving save compatibility; x1.5 sim internals
+#5310,T-BDA4,code,tools,XS,0.25,1,1,0.25,Remove the private flag from the TypeScript SDK package manifest to allow npm publishing
+#5311,T-83DE,code,triggers,S,0.75,1.5,1,1.125,Start reinforced ground units on the Guard mission immediately after placement matching retail behavior; x1.5 RE of gamemd code
+#5313,T-592B,code,cleanup,M,2,1.5,1,3,Reuses zone pathfinding queries within an approach when AI units target unreachable buildings to eliminate multi-second tick stalls; x1.5 sim internals
+#5314,T-C117,code,cleanup,S,0.75,1.5,1,1.125,Skip resting ground locomotor movement ticks for marked quiet units while preserving slope sampling and wake-up invalidation; x1.5 sim internals
+#5315,T-379F,code,multiplayer,S,0.75,1,1,0.75,Include agreed VERA.INI keys and values in multiplayer rules parts output for launcher syncing
+#5317,T-997B,code,interface,S,0.75,1.5,1,1.125,Keeps credit counters and movie playback clocks tracking the world in unfocused windows unless focus-loss pause is active; x1.5 RE of gamemd code
+#5318,T-379F,code,cleanup,XS,0.25,1,1,0.25,Read autosave clock through util::time so the browser build runs without panicking
+#5319,T-379F,code,graphics,L,4,1.5,1,6,Add high-resolution PNG/APNG picture and GLB 3D model art with single-camera continuous-zoom battlefield rendering; x1.5 renderer
+#5320,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Restore retail ore-regrowth timing in solo skirmishes while preserving faster network growth replay flags and shared campaign defaults; x1.5 RE of gamemd code
+#5322,T-83DE,code,interface,S,0.75,1,1,0.75,Remove the legacy in-match friend pager dialog and shortcut while keeping lobby paging and battlefield private messages
+#5323,T-83DE,docs,docs,XS,0.25,1,1,0.25,Drop the cross-revision simulation hash requirement for performance work in AGENTS.md
+#5325,T-0012,code,interface,S,0.75,1,1,0.75,Lets Android players export installed mods either as a shareable ZIP archive with progress or as a copied folder
+#5326+#5333,T-83DE,code,graphics,L,4,1.5,1,6,Add default-on smooth sub-tick movement interpolation for vehicles aircraft infantry ships and hovercraft with synced picking depth and shadows; x1.5 renderer
+#5327,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Fix Terror Drone release placement on blocked shores and high bridge decks when its host dies matching retail behavior; x1.5 RE of gamemd code
+#5328,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Expire temporary mind-control lines and re-enable aircraft and slave manager updates on player save load matching retail behavior; x1.5 RE of gamemd code
+#5329,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Restore retail nuclear launch siren and EVA cue order plus silent targeting cleanup after silo loss and Ares fallback handling; x1.5 RE of gamemd code
+#5330,T-83DE,code,gameplay,M,2,1.5,1,3,Unify the warp-out flag shared by Chronosphere teleports and Chrono Legionnaire attacks with save migration matching retail behavior; x1.5 RE of gamemd code
+#5331,T-83DE,docs,docs,XS,0.25,1,1,0.25,Add a Valued PRs summary line across all 12 READMEs
+#5332,T-83DE,code,tools,XS,0.25,1,1,0.25,Record the approved VERA.INI AGENTS.md exception commit in the PR review guard script
+#5334,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Fix bouncing voxel debris slope rebounds and warhead-less contact damage so War Miner tires bounce and ammo crates detonate on impact; x1.5 RE of gamemd code
+#5335,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Preserves live Psychic Dominator ripples at their position and age across save loads and scenario restarts matching retail behavior; x1.5 RE of gamemd code
+#5336,T-83DE,code,graphics,M,2,1.5,1,3,Reuses cached voxel sprites with GPU shared-depth clipping between simulation ticks to halve unit rendering CPU time; x1.5 renderer
+#5337,T-83DE,code,gameplay,M,2,1.5,1,3,Fixes encrypted MIX archive RSA block reads and packed map terrain and overlay bounds to match retail loaders while reading VeraUI sections on UTF-8 boundaries; x1.5 RE of gamemd code
+#5338,T-6BDB,code,cleanup,S,0.75,1,1,0.75,Release temporary Android JNI local references after each activity callback to stop reference-table overflow crashes and add a device regression test
+#5339,T-6BDB,code,cleanup,S,0.75,1,1,0.75,Flush the logger and exit the Android process cleanly on Exit Game to prevent a native destructor crash and add a device regression test
+#5340,T-C117,code,cleanup,S,0.75,1.5,1,1.125,Skip empty Bomb Slave and Capture manager updates on quiet entities while preserving alive-check ordering; x1.5 sim internals
+#5341,T-C117,code,cleanup,S,0.75,1.5,1,1.125,Skip infantry speed queries between walk and idle animation cadence ticks; x1.5 sim internals
+#5342+#5344,T-379F,code,graphics,M,2,1,1,2,Support WebP pictures with custom animated frame compositing and Opus audio overrides so compact art packs play online with retail clients
+#5347,T-C117,code,graphics,M,2,1.5,1,3,Parallelize minimap projection for objects independent of shared cell state while keeping serial tails ordered; x1.5 renderer
+#5348,T-E773,code,multiplayer,S,0.75,1.5,1,1.125,Keep the standalone Windows UDP gameplay relay running on recoverable socket receive errors with classification tests; x1.5 netcode
+#5349,T-83DE,code,tools,M,2,1,1,2,Adds CI workflows and verification scripts to sign and publish Android ARM64 release APKs alongside desktop installers
+#5350+#5393+#5394+#5396,T-83DE,docs,docs,S,0.75,1,1,0.75,Adds and updates the Map editors section with three community editors and logos across all twelve README translations
+#5351,T-06D9,code,gameplay,S,0.75,1.5,1,1.125,Use the winged speed default for aircraft so Black Eagles can move over shrouded water and skip unallocated map-edge cells during building navigation updates; x1.5 sim internals
+#5352,T-83DE,code,interface,S,0.75,1.5,1,1.125,Separates Red Alert 2 and Yuri's Revenge movie lists and cutscene unlocks using the retail tables while migrating legacy profiles; x1.5 RE of gamemd code
+#5353,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Projects terrain elevation when checking shroud cells for unit visibility and radar and picking inside raised Gap Generators matching retail behavior; x1.5 RE of gamemd code
+#5354,T-E773,code,graphics,S,0.75,1.5,1,1.125,Restore native shadow stencils for Hover-locomotor vehicles in classic RA2 mode regardless of warhead; x1.5 renderer
+#5356,T-83DE,docs,docs,XS,0.25,1,1,0.25,Adds a closing note beneath the release launch command across all twelve README files
+#5358+#5418,T-83DE,code,gameplay,L,4,1.5,1,6,Loads mod INI and MIX filename replacements from DLL patch tables and reads client campaign chapters and mission lists for Single Player; x1.5 RE of gamemd code
+#5359,T-379F,code,graphics,M,2,1.5,1,3,Batch Wasm HD sprite atlas decoding by memory cost and cap normal atlas pages to prevent browser heap exhaustion; x1.5 renderer
+#5360,T-379F,code,cleanup,XS,0.25,1,1,0.25,Fix VERA options profile entry array length after adding NPatch and add regression test
+#5362,T-83DE,code,tools,XS,0.25,1,1,0.25,Accepts the approved NPExt wording commit in the PR guard script
+#5363+#5364,T-83DE,code,cleanup,S,0.75,1,1,0.75,Splits sprite atlas preparation and shared theater definitions into dedicated modules and fixes minimap worker checks to pass all architecture guards for v0.4.3
+#5365,T-83DE,code,interface,XS,0.25,1,1,0.25,Shortens the NPatch and unit movement Options help text across all twelve languages to fit within the status line
+#5366,T-83DE,code,tools,S,0.75,1,1,0.75,Updates battle and save test fixtures so test houses are not prematurely eliminated by Short Game rules
+#5367,T-C117,code,cleanup,S,0.75,1.5,1,1.125,Skip Drive and Ship terrain slope sampling for walking locomotors; x1.5 sim internals
+#5369,T-83DE,code,tools,XS,0.25,1,1,0.25,Uses the C locale for ASCII capitalization in the release notes script so non-ASCII UTF-8 PR titles stay intact on macOS
+#5370,T-83DE,code,tools,XS,0.25,1,1,0.25,Bumps desktop core and Android workspace package versions to 0.4.4 for post-release development
+#5372,T-997B,code,gameplay,S,0.75,1.5,1,1.125,Rejects sell commands for Unsellable=yes buildings inside the simulation receiver rather than relying only on cursor filtering; x1.5 sim internals
+#5373,T-0012,code,graphics,L,4,1,1,4,Renders Android HD map previews offscreen in an isolated helper service and splits UI font and Wasm features to shrink the APK
+#5376+#5417,T-0012,code,interface,M,2,1,1,2,Adds Android stylus pressure gestures and side-key camera panning including drag start when pressure crosses threshold mid-stroke
+#5377,T-C413,code,interface,L,4,1,1,4,Add a Guard Zone order for ground units and aircraft and production factories and support buildings with perimeter targeting and visual zone rings and localization
+#5379+#5472,T-A403,docs,docs,translation,15.15,1,1,15.15,Translate the Korean game language pack and 481 movie subtitles (~10100 source words across UI strings and subtitle cues) plus follow-up string polish
+#5382,T-E346,code,gameplay,S,0.75,1.5,1,1.125,Add the [General] AIMassTeamPhase= INI option to phase AI team checks per seat on large mass-skirmish maps; x1.5 sim internals
+#5383,T-C117,code,cleanup,S,0.75,1.5,1,1.125,Cache object category in battle AI tail and resolve non-target weapon slots before target lookups; x1.5 sim internals
+#5384,T-EB53,code,interface,S,0.75,1,1,0.75,Enables immersive full-screen mode on Android so system bars do not cover the command bar or menu buttons
+#5385,T-379F,docs,docs,guide,2,1,1,2,Add bilingual English and Simplified Chinese modder tutorial for picture and 3D model art
+#5387,T-83DE,code,tools,XS,0.25,1,1,0.25,Registers the after-pass resting marks worker task in the shared-state architecture guard
+#5388,T-E346,code,gameplay,M,2,1.5,1,3,Add opt-in [General] LightningStormMaxConcurrent= support allowing multiple concurrent Lightning Storms with snapshot migration and tests; x1.5 sim internals
+#5389,T-83DE,docs,docs,XS,0.25,1,1,0.25,Links the unofficial homebrew Nintendo Switch port under Download and play across all twelve README files
+#5390+#5398+#5400+#5403+#5405+#5408+#5413+#5414+#5419+#5429+#5437+#5442+#5447+#5453+#5456,T-83DE,code,cleanup,XL,8,1.5,1,12,Refactors over two thousand simulation object-pass functions to take explicit state owners instead of the whole world while decoupling anim discovery radio locomotor damage tag and scatter hubs into deferred follow-ups and explicit steps guarded by a ratchet; x1.5 sim internals
+#5391,T-83DE,code,graphics,S,0.75,1.5,1,1.125,Probes storage-array shader compilation at startup and falls back safely so older Macs with Metal compiler failures can launch to the menu; x1.5 renderer
+#5392,T-83DE,code,tools,S,0.75,1,1,0.75,Evicts idle Cargo cache profiles least-recently-used first when the free-space reserve runs short
+#5395,T-C117,code,cleanup,M,2,1.5,1,3,Decompose entity teardown finalization and pending-delete dispatch behind cargo building superweapon and wave owners; x1.5 sim internals
+#5397,T-83DE,code,interface,S,0.75,1,1,0.75,Routes Android stylus hold-to-deselect events to the active pen device so releasing the pen does not re-select the unit
+#5399,T-C117,code,graphics,S,0.75,1,1,0.75,Retain factory roof art choice through active Floating Disk unload so the front door does not reopen
+#5402,T-83DE,docs,docs,XS,0.25,1,1,0.25,Replaces the README project goals list with a concise status section across all twelve languages
+#5404,T-83DE,docs,docs,S,0.75,1,1,0.75,Trims AGENTS.md by thirty percent to remove stale or duplicated instructions and clarifies build test and benchmark rules
+#5406,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Rejects Ares unit sell commands when the sell cursor rules disallow selling that unit type on a depot; x1.5 RE of gamemd code
+#5409,T-40B8,code,graphics,S,0.75,1.5,1,1.125,Capture owned electric bolt muzzle positions before lending the runtime to the simulation thread so Tesla Tank bolts do not panic or detach mid-tick; x1.5 sim internals
+#5410,T-379F,code,gameplay,M,2,1.5,1,3,Add RFC 0001 0.3.0 house production controls and live build-time modifier with save and checksum support; x1.5 sim internals
+#5411,T-379F,code,tools,S,0.75,1,1,0.75,Add house-control Wasm example mod and message tests for house production API
+#5412,T-379F,code,graphics,L,4,1.5,1,6,Stream retail archives on demand and budget GPU picture atlas pages so the browser build fits within mobile memory limits; x1.5 renderer
+#5416+#5420,T-C3E8,code,sound,M,2,1,1,2,Follows system default audio output adds an Output Device selector in Options and refreshes device lists while Options stays open
+#5421+#5426,T-83DE,code,interface,M,2,1.5,1,3,Adds Ares campaign menu support reading uimd.ini [UISettings] Campaign1 through Campaign4 buttons and CampaignList layouts; x1.5 RE of gamemd code
+#5422,T-379F,code,graphics,S,0.75,1,1,0.75,Fall back to game-folder picture art when a mod artmd.ini omits SHP replacements
+#5423,T-83DE,code,multiplayer,S,0.75,1.5,1,1.125,Advances pause request IDs past the relay's previous seat state after rejoining a match so pausing does not trigger a timeline mismatch; x1.5 netcode
+#5424+#5462,T-C117,code,cleanup,L,4,1.5,1,6,Move miner bomb capture spawn slave and cloak state from entities to world-owned stores and close follow-up residuals; x1.5 sim internals
+#5425+#5431,T-83DE,code,multiplayer,L,4,1.5,1,6,Restores the online Game Speed slider in the Esc menu with relay-synchronized speed changes across peers and removes panic sites in the speed readers; x1.5 netcode
+#5427,T-83DE,code,gameplay,S,0.75,1,1,0.75,Migrates v0.3.8 through v0.4.3 player save files to load cleanly on the updated save layout
+#5428,T-379F,code,interface,L,4,1,1,4,Add mobile touch HUD and web touch controls with sidebar radar and atlas budget adjustments
+#5430,T-83DE,code,tools,XS,0.25,1,1,0.25,Pins the Wasm module build-time and production-grant setters in the ownership architecture guard
+#5432,T-83DE,code,tools,XS,0.25,1,1,0.25,Updates the Options music hover capture coordinate to match the Score slider's shifted row position
+#5433,T-1D2F,code,interface,XS,0.25,1,1,0.25,Ensures shell chrome art is initialized before drawing the co-op results page so it does not fall back to black
+#5434,T-1D2F,code,interface,L,4,1,1,4,Adds optional widescreen layouts and mod art support for menus score pages and loading screens with updated shell capture diagnostics
+#5435+#5440,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Keeps retail sensor circles anchored on Magnetron-lifted units and treats the origin cell sentinel as the unit's current coordinates during sensor removal; x1.5 RE of gamemd code
+#5438,T-45E0,code,interface,L,4,1,1,4,Port the touch HUD to native Android with a Kotlin overlay and shared JNI transport and pinch-to-zoom and a Touch Controls option
+#5441,T-04BA,code,gameplay,S,0.75,1.5,1,1.125,Limit Random skirmish country draws to playable countries in original Red Alert 2 mode so AI slots do not pick passive GDI and fail to spawn; x1.5 RE of gamemd code
+#5443,T-83DE,code,graphics,S,0.75,1.5,1,1.125,Clamps menu text scissor rectangles to the render target dimensions to prevent fatal wgpu validation crashes; x1.5 renderer
+#5444,T-83DE,code,interface,S,0.75,1,1,0.75,Skips building widescreen menu art when the option is disabled and fixes virtual-filesystem lookups and resize handling for wide menus
+#5445+#5452,T-83DE,code,multiplayer,M,2,1,1,2,Displays non-watchable in-progress matches in the modern online lobby and lets players queue to auto-join their room once the match ends
+#5449,T-83DE,code,multiplayer,M,2,1.5,1,3,Identifies missing patch 1.001 or modified retail MIX archives by checking rules AI and art INI CRCs when a multiplayer join fails for mismatched files; x1.5 RE of gamemd code
+#5450,T-83DE,code,interface,XS,0.25,1,1,0.25,Adds the five missing Korean UI localization strings to pass language completeness checks
+#5451,T-83DE,code,cleanup,S,0.75,1,1,0.75,Replaces the Deref implementation on PlatformWindow with explicit methods across app callers to satisfy architecture guards and prevent Android headless panics
+#5454,T-83DE,code,interface,S,0.75,1,1,0.75,Splits the Options Enhancements & Debug category into separate Enhancements and Experimental pages across all languages
+#5455,T-83DE,code,gameplay,M,2,1.5,1,3,Adds the opt-in No Harvester Auto-Attack match option across automatic target selection Hunter-Seeker picks hijacker searches UI and lobby sync; x1.5 sim internals
+#5457,T-83DE,code,tools,XS,0.25,1,1,0.25,Fix engine test compilation by setting the no-harvester-auto-attack option in four test literals
+#5458+#5459+#5460+#5463+#5466+#5470+#5474+#5482+#5490+#5498+#5503+#5508+#5514+#5519+#5523+#5529+#5540+#5547+#5554+#5560+#5571,T-83DE,code,cleanup,L,4,1.5,1,6,Defer world mutations and teardowns from simulation functions to their first world-holding callers so hundreds of routines take only the owners they use; x1.5 sim internals
+#5464,T-997B,code,tools,S,0.75,1,1,0.75,Adds opt-in DEFLATE compression for saved game bodies behind [VERA] SaveCompression= while keeping headers readable
+#5465,T-997B,code,tools,S,0.75,1,1,0.75,Keeps logs/ra2.log as the live log file while archiving previous runs and old replays into pruned gzip archives
+#5467,T-997B,code,interface,S,0.75,1,1,0.75,Fixes clipped CJK and Thai movie subtitle tops; adds an opt-in dark outline; and provides an offline subtitle preview binary
+#5469,T-997B,docs,docs,translation,1.69,1,1,1.69,Translates the English README (~1128 source words) into Korean README.ko.md and adds switcher links across all 13 READMEs
+#5477,T-E319,code,tools,S,0.75,1,1,0.75,Add feature-gated nanosecond timing splits in sim-bench for AI visits; state hashing and per-cell arrival
+#5478,T-A403,docs,docs,XS,0.25,1,1,0.25,Polish Korean README phrasing; formatting and UI terminology
+#5480,T-E773,code,interface,XS,0.25,1,1,0.25,Align Extensions settings groups and place the HD art dropdown below the VERA20K toggles
+#5489,T-83DE,code,graphics,S,0.75,1,1,0.75,Scale unit health bars in whole pixel steps when zoomed in so HD art matches retail bar proportions
+#5491,T-C117,code,cleanup,M,2,1.5,1,3,Serialize manager stores directly in snapshots remove entity bomb cache and migrate historical saves; x1.5 sim internals
+#5492,T-0012,code,interface,M,2,1,1,2,Routes Android system Back gestures and keys through game dialogs; menus; and match pause prompts before exiting the app
+#5493,T-83DE,code,cleanup,S,0.75,1,1,0.75,Reuse internal vector buffers when copying spawn capture and slave manager cache records
+#5494,T-83DE,code,tools,M,2,1,1,2,Speed up the Rust library test suite and eliminate extra copies in INI and MIX name hashing
+#5495,T-83DE,code,cleanup,M,2,1.5,1,3,Consolidate simulation path grid terrain bridge overlay crate and smudge state under one map owner; x1.5 sim internals
+#5496+#5615+#5631+#5645+#5660+#5661,T-1D2F,code,graphics,M,2,1.5,1,3,Adds HD voxel picture rendering for vehicle bodies turrets and barrels including lifted shadows NoSpawnAlt variants TurretOffset and multi-frame animations; x1.5 renderer
+#5497,T-997B,code,tools,M,2,1,1,2,Adds an opt-in --replay-video mode behind the video feature to render deterministic replays and mixed audio to H.264 MP4
+#5499,T-83DE,code,cleanup,M,2,1.5,1,3,Encapsulate simulation object placement nesting depth in a dedicated owner with explicit open and suspend brackets; x1.5 sim internals
+#5500+#5502,T-83DE,code,tools,S,0.75,1,1,0.75,Prune slow and duplicate Rust tests while retaining bug-fix desync save and architecture-guard coverage
+#5501,T-83DE,code,graphics,S,0.75,1.5,1,1.125,Reuse cached terrain pixels during scrolling at any integer camera zoom level instead of redrawing the entire ground each frame; x1.5 renderer
+#5504+#5537,T-83DE,code,multiplayer,M,2,1.5,1,3,Detect and name players lagging behind in online relay matches with localized status notices and panic-free relay readers; x1.5 netcode
+#5505,T-83DE,code,tools,S,0.75,1,1,0.75,Remove unported Phobos and VeraX Cargo features from builds and update feature registry and documentation
+#5506,T-C77A,code,sound,S,0.75,1,1,0.75,Check X11 server input focus before treating focus-loss events as lost foreground so volume key grabs do not mute audio
+#5507+#5601,T-379F,code,graphics,M,2,1.5,1,3,Compact mobile GPU picture pages and handle WebGL context loss recovery including in-match menu textures plus wake and audio fixes; x1.5 renderer
+#5509,T-83DE,code,interface,M,2,1,1,2,Allow importing Yuri's Revenge game files directly from a ZIP archive on Android with picker UI tests and docs
+#5510,T-379F,code,tools,XS,0.25,1,1,0.25,Report each campaign mission briefing in spawn probe output for launcher display
+#5511,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Hold scenario placement scope open through post-map sight walk and alliance passes to avoid premature discovery triggers; x1.5 RE of gamemd code
+#5512,T-83DE,code,tools,XS,0.25,1,1,0.25,Update four Rust crates in Cargo lockfile and relay manifest past published security advisories
+#5513,T-83DE,code,tools,S,0.75,1,1,0.75,Prevent stale integration slot takeovers from orphaning unpushed local commits and add unit test coverage
+#5515,T-0012,code,interface,S,0.75,1,1,0.75,Wires the third button on the Single Player Load page to delete saved games with confirmation
+#5518,T-E773,code,interface,S,0.75,1,1,0.75,Open Vera Online directly at the sign-in screen with Play as Guest below Login and remove the redundant welcome step
+#5520,T-C117,code,cleanup,M,2,1.5,1,3,Unify loaded-map zone connectivity and RMG zone land recalculation under shared map-layer owners; x1.5 sim internals
+#5521,T-592B,code,graphics,S,0.75,1.5,1,1.125,Loads connection frames into the sprite atlas for Ares Firestorm.Wall buildings so joined wall segments render instead of vanishing; x1.5 renderer
+#5524,T-C117,code,gameplay,M,2,1,1,2,Give Ares Kratos and Phobos the three-layer switch precedence and add Phobos launch option with docs
+#5525+#5527+#5532,T-83DE,code,cleanup,M,2,1.5,1,3,Lift Wasm extension module decision asks out of owner-scoped simulation functions to their first world-holding callers; x1.5 sim internals
+#5526,T-C117,code,interface,S,0.75,1,1,0.75,Track layout-remapped modifier keys per physical key code so remapped Caps Lock works as Control on Wayland
+#5533,T-997B,docs,docs,XS,0.25,1,1,0.25,Documents Cargo target cache disk cost and dry-run cache trimming guidance in AGENTS.md
+#5534,T-83DE,code,tools,XS,0.25,1,1,0.25,Allowlist the accepted AGENTS cache-disk note commit in the PR guard script
+#5535,T-83DE,docs,docs,XS,0.25,1,1,0.25,Switch the Discord online-count badge from PNG to crisp SVG across all thirteen README translations
+#5536,T-83DE,code,tools,XS,0.25,1,1,0.25,Fix Python test suite failures by removing a home-like sample path and registering the Android ui-fonts feature
+#5538,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Keep Ares IsTrench buildings on their first frame when damaged garrisoned or sold; x1.5 RE of gamemd code
+#5539,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Allocate a fresh projectile ID for subsequent Wasm fire-plan shots when an Ares firestorm wall burns the first bullet; x1.5 sim internals
+#5541+#5553+#5561,T-83DE,code,tools,M,2,1,1,2,Add architecture guard ratchets pinning client state takers statics closures and upward layer references
+#5542+#5548+#5549+#5550+#5552+#5555+#5556+#5559+#5568+#5570,T-83DE,code,cleanup,L,4,1,1,4,Encapsulate client diagnostics audio platform renderer strings process lifecycle settings maps and voxel switch statics behind private leaf owners
+#5543,T-E773,code,interface,S,0.75,1,1,0.75,Wrap Keyboard command descriptions at natural glyph width up to six lines with shell-text layout tests
+#5544,T-83DE,code,cleanup,M,2,1,1,2,Collect interface sound cues as data in a sink returned to callers holding the audio player instead of playing directly from lower client layers
+#5546,T-C77A,code,interface,XS,0.25,1,1,0.25,Recompute startup splash placement against the live window surface so fullscreen transitions keep it centered
+#5551,T-C117,code,gameplay,L,4,1.5,1,6,Restore 15 remaining NPExt bug fixes behind the runtime NPatch switch with regression tests and docs; x1.5 RE of gamemd code
+#5557,T-83DE,code,tools,XS,0.25,1,1,0.25,Bump workspace crate versions from 0.4.4 to 0.4.5 for the next development cycle
+#5558,T-83DE,code,tools,XS,0.25,1,1,0.25,Update the browser WebSocket gateway ws dependency to 8.23.0 to patch a ping-flood advisory
+#5562,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Propagate bridge collapse flags to end-of-frame handling when a bridge repair hut is destroyed by a detonated bomb or sale; x1.5 sim internals
+#5563,T-83DE,code,interface,S,0.75,1,1,0.75,Make the VERA radar emblem the default Android launcher icon while preserving the red star toggle
+#5564,T-E319,code,interface,M,2,1,1,2,Add a skirmish Game Options Superweapons sub-page allowing per-superweapon build limits including zero to disable
+#5567,T-C117,code,gameplay,M,2,1.5,1,3,Read Ares per-side INI sections and keys for NPatch extra sides with snapshot migration and tests; x1.5 RE of gamemd code
+#5569,T-0012,code,interface,M,2,1,1,2,Integrates Android Credential Manager and virtual Autofill overlay into VERA Online account sign-in and registration forms
+#5572+#5573+#5576+#5579+#5582+#5583+#5585,T-83DE,code,cleanup,L,4,1,1,4,Extract shell state from FrontendState into dedicated AppState owners for movies saved games external launch shell rules dialogs layout art and the loading screen
+#5574+#5578,T-83DE,code,cleanup,M,2,1,1,2,Move loaded config.toml state into its own AppState owner and pass high-terrain building lift settings from config instead of a global static
+#5575+#5577+#5618+#5620,T-83DE,docs,docs,S,0.75,1,1,0.75,Update README badges and intros across translations by adding pink Bilibili community badges moving CI badges to Build and run and removing the Japanese README
+#5580+#5588+#5591+#5595,T-83DE,code,cleanup,L,4,1.5,1,6,Decouple 86 object-pass simulation helpers from whole-world access by returning deferred actions to world callers across four refactor rounds; x1.5 sim internals
+#5586+#5587,T-83DE,code,cleanup,S,0.75,1,1,0.75,Remove interior mutability cells from client UI node handles and simulation snapshot cost counters
+#5589,T-83DE,code,gameplay,XS,0.25,1,1,0.25,Reject saved games with out-of-range game speeds during snapshot restore instead of panicking
+#5590,T-C77A,code,cleanup,S,0.75,1,1,0.75,Fix 40 compiler warnings in the fast-profile game build across cfg gates; unused imports and stale lint attributes
+#5592+#5609,T-0012,code,interface,M,2,1,1,2,Positions Android Touch HUD confirm buttons dynamically above aimed buildings or superweapons and keeps targeting active below the minimap
+#5593,T-83DE,code,interface,S,0.75,1,1,0.75,Show the Game Speed slider in every campaign mission options menu and preserve the selected speed across mission restarts
+#5594+#5603+#5605+#5616+#5634,T-83DE,docs,docs,S,0.75,1,1,0.75,Reorganize AGENTS.md and review skill docs to streamline contributor guidelines consolidate build and critic rules and restore core gameplay and build contracts
+#5596,T-592B,code,cleanup,XS,0.25,1.5,1,0.375,Filters Ares unit existence trigger scans through the category iterator to cut per-check overhead by more than half; x1.5 sim internals
+#5597,T-0012,code,graphics,M,2,1.5,1,3,Adds a scaled-copy shader and rounded frame for the Android Touch HUD minimap while fixing bezel bleed and uneven scaling; x1.5 renderer
+#5598,T-379F,code,tools,XS,0.25,1,1,0.25,Defer creating perf CSV files until the first frame is recorded so tests leave no stray artifacts
+#5600,T-379F,code,tools,XS,0.25,1,1,0.25,Allow cargo label retirement to clean up saved Terrain sidecar files alongside executables
+#5602,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Assign the clicked destination cell to units sharing the lead unit's cell before probing neighbors in group moves; x1.5 RE of gamemd code
+#5604+#5608,T-83DE,docs,docs,XS,0.25,1,1,0.25,Add the FlyingZ Elite Survival Map video link and simplify media link formatting across all README translations
+#5607,T-379F,code,interface,M,2,1,1,2,Split Android app into embeddable vera-activity library with headless JNI and optional launcher HUD interface
+#5610,T-83DE,code,gameplay,M,2,1.5,1,3,Make VERA AI the default computer opponent with faster team waves stronger base defenses quicker repairs and better disguise detection while keeping retail AI selectable; x1.5 sim internals
+#5611,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Allow Brutal VERA AI to build up to three war factories when it holds surplus credits; x1.5 sim internals
+#5612,T-379F,code,interface,S,0.75,1,1,0.75,Raise default ui.wasm frame operation budget to 500000 and read [VeraWasm] UIBudget and MapUIBudget
+#5613,T-C117,code,tools,M,2,1,1,2,Restructure docs into per-language directories update repo links and add interactive Documentation Atlas with multilingual baseline
+#5614,T-83DE,code,graphics,S,0.75,1,1,0.75,Fix RA2 mode neutral menu dialog backgrounds to use Red Alert 2 palette colors instead of olive Yuri's Revenge colors
+#5617,T-83DE,code,triggers,M,2,1.5,1,3,Suspend remaining campaign trigger actions during fullscreen movie playback and resume them in order on the exact simulation frame afterward; x1.5 sim internals
+#5624,T-83DE,code,gameplay,M,2,1.5,1,3,Implement map-authored Retreat missions for infantry and vehicles with retail movement-type edge selection and fallback scanning; x1.5 RE of gamemd code
+#5625,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Build skirmish Neutral and Special houses from their own house types so maps using custom countries on Neutral keep their buildings triggers and teams; x1.5 sim internals
+#5626,T-83DE,code,graphics,M,2,1.5,1,3,Cache per-pixel minimap visibility until normal radar repaints so fog and shroud regrowth match original radar update timing; x1.5 renderer
+#5627,T-C117,docs,docs,translation,0.88,1,1,0.88,Translate aarch64 Linux build guide (~588 source words) into seven languages and refresh translation baseline
+#5628+#5650+#5653,T-C117,code,tools,M,2,1,1,2,Upgrade Docs Atlas with on-demand pack loading per-language search paper theme mobile drawer and separate AI human review tracking
+#5629,T-C117,docs,docs,translation,1.35,1,1,1.35,Translate five VERA guides (~900 prose source words) into Simplified Chinese and update Atlas links
+#5633,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Match retail shrouded building placement cursor colors so valid ToTile destinations show green in range and red outside while upgrade hosts remain buildable; x1.5 RE of gamemd code
+#5635,T-83DE,code,interface,S,0.75,1,1,0.75,Anchor pending building placement previews at the mouse-release cell and restore the hover preview if placement fails
+#5638,T-C117,docs,docs,translation,9.88,1,1,9.88,Translate Wasm extension modules development status (~6588 prose source words) into Simplified Chinese and update links
+#5639,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Abort tank bunker installation if the tank left the bunker cell before walls rise or links attach; x1.5 RE of gamemd code
+#5640,T-C117,code,gameplay,M,2,1.5,1,3,Track derelict status on generated random-map buildings through export and saves so captured barracks produce infantry; x1.5 sim internals
+#5641,T-E773,code,graphics,M,2,1,1,2,Restore the retail MOUSE.SHP and MOUSEPAL.PAL arrow cursor for classic RA2 menus and preserve it across matches and graphics recovery
+#5643,T-83DE,code,gameplay,M,2,1.5,1,3,Allow anti-air defenses to force-fire on friendly aircraft and let occupied Battle Bunkers shoot aircraft when garrisoned infantry carry suitable weapons; x1.5 RE of gamemd code
+#5644,T-83DE,code,cleanup,M,2,1.5,1,3,Optimize bridge collapse pathfinding by updating only affected deck cells and disconnected span links instead of rebuilding unrelated routes; x1.5 sim internals
+#5646,T-0012,code,interface,M,2,1,1,2,Lets tablet players dock the Touch HUD category bar at the top right and keeps superweapon timers clear of rounded corners and drawers
+#5647+#5659,T-83DE,code,gameplay,L,4,1.5,1,6,Add an adaptive tactical commander for Brutal VERA AI with scouting enemy memory counter-production coordinated multi-domain strikes and civilian building garrisoning; x1.5 sim internals
+#5648+#5649,T-83DE,docs,docs,XS,0.25,1,1,0.25,Enlarge and align the Arabic language-picker link across all README translations
+#5651,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Enable units on attack-move to retaliate against non-allied neutral units that hit them before resuming travel; x1.5 sim internals
+#5652,T-83DE,code,sound,S,0.75,1,1,0.75,Play the BuildingDrop sound when the local player's MCV deploys in RA2 mode with save compatibility preserved
+#5654,T-83DE,code,cleanup,M,2,1,1,2,Resolve eight architecture guard failures blocking v0.4.5 by splitting the Brutal AI commander module and scoping simulation and client borrows
+#5655,T-83DE,code,graphics,S,0.75,1.5,1,1.125,Load named sprite frames and bounds for comment-only art sections like PIFF and PIFFPIFF in RA2 mode; x1.5 RE of gamemd code
+#5656,T-83DE,code,interface,S,0.75,1,1,0.75,Hide connecting wall placement preview lines when hovering over a blocked square
+#5663,T-C117,docs,docs,XS,0.25,1,1,0.25,Add Documentation Atlas link to all 12 existing README files
+#5665,T-83DE,code,tools,XS,0.25,1,1,0.25,Bump workspace Cargo package versions to 0.4.6 for the next development cycle
+#5666+#5682,T-83DE,code,multiplayer,L,4,1.5,1,6,Verify and fetch official gameplay INIs for online matches share host INIs on LAN cache verified packages across restarts and preserve them for replays; x1.5 netcode
+#5668,T-C3E8,code,gameplay,M,2,1.5,1,3,Matches retail Fog of War visibility on radar and stops fogged enemy buildings from flickering under translucent fog; x1.5 RE of gamemd code
+#5669,T-C117,code,graphics,S,0.75,1.5,1,1.125,Read Phobos airstrike flare color INI keys at runtime behind the Phobos switch and add an airstrike test map; x1.5 RE of gamemd code
+#5670+#5679,T-83DE,code,gameplay,M,2,1.5,1,3,Give Brutal VERA AI human economy combat and production rules including progress retention prerequisite refunds and excluding civilian units from training; x1.5 sim internals
+#5671,T-83DE,code,gameplay,M,2,1.5,1,3,Keep walls connected to nearby live gates and wall towers using retail orientation and wall-family rules; x1.5 RE of gamemd code
+#5672,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Keep crush-ordered tanks steering toward a moving infantry target's live position if the tank reaches the target cell first; x1.5 sim internals
+#5673+#5674+#5675+#5676+#5677,T-64AE,code,gameplay,L,4,1.5,1,6,Implements RA2 Mode gameplay and AI parity for base defenses enemy targeting economy and production teams and superweapons and unit behavior with verification oracles; x1.5 RE of gamemd code
+#5678+#5681+#5683,T-83DE,code,interface,M,2,1,1,2,Add a Replays menu storing up to ten local skirmish LAN and online replays with score-screen launch observer-mode playback and mouse-wheel roster scrolling
+#5680,T-0012,code,interface,S,0.75,1,1,0.75,Styles Android Touch HUD controls; progress fills; and radar frame using the local player's faction palette
+#5684,T-83DE,code,cleanup,M,2,1,1,2,Fix nine cross-platform library test failures blocking v0.4.6 across menu slides replay ownership room INI caching and simulation boundaries
+#5685,T-379F,code,interface,XS,0.25,1,1,0.25,Remove finished Android match tasks from recents to prevent stale SPAWN relaunches
+#5686,T-83DE,code,interface,S,0.75,1,1,0.75,Complete replay menu translations across eleven language catalogs and shorten the Phobos status hint in all thirteen catalogs
+#5687,T-83DE,code,tools,M,2,1,1,2,Add a fast Linux PR CI workflow and diff-scoped test planner to catch build guard and save regressions within minutes
+#5688+#5700,T-C117,code,gameplay,M,2,1.5,1,3,Track each airstrike target under a single marker owner with manager handoff and update the frozen save fixture; x1.5 RE of gamemd code
+#5689,T-83DE,code,interface,S,0.75,1,1,0.75,Clear ordinary and extra build grids when switching the sidebar to observer stat cards so production icons never overlap observer cards
+#5691,T-C117,docs,docs,S,0.75,1,1,0.75,Split NPatch documentation into seven focused pages across three languages and display AI versus human review marks in Docs Atlas
+#5692,T-BDA4,code,cleanup,XS,0.25,1,1,0.25,Remove the in-repo Wasm module SDK tree now maintained in the standalone wasm-sdk repository
+#5694,T-83DE,code,tools,XS,0.25,1,1,0.25,Increase the Apple Silicon CI test workflow timeout from 90 to 150 minutes so slow library test builds can finish
+#5695,T-CE4D,code,gameplay,S,0.75,1.5,1,1.125,Support NPatch superweapon Action names and their auto-switch detection and targeting cursors so custom superweapons fire on target instead of at the map origin; x1.5 RE of gamemd code
+#5696,T-1F0E,code,gameplay,M,2,1.5,1,3,Preserve retained zone movement classes across post-load rebuilds and refresh dynamic zones on dirty ice; cliff collapse and firestorm updates; x1.5 sim internals
+#5698,T-C117,code,cleanup,S,0.75,1,1,0.75,Restore the object-pass knot count baseline in bunker link and trigger dispatch code without raising the architecture ratchet
+#5699,T-C117,code,graphics,M,2,1.5,1,3,Rebuild the Phobos unit and building tint word across building SHP voxel and deploy-anim draw paths with a green-tint test map; x1.5 renderer
+#5701,T-83DE,code,tools,XS,0.25,1,1,0.25,Bump workspace and Android package versions to 0.4.7 for the next development cycle
+#5702,T-379F,code,tools,XS,0.25,1,1,0.25,Locate control-bench config files relative to the built module folder in ext_modules tests
+#5703,T-379F,code,tools,S,0.75,1,1,0.75,Include the last module log line when a Wasm module traps during match startup
+#5704,T-379F,code,cleanup,S,0.75,1,1,0.75,Reorganize checkout root by moving translated READMEs into docs and crates into crates/
+#5705,T-C117,docs,docs,XS,0.25,1,1,0.25,Clarify Phobos runtime switch opt-in wording and unported extension index on the Chinese documentation pages
+#5706+#5888,T-0012,code,interface,M,2,1,1,2,Adds localized Touch HUD drawers; vector icons; ready cues; 6-tab mode support; and an experimental compact non-build drawer option
+#5708,T-379F,code,graphics,M,2,1.5,1,3,Render PNG APNG and WebP pictures on Wasm UI nodes and battlefield decorations with direct color output; x1.5 renderer
+#5713,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Auto-collapse newly isolated crushable fence posts by default via CollapseIsolatedFences=yes while keeping a runtime switch for retail behavior; x1.5 sim internals
+#5714,T-592B,code,interface,M,2,1,1,2,Adds an experimental features master switch and an optional six-tab sidebar splitting Vehicles into Vehicles Aircraft and Naval tabs
+#5715,T-BDA4,code,graphics,M,2,1.5,1,3,Upgrade wgpu and Naga to 31.0.1 and update native and browser rendering paths and GPU tests; x1.5 renderer
+#5716,T-C117,code,interface,S,0.75,1,1,0.75,Allow the Load Saved Game menu screen to skip redundant redraws once animations settle and data stops changing
+#5717,T-83DE,code,interface,S,0.75,1,1,0.75,Clip multiplayer room map start-position labels to the destination surface instead of thumbnail bounds so numbers stay visible
+#5718,T-83DE,code,multiplayer,S,0.75,1,1,0.75,Populate the country roster after activating verified room rules in multiplayer rooms so match launch does not fail with an empty registry
+#5719,T-C117,docs,docs,XS,0.25,1,1,0.25,Remove the obsolete root docs content audit report after completing the documentation restructure
+#5721,T-83DE,code,cleanup,L,4,1.5,1,6,Clear 22 direct follow-up drains in simulation leaves and narrow 29 helper signatures to reduce simulation ownership coupling; x1.5 sim internals
+#5724,T-83DE,code,gameplay,L,4,1.5,1,6,Upgrade Brutal VERA AI with cohesive force grouping scout discipline macro rules and active base expansion behind optional profile flags; x1.5 sim internals
+#5725,T-0012,code,interface,S,0.75,1,1,0.75,Fixes saved-game confirmation dialog text bleed under scaled rasters by matching cutout coordinates and overlay layering
+#5726,T-1F0E,code,gameplay,M,2,1.5,1,3,Collapse orphaned middle spans of ordinary bridges when both ends are destroyed with a toggleable [General] CollapseDetachedBridges= parity key; x1.5 sim internals
+#5727,T-83DE,code,graphics,S,0.75,1.5,1,1.125,Honor wgpu 31 backend environment overrides in native GPU instance creation and log shader compilation info; x1.5 renderer
+#5728,T-83DE,code,multiplayer,M,2,1,1,2,Allow official classic Red Alert 2 rulesets alongside Yuri's Revenge in online custom rooms while keeping Quick Match Yuri's Revenge only
+#5731,T-C117,code,gameplay,M,2,1.5,1,3,Complete Phobos AlternateFLH extra turret and three-axis TurretOffset support including open-topped carrier recursion; x1.5 RE of gamemd code
+#5732,T-83DE,docs,docs,S,0.75,1,1,0.75,Clarify independent Rust reimplementation status AI-assisted development workflow and GPLv3 Section 7 license scope across all 12 READMEs
+#5733,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Restore save snapshot layout compatibility for NPatch superweapon actions and Phobos AlternateFLH fields; x1.5 sim internals
+#5734+#5750,T-C117,code,gameplay,M,2,1.5,1,3,Port Phobos building-provided self-heal caps sharing switches custom pips and damaged-smoke cleanup tail; x1.5 RE of gamemd code
+#5735,T-83DE,code,gameplay,L,4,1.5,1,6,Add MultiTactics=yes to Brutal VERA AI for multi-prong flank attacks siege coordination superweapons spies and C4; x1.5 sim internals
+#5736,T-83DE,docs,docs,S,0.75,1,1,0.75,Add CONTRIBUTING.md with contribution and trademark terms set workspace GPL-3.0-only metadata and fix README links and notices
+#5737,T-83DE,code,multiplayer,S,0.75,1,1,0.75,Flush pending room countries before network start commit validation and show a Start refusal notice on failure
+#5738,T-83DE,docs,docs,XS,0.25,1,1,0.25,Document in AGENTS.md that gameplay parity matches player-visible retail rules rather than intra-tick object order
+#5739+#5808,T-83DE,docs,docs,XS,0.25,1,1,0.25,Clarify Cargo test profile restrictions and shared build-lock batching guidelines in AGENTS.md
+#5740+#5749+#5752+#5753,T-83DE,code,cleanup,XL,8,1.5,1,12,Refactor entity storage into dense SoA columns and parallelize the four-phase live object turn across AI movement firing projectiles animations and team prep; x1.5 sim internals
+#5741,T-83DE,code,cleanup,XS,0.25,1,1,0.25,Add GPL-3.0-only SPDX license headers and legal pointers across workspace roots build scripts and 36 WGSL shaders
+#5742+#5746,T-64AE,code,gameplay,M,2,1.5,1,3,Prevents VERA AI from latching no-ore on a factory-exiting harvester and rescans to clear the latch when ore becomes reachable; x1.5 sim internals
+#5743,T-83DE,code,tools,XS,0.25,1,1,0.25,Bump workspace and Android package versions to 0.4.8 after v0.4.7 release
+#5744,T-83DE,code,gameplay,M,2,1.5,1,3,Enable six visual audio and UI polish fixes by default under [General] runtime switches while preserving retail fallback behavior; x1.5 sim internals
+#5745,T-83DE,docs,docs,S,0.75,1,1,0.75,Mark standalone VERA20K branding assets as All Rights Reserved in LEGAL.md release templates and READMEs
+#5747,T-83DE,code,graphics,M,2,1.5,1,3,Batch overlapping translucent SHP smoke and gas particles via windowed GPU replay to eliminate redundant render passes; x1.5 renderer
+#5748,T-83DE,code,gameplay,M,2,1.5,1,3,Fix VERA AI stuck engineers thin-cliff routing connectivity and persistent explored tech building targets; x1.5 sim internals
+#5751,T-1F0E,code,gameplay,M,2,1.5,1,3,Keep Chronosphere-warped units inside height-aware selectable playfield bounds near map edges with per-unit fallback; x1.5 sim internals
+#5755+#5796,T-64AE,code,gameplay,M,2,1.5,1,3,Maintains player-style shroud and sight maps for Wasm AI module seats while isolating off-map dummy cell lookups during map walks; x1.5 sim internals
+#5756,T-64AE,code,gameplay,S,0.75,1,1,0.75,Allows Wasm module queries to center areas on waypoints and read waypoint coordinates directly
+#5757,T-64AE,code,gameplay,S,0.75,1,1,0.75,Exposes an OnMap property to Wasm extension modules so scripts can distinguish map units from held or produced objects
+#5758+#5759,T-83DE,code,gameplay,M,2,1.5,1,3,Improve Brutal VERA AI combat strength macro and siege close-out with fair-vision kill witnessing answered in a single object walk; x1.5 sim internals
+#5761,T-83DE,code,cleanup,S,0.75,1.5,1,1.125,Optimize simulation thread overhead by comparing RNG states directly read-locking the zone precheck memo and pooling witness walks; x1.5 sim internals
+#5762,T-592B,code,interface,M,2,1,1,2,Adds an optional Noto Sans CJK font selector in Options for crisp high-DPI text rendering across menus tooltips and battle HUD
+#5763,T-C42E,code,tools,XS,0.25,1,1,0.25,Skips queueing the startup intro movie on RA2_QUICKPLAY developer launches
+#5764+#5839,T-C117,code,gameplay,L,4,1.5,1,6,Implement Phobos custom radiation types independent radiation sites test map and resulting slice6 replay hash baseline update; x1.5 RE of gamemd code
+#5765,T-83DE,code,multiplayer,S,0.75,1.5,1,1.125,Report mid-match desync subsystem digests platform and game speed in network quality telemetry on relay barrier halts; x1.5 netcode
+#5766,T-83DE,code,cleanup,S,0.75,1.5,1,1.125,Reduce simulation serial overhead across frame profile clocks entry fact resets team wait checks and expiry listener indexing; x1.5 sim internals
+#5767,T-EB53,code,graphics,S,0.75,1.5,1,1.125,Keeps ordinary shell presentation off the effects uniform in the shader to fix black screens on Adreno GPUs; x1.5 renderer
+#5768,T-EB53,code,interface,reverted,0,1,1,0,Android original-sidebar touch controls PR completely reverted the same day by #5870
+#5769,T-EB53,code,interface,XS,0.25,1,1,0.25,Removes the minimum stretch clamp on the shell right panel so map buttons scale down cleanly below 800x600
+#5770,T-C42E,code,interface,S,0.75,1,1,0.75,Stops Android builds from probing the system executable folder for config.toml so fresh installs display the game-file import prompt
+#5771,T-C42E,code,tools,XS,0.25,1,1,0.25,Updates bridge collapse test evidence to check radar-terrain dirty marking only on the frame that collapses the bridge
+#5772,T-C42E,code,interface,XS,0.25,1,1,0.25,Counts Android touch pinch zoom capability alongside mouse wheel zoom for HD art opening ease and saved camera zoom restoration
+#5773,T-C42E,code,tools,S,0.75,1,1,0.75,Writes a manifest.tsv alongside dumped HD terrain sprites recording each hash's SHP filename frame palette category and theater
+#5774,T-C42E,code,interface,S,0.75,1,1,0.75,Allows field HUD layouts such as Android touch controls to omit Tooltip from Parts= without displaying a layout warning
+#5775,T-C42E,docs,docs,translation,28.5,1,1,28.5,Translates 3865 game string-table entries (~19000 source words) into Simplified Chinese; machine-translated from retail ra2md.csf without native-speaker review
+#5776,T-C42E,code,graphics,L,4,1,1,4,Adds AV1 and Opus WebM twin playback for cutscenes and radar movies alongside Python conversion tools to shrink movie archives
+#5777,T-C42E,code,graphics,M,2,1,1,2,Adds WebP twin lookup and libwebp decoding across HD art terrain sidebar and UI picture loaders with a conversion script
+#5778,T-C42E,code,tools,M,2,1,1,2,Adds asset mix-rebuild and an Opus packing script to create smaller game-folder copies with pruned unused assets
+#5779,T-C42E,code,cleanup,S,0.75,1,1,0.75,Memory-maps loose files of 1 MiB or more on share instead of retaining full copies in the asset store
+#5780,T-C42E,code,graphics,S,0.75,1.5,1,1.125,Enables the bounded 512 MiB sprite-atlas page budget on Android builds to prevent out-of-memory kills during HD art matches; x1.5 renderer
+#5781,T-C42E,code,graphics,S,0.75,1.5,1,1.125,Reuses voxel pose cache pages after record flushes and frees ground atlases when a match finishes; x1.5 renderer
+#5782,T-C117,code,interface,S,0.75,1,1,0.75,Draw the Phobos build version banner at the top right when the runtime Phobos switch is active
+#5783,T-4A5F,code,maps,S,0.75,1,1,0.75,Exclude placeholder urban buildings from random map town generation by theater so towns do not spawn green placeholder boxes or blank slabs
+#5784+#5838,T-C117,code,tools,S,0.75,1,1,0.75,Add front-matter extension support tags refined support states and git last-updated dates to Docs Atlas
+#5785,T-57FD,code,interface,XS,0.25,1,1,0.25,Renames the quick-team preset label from Free for All to No teams across all shipped localizations and menu docs
+#5786,T-C117,code,tools,S,0.75,1,1,0.75,Normalize path sorting and line-ending byte counts so the Docs Atlas generator produces identical output on Windows and POSIX hosts
+#5787,T-83DE,code,sound,S,0.75,1.5,1,1.125,Match campaign message typing beep cadence to retail frame and audio pump timing so consecutive beeps do not clip; x1.5 RE of gamemd code
+#5788,T-83DE,code,multiplayer,M,2,1.5,1,3,Enable launcher-started games to join online lobby rooms with shared room rulesets official checks and synchronized event numbering; x1.5 netcode
+#5789,T-83DE,code,tools,S,0.75,1,1,0.75,Rebuild the docs Atlas for HD art pages and fix line-ending hash matching in the Atlas builder script
+#5790,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Fix snapshot layout migration target for saves prior to custom radiation and freeze the save compatibility fixture writer; x1.5 sim internals
+#5791,T-64AE,code,gameplay,M,2,1.5,1,3,Fixes a Genetic Mutator Brute leak over blocked cells and restores crates lost on saved-game load in all game modes; x1.5 sim internals
+#5793,T-64AE,code,gameplay,L,4,1.5,1,6,Adds the [VERA] FixOriginalBugs= Game Options switch porting 41 NPatch and Ares fixes for original gameplay bugs with documentation and tests; x1.5 RE of gamemd code
+#5794,T-C3E8,code,multiplayer,M,2,1,1,2,Adds opt-in launcher launch-ticket sign-in for the online lobby via environment credentials and protocol updates
+#5795,T-83DE,code,interface,S,0.75,1,1,0.75,Show a black placeholder instead of low-res map previews while HD map pictures generate in skirmish and room screens
+#5798,T-83DE,code,cleanup,S,0.75,1.5,1,1.125,Reduce serial movement overhead across deferred path requests bridge recalculations sight borders and neighbor counters; x1.5 sim internals
+#5799,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Key batched path answers on exact unit search inputs so units never follow routes planned for stale mission or escort states; x1.5 sim internals
+#5801,T-83DE,code,tools,XS,0.25,1,1,0.25,Fix AudioIndex data borrowing in verb_mix for wasm32 browser builds
+#5802,T-64AE,code,gameplay,S,0.75,1.5,1,1.125,Skips off-grid threat map updates instead of panicking so out-of-bounds cells are safely ignored across all game modes; x1.5 sim internals
+#5803,T-83DE,code,cleanup,M,2,1.5,1,3,Cache redundant range weapon and target queries during firing and unit AI checks while preserving identical simulation outcomes; x1.5 sim internals
+#5804,T-83DE,code,cleanup,S,0.75,1.5,1,1.125,Inline plain entity store lookups and skip redundant checks in zone prechecks touch logs and death bookkeeping; x1.5 sim internals
+#5806,T-83DE,code,cleanup,M,2,1.5,1,3,Speed up team AI and Brutal commander sight queries using a dense 16-cell sight bucket grid with identical results; x1.5 sim internals
+#5807,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Stagger VERA AI commander thinking across separate frames by house index to smooth per-frame simulation spikes; x1.5 sim internals
+#5809,T-83DE,docs,docs,XS,0.25,1,1,0.25,Add an unofficial HarmonyOS PC port link under Download and play across all 12 READMEs
+#5810,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Keep legacy radiation fields from older saves damaging units and fading step by step when the Phobos switch is enabled; x1.5 sim internals
+#5811+#5814+#5816+#5818+#5821+#5823+#5825+#5881+#5886,T-379F,code,cleanup,L,4,1,1,4,Split monolithic engine and client into nine workspace crates with dynamic test-group discovery for faster incremental builds
+#5812,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Bring all captured derelict factory buildings online rather than limiting reactivation to infantry barracks; x1.5 sim internals
+#5813,T-C117,code,triggers,L,4,1.5,1,6,Port Phobos team script move and attack actions plus bridge-aware target checks and target-zone threat scanning; x1.5 RE of gamemd code
+#5815,T-83DE,code,cleanup,M,2,1.5,1,3,Reuse Phase 3 weapon and fire-error decisions for deferred shooters when tracked entity inputs remain unchanged; x1.5 sim internals
+#5817,T-83DE,code,cleanup,S,0.75,1.5,1,1.125,Batch VERA AI commander kill witnessing to the end of the live object pass instead of scanning all objects per death; x1.5 sim internals
+#5819,T-EB53,code,graphics,S,0.75,1.5,1,1.125,Shrouds out-of-bounds view regions past map cells so edge smoke and effects do not appear in the void; x1.5 renderer
+#5822,T-83DE,code,cleanup,S,0.75,1.5,1,1.125,Keep infantrymen with no-op finished action loops on the Phase 3 parallel plan instead of falling back to serial execution; x1.5 sim internals
+#5824,T-83DE,code,cleanup,S,0.75,1.5,1,1.125,Keep steady moving units with due Move mission handlers on the Phase 1 parallel plan; x1.5 sim internals
+#5826,T-83DE,code,multiplayer,S,0.75,1,1,0.75,Seat human AI and spectator players from launcher-started online rooms on the exact host-assigned room rows and observer colors
+#5827,T-83DE,code,cleanup,S,0.75,1.5,1,1.125,Allow resting charge-turret and Gattling units to stay on the steady Phase 1 parallel visit path; x1.5 sim internals
+#5828,T-83DE,code,multiplayer,M,2,1.5,1,3,Probe gameplay relays over UDP and report measured latency to the online lobby for route-based relay selection; x1.5 netcode
+#5829,T-83DE,code,cleanup,S,0.75,1.5,1,1.125,Handle Gattling firing-stage tail updates inside the Phase 3 parallel plan for non-firing units; x1.5 sim internals
+#5830,T-83DE,code,cleanup,S,0.75,1.5,1,1.125,Keep movers with queued missions on Phase 1 and Phase 3 parallel plans unless ready to commence; x1.5 sim internals
+#5831,T-83DE,code,cleanup,S,0.75,1.5,1,1.125,Include redirected target path requests in the parallel pathfinding batch; x1.5 sim internals
+#5832+#6002,T-379F,docs,docs,S,0.75,1,1,0.75,Expand bilingual picture and model tutorial with step-by-step Blender animation guide and TurretOffset origin rule
+#5833,T-83DE,code,graphics,S,0.75,1.5,1,1.125,Evaluate depth sorting ramp tilt and shadow slope from the interpolated body position on smoothed vehicles; x1.5 renderer
+#5834,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Re-path refused movement steps within the same frame during batched pathfinding to match retail responsiveness; x1.5 RE of gamemd code
+#5835+#5856,T-C117,code,gameplay,M,2,1.5,1,3,Enable Phobos DigitalDisplay at runtime and complete AutoDeath and passenger deletion chains plus restore architecture guards and save migration; x1.5 RE of gamemd code
+#5836,T-83DE,code,cleanup,S,0.75,1.5,1,1.125,Add cache prefetching across the phased live object pass loops to reduce memory stalls; x1.5 sim internals
+#5837,T-83DE,code,multiplayer,S,0.75,1,1,0.75,Preserve shared player starting locations in multiplayer rooms regardless of team assignments or Team Starts toggles
+#5840,T-83DE,code,cleanup,S,0.75,1.5,1,1.125,Evaluate blocked-path infantry navigation retention inside the Phase 3 parallel plan; x1.5 sim internals
+#5841,T-1F0E,code,interface,M,2,1,1,2,Add opt-in [VERA] ScrollWheelQueue= mouse-wheel production queueing and cancellation over sidebar unit cameos
+#5842,T-C3E8,code,interface,XS,0.25,1,1,0.25,Lets the browser page size the Wasm canvas dynamically to the full viewport instead of staying fixed at launch resolution
+#5843,T-C3E8,code,interface,S,0.75,1,1,0.75,Allows mods and game folders to override individual localized text strings via strings.ini and per-language variants
+#5844,T-C3E8,code,interface,XS,0.25,1,1,0.25,Shows retail operator and voice icons beside unbadged players in the modern online lobby player list
+#5845,T-C3E8,code,interface,S,0.75,1,1,0.75,Implements browser cursor locking via the Pointer Lock API with virtual cursor tracking inside the Wasm canvas
+#5846+#5920,T-83DE,code,tools,S,0.75,1,1,0.75,Add Linux ARM64 AppImage release build with thin LTO for PGO and updater support
+#5847,T-83DE,code,graphics,S,0.75,1.5,1,1.125,Sample smoothed vehicle body lighting and height terms from the interpolated drawn position; x1.5 renderer
+#5849,T-83DE,code,multiplayer,S,0.75,1,1,0.75,Preserve shared lobby starts by rebalancing team picks when another team has no start
+#5850,T-83DE,code,multiplayer,S,0.75,1,1,0.75,Allow Cooperative partners to share one start position and control one House together
+#5851+#5853+#5854+#5855,T-83DE,code,cleanup,L,4,1.5,1,6,Unify Phase 1 idle sleep order for determinism and handle steady health recovery; sixteenth-frame fire checks; and empty passive scans in parallel; x1.5 sim internals
+#5852,T-83DE,code,cleanup,M,2,1.5,1,3,Plan Mirage Tank disguise updates in parallel Phase 3 alongside other units; x1.5 sim internals
+#5857+#5874,T-83DE,docs,docs,XS,0.25,1,1,0.25,Keep media links inline beside the emblem and add an installation video link across all README translations
+#5859,T-83DE,docs,docs,XS,0.25,1,1,0.25,Add current benchmark timings beside the baseline in the scale benchmark doc
+#5860,T-83DE,code,interface,XS,0.25,1,1,0.25,Place Choose Map directly beneath Start Game in skirmish and multiplayer host rooms
+#5861+#5867,T-83DE,code,tools,S,0.75,1,1,0.75,Fix failing CI library tests on main and skip Phobos tech-tree rechecks when disabled
+#5862,T-83DE,code,interface,S,0.75,1,1,0.75,Expand include directives when loading UIMD.INI in games using Ares rules
+#5863,T-83DE,code,cleanup,M,2,1.5,1,3,Give auto-death and passenger-deletion systems proper owners and close three save migration gaps; x1.5 sim internals
+#5864,T-EB53,code,graphics,S,0.75,1.5,1,1.125,Replaces dynamic span loops with fixed 4x4 loops in the scaled-copy shader to prevent Adreno GPU crashes; x1.5 renderer
+#5865,T-EB53,code,interface,S,0.75,1,1,0.75,Scales Android Auto zoom by screen density factor above a 640x480 floor so units and controls stay readable on phones
+#5866,T-EB53,code,graphics,S,0.75,1.5,1,1.125,Computes retail color channel values arithmetically in the palette lighting shader instead of indexing constant arrays per pixel; x1.5 renderer
+#5868,T-0012,code,interface,S,0.75,1,1,0.75,Fixes Touch HUD minimap input layering; context orders; aimed target taps; and held-press camera panning
+#5869,T-997B,docs,docs,XS,0.25,1,1,0.25,Replaces the contributor's real name with their GitHub handle across the English and translated READMEs
+#5870,T-83DE,code,interface,reverted,0,1,1,0,Revert Android original sidebar touch controls (#5768)
+#5871,T-83DE,code,interface,XS,0.25,1,1,0.25,Shorten three options help strings across translations so they fit on one status line
+#5873,T-0012,code,graphics,S,0.75,1.5,1,1.125,Packs sidebar chrome pieces into 2D texture atlas shelves so six-tab atlases fit 8192-pixel GPU texture limits; x1.5 renderer
+#5875,T-C117,code,cleanup,S,0.75,1,1,0.75,Sort map entries by encoded key during save serialization so generated save files are byte-reproducible across runs
+#5876,T-EB53,code,gameplay,M,2,1.5,1,3,Adds opt-in Upgrade Crate Limit skirmish option allowing units to stack multiple Armor Firepower and Speed crates; x1.5 sim internals
+#5878,T-83DE,code,cleanup,M,2,1.5,1,3,Remove dead Forked and Arc simulation wrappers and add generational entity slots; x1.5 sim internals
+#5879,T-83DE,code,cleanup,M,2,1.5,1,3,Flatten cell maps; inline occupancy slot hints; and speed up cell entry and threat scans; x1.5 sim internals
+#5880,T-C117,code,gameplay,M,2,1.5,1,3,Enable Phobos AttachEffect and critical-hit rules in every build behind the runtime switch and implement core combat consumers; x1.5 RE of gamemd code
+#5882,T-83DE,code,cleanup,M,2,1.5,1,3,Extract hot stage and AI-visit SoA columns; compact navigation state; and fuse Phase 2 and 3; x1.5 sim internals
+#5884,T-EB53,code,gameplay,M,2,1.5,1,3,Adds opt-in Extra Upgrade Crates skirmish option enabling Range Rate of Fire and HP crate bonuses with save migration and tests; x1.5 sim internals
+#5885,T-83DE,code,cleanup,M,2,1.5,1,3,Parallelize clean cross-cell moves; turn completions; and batched path installs; x1.5 sim internals
+#5889+#5901+#5907,T-C117,code,tools,S,0.75,1,1,0.75,Show uncommitted local review counts in Docs Atlas and fix review filter counts reset chip and filter group labels
+#5890,T-83DE,code,cleanup,M,2,1.5,1,3,Parallelize steady AI and infantry turns with per-object Ares and Phobos deferral; x1.5 sim internals
+#5892,T-EB53,code,interface,S,0.75,1,1,0.75,Adds two-finger pinch-to-zoom and panning that keeps both map points anchored under the player's fingers
+#5898,T-C117,code,tools,S,0.75,1,1,0.75,Add hash deep links recency sorting a translation coverage matrix and a code-drift health view to Docs Atlas
+#5899,T-83DE,code,cleanup,M,2,1.5,1,3,Optimize entry facts; resting marks; team centers; commander view; and parallel foot approach; x1.5 sim internals
+#5900,T-0012,code,interface,XS,0.25,1,1,0.25,Sets explicit 76dp layout bounds and deferred re-layout so the Touch HUD camera stick never renders full-screen at match start
+#5904,T-83DE,code,cleanup,M,2,1.5,1,3,Optimize A* entry prechecks; fire and scan hot paths; and resting-mark prefetching; x1.5 sim internals
+#5905,T-83DE,code,interface,XL,8,1,1,8,Import standalone Tauri v2 desktop launcher system under integrations/launcher
+#5906,T-83DE,code,tools,S,0.75,1,1,0.75,Fix v0.4.8 release blockers for sparse crate multipliers; retail zone test skips; and Android Gradle daemons
+#5908,T-83DE,code,cleanup,M,2,1.5,1,3,Add hot terrain column; exact angle and distance fast paths; and serial AI/vision/team trims; x1.5 sim internals
+#5909,T-6CC7,code,gameplay,S,0.75,1.5,1,1.125,Thaw fog-frozen buildings on whole-map reveals and restore unmapped fog stamps after resets under Fix Original Gameplay Bugs so revealed buildings regain animations and can be captured; x1.5 sim internals
+#5910,T-83DE,code,interface,XS,0.25,1,1,0.25,Remove redundant command palette button from launcher header while keeping the keyboard shortcut
+#5911,T-C117,code,cleanup,M,2,1.5,1,3,Move slave manager authority from per-entity cache into the world store while preserving legacy save decoding; x1.5 sim internals
+#5912+#5915,T-83DE,code,interface,M,2,1,1,2,Initialize i18n and support --lang in --probe and localize launcher campaign metadata
+#5913+#5914,T-C117,docs,docs,S,0.75,1,1,0.75,Review Extra Upgrade Crates and Upgrade Crate Limit documentation against engine code and add Chinese and German translations
+#5916+#5918,T-C117,docs,docs,S,0.75,1,1,0.75,Review WebM movies and Replay to video documentation against engine code and add Chinese and German translations
+#5917+#5930,T-C117,code,tools,XS,0.25,1,1,0.25,Count extension facets by canonical page and deduplicate default article rows in Docs Atlas
+#5919+#5923,T-C117,docs,docs,S,0.75,1,1,0.75,Review AI mass team phase guard zone no-harvester and lightning storm docs against engine code and add Chinese and German translations
+#5922,T-379F,code,cleanup,S,0.75,1,1,0.75,Move Android Kotlin shell Gradle build and APK workflows to vera20k-shell while keeping native Rust bridges
+#5924,T-83DE,code,interface,S,0.75,1,1,0.75,Add original Special Agent Tanya cover artwork to the launcher login screen and dialog
+#5925,T-83DE,code,multiplayer,M,2,1.5,1,3,Make relay hop renewal make-before-break and absorb lossy-link jitter stalls; x1.5 netcode
+#5926,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Keep client-local selection and control groups non-waking and guard bombed fast paths; x1.5 sim internals
+#5927+#5932,T-C117,code,tools,S,0.75,1,1,0.75,Detect residual sections and synonymous unfinished-scope headings in canonical docs and surface residual badges and filters in Docs Atlas
+#5928,T-83DE,code,cleanup,M,2,1.5,1,3,Add dense projectile and anim stores; slot logic vectors; lock-free entry facts; and cross-crate inlining; x1.5 sim internals
+#5929,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Enable Phobos AllowDamageOnSelf warhead and general self-damage rules at runtime across ground and airborne AOE paths; x1.5 RE of gamemd code
+#5931,T-83DE,code,interface,S,0.75,1,1,0.75,Port 32-second aurora logo hue sync and optional bonus menu music to the desktop launcher
+#5933,T-BDA4,code,graphics,S,0.75,1.5,1,1.125,Fix powered Tesla Coil overlays drawing through raised foreground terrain by matching building body depth; x1.5 renderer
+#5934,T-83DE,code,cleanup,S,0.75,1.5,1,1.125,Move Phobos attach-effect state out of line to keep entity records under size ceilings; x1.5 sim internals
+#5935,T-83DE,code,interface,XS,0.25,1,1,0.25,Scale launcher Yuri emblem up 20 percent in the title logo and application icons
+#5936,T-83DE,code,cleanup,M,2,1.5,1,3,Monomorphize A*; compact entry facts; share threat zone memos; and fix Phase 1 write tracking; x1.5 sim internals
+#5937,T-83DE,docs,docs,S,0.75,1,1,0.75,Reorganize and update modding documentation to match current engine and extension support
+#5938,T-C3E8,code,multiplayer,S,0.75,1.5,1,1.125,Clears a teammate client's pending building placement grid via a transient refusal event after losing a same-frame placement race; x1.5 sim internals
+#5939,T-83DE,code,tools,S,0.75,1,1,0.75,Enforce strict WebView CSP; bundle legal notices; and harden launcher CI bundling
+#5940+#5945,T-83DE,code,interface,M,2,1,1,2,Add orbital contributor and extension credits roll to the launcher with layout cleanup
+#5941+#5960,T-83DE,code,cleanup,M,2,1.5,1,3,Add dense steady-summary column; shrink entity record; preserve steady marks across pure steps; and update record ceiling; x1.5 sim internals
+#5942,T-83DE,code,interface,XS,0.25,1,1,0.25,Set default launcher UI language to Simplified Chinese and normalize language config
+#5943,T-83DE,code,interface,S,0.75,1,1,0.75,Exclude non-1v1 and misparsed maps from the launcher Quick Match map pool
+#5944,T-83DE,code,multiplayer,M,2,1,1,2,Fix launcher-engine compatibility for retail MIX maps; Classic RA2 rooms; bans; and crate options
+#5946,T-83DE,code,cleanup,M,2,1.5,1,3,Add incremental entry facts; lazy fire subjects; O(1) planning tokens; and flat scan batches; x1.5 sim internals
+#5947,T-83DE,code,cleanup,M,2,1.5,1,3,Sync occupancy slot hints; add bitmask ring scans; tombstoned logic vectors; and lazy fire queries; x1.5 sim internals
+#5948,T-83DE,code,multiplayer,M,2,1,1,2,Fix launcher-engine rematch room return; watch grant races; spectator seat choices; and lobby exit
+#5949,T-83DE,code,interface,S,0.75,1,1,0.75,Clean up signed-out launcher login screen and rename labels to VERA 20 000 Online
+#5950+#5951+#5953,T-83DE,code,interface,M,2,1,1,2,Redesign launcher Commander Profile with identity controls; badge showcases; and campaign progress
+#5952,T-592B,code,interface,M,2,1,1,2,Adds an experimental left-side support powers and superweapons sidebar with per-building charge tracking and tooltips
+#5954,T-83DE,code,interface,S,0.75,1,1,0.75,Display a standing VeraBOT open lobby in the launcher when no live games are active
+#5955,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Give Brutal VERA AI one virtual Ore Purifier under AI economy rules; x1.5 sim internals
+#5956,T-83DE,code,interface,XS,0.25,1,1,0.25,Rename unmodded Yuri's Revenge labels from Vanilla to Retail in the launcher
+#5957+#5968+#5971,T-C117,code,cleanup,M,2,1.5,1,3,Move miner records and the unload-active latch from per-entity fields into the world miner store and drop unused scan parameters; x1.5 sim internals
+#5959,T-83DE,code,gameplay,M,2,1.5,1,3,Enable randomized 3-Nighthawk combat infantry drops with AA avoidance for Brutal VERA AI; x1.5 sim internals
+#5961+#5969+#5973,T-C117,code,interface,M,2,1.5,1,3,Enable the Phobos superweapon sidebar in regular builds with UIMD switch gating and add a superweapon-sidebar test map; x1.5 RE of gamemd code
+#5962,T-83DE,code,cleanup,M,2,1,1,2,Extract zero-dependency architecture guards crate and move save repository out of app
+#5963,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Restore bulk slice hashing for planning tokens and fix the gate wire round-trip test; x1.5 sim internals
+#5964,T-C3E8,code,sound,S,0.75,1,1,0.75,Restores intro and lobby music when returning from LAN or online matches instead of leaving the score track playing
+#5965,T-C117,docs,docs,XS,0.25,1,1,0.25,Show selected translation metadata in the Docs Atlas drawer and update the Chinese documentation index page
+#5966,T-83DE,code,multiplayer,M,2,1.5,1,3,Fix Native WOL and Desktop Launcher cross-client multiplayer interoperability and add loose retail map archive digest probing; x1.5 netcode
+#5967,T-379F,code,gameplay,M,2,1,1,2,Allow offline AI-only skirmish matches with an observer seat plus spawn.ini spectator and probe support
+#5970,T-83DE,code,interface,S,0.75,1,1,0.75,Unify the launcher Watch Live credits showcase into one panel with shuffled contributors behind a toggle
+#5972+#5976,T-83DE,code,cleanup,L,4,1.5,1,6,Split monolithic core into layered sim-base sim skirmish-launch net headless play-cli pathfinding and bridge crates; x1.5 sim internals
+#5974,T-C117,code,cleanup,S,0.75,1,1,0.75,Split team script transport and attack actions into child modules to keep the parent action file under the architecture line limit
+#5975,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Enable Phobos semantic Locomotor aliases in regular builds behind the runtime Phobos switch while keeping braced CLSID priority; x1.5 RE of gamemd code
+#5977,T-379F,code,gameplay,L,4,1.5,1,6,Add per-seat Wasm bot modules for computer players across sim saves lobby launch and browser storage with bot tutorial; x1.5 sim internals
+#5978,T-C117,code,tools,XS,0.25,1,1,0.25,Replace an invalid retail map premise in the facing script test with a synthetic scenario script
+#5980,T-379F,docs,docs,XS,0.25,1,1,0.25,Update bilingual bot tutorial so scouted start targets persist until the army arrives or times out
+#5981,T-C3E8,code,interface,S,0.75,1,1,0.75,Displays embedded map thumbnails immediately while HD previews render and validates PNGs to avoid retry loops on corrupt cache files
+#5984,T-C117,code,gameplay,L,4,1.5,1,6,Implement the optional Phobos shield system including absorption respawn warhead chains targeting hooks overlays and save migration; x1.5 RE of gamemd code
+#5985,T-C117,code,tools,S,0.75,1,1,0.75,Build and deploy the docs Atlas in GitHub Pages CI instead of tracking generated files in git
+#5986,T-83DE,code,interface,XS,0.25,1,1,0.25,Increase the launcher base UI scale so 100% matches the previous 130% size
+#5987,T-C117,code,interface,S,0.75,1,1,0.75,Port Phobos BuildingTypeSelectable to every build behind the runtime rules switch
+#5988+#6000,T-83DE,code,tools,S,0.75,1,1,0.75,Update the PR review guard to accept known instruction commits on main without blocking other reviewers
+#5989,T-83DE,code,interface,S,0.75,1,1,0.75,Rename launcher room team tool lists to match VERA Online and prevent horizontal clipping
+#5990+#5991,T-83DE,code,interface,S,0.75,1,1,0.75,Delete undecodable cached map pictures and remember empty map preview boxes instead of retrying every frame
+#5994,T-E319,code,gameplay,S,0.75,1.5,1,1.125,Run Ares warhead detonation effects such as EMP; ion ripples; Iron Curtain and AttachEffect on area damage payloads; x1.5 RE of gamemd code
+#5995,T-C117,code,tools,XS,0.25,1,1,0.25,Remove Phobos Money.Amount from the stock superweapon test fixture so compatibility checks pass
+#5996+#6004,T-C117,code,interface,S,0.75,1,1,0.75,Enable Phobos CenterPauseMenuBackground from UIMD in every build and mark its Atlas docs implemented
+#5997+#6017+#6020,T-83DE,code,cleanup,L,4,1.5,1,6,Extract AI commander and Wasm extension crates above simulation and close internal world fields behind an owner API; x1.5 sim internals
+#5999,T-83DE,code,tools,S,0.75,1,1,0.75,Cache source file digests across cargo_run invocations to cut wrapper overhead per build
+#6001,T-997B,code,gameplay,S,0.75,1.5,1,1.125,Matches retail Red Alert 2 idle turret return; instant spinning-turret snap; and non-crawling prone infantry speed in -ra2 mode; x1.5 RE of gamemd code
+#6003,T-997B,code,gameplay,M,2,1.5,1,3,Matches retail Red Alert 2 allied depot repair; docked-unit box selection; BUILDNGZ.SHP loading; and building type-select in -ra2 mode; x1.5 RE of gamemd code
+#6005+#6011,T-C117,code,interface,S,0.75,1,1,0.75,Enable optional Phobos placement preview in every build behind the runtime switch and normalize its Atlas review hashes
+#6006+#6007,T-83DE,code,tools,S,0.75,1,1,0.75,Cross-build Intel Mac update test binaries on Apple Silicon and run Linux release builds in Ubuntu 22.04 containers on newer runners
+#6008,T-83DE,code,tools,M,2,1,1,2,Bundle and publish the desktop launcher installers alongside the game in dev builds and releases
+#6009,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Port Phobos power plant enhancers to every build with runtime gating test map and map-scaling tooling; x1.5 sim internals
+#6010,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Make Phobos ore spawner rules runtime-switchable with config hashing snapshot migration and a test map; x1.5 sim internals
+#6012,T-83DE,docs,docs,XS,0.25,1,1,0.25,Separate Admins from Maintainers across the main README and all 11 translations
+#6013,T-83DE,code,interface,S,0.75,1,1,0.75,Keep the launcher window hidden until saved settings assets and initial globe frame are ready
+#6014,T-83DE,code,tools,XS,0.25,1,1,0.25,Allow cross-crate tests to substitute building weapon fire callbacks after the crate split
+#6016,T-83DE,code,tools,XS,0.25,1,1,0.25,Add frozen player save fixture for the Phobos ore-spawner save layout
+#6018,T-83DE,code,tools,XS,0.25,1,1,0.25,Enable optimization for workspace build scripts in dev and test profiles
+#6019,T-83DE,code,sound,S,0.75,1,1,0.75,Move shared speaker gate state out of desktop-only audio code so the browser build compiles again
+#6021,T-C117,code,gameplay,M,2,1.5,1,3,Port Phobos jumpjet climb height prediction and OmniFire turning behavior with spatial oracle tests; x1.5 RE of gamemd code
+#6022,T-C117,code,interface,M,2,1.5,1,3,Add Phobos custom insignia with native clearing disguise blink gating overlay rendering and save migration; x1.5 RE of gamemd code
+#6023,T-C117,code,interface,M,2,1.5,1,3,Add Phobos custom PipScale sizes frames and Weeder Tiberium storage pips across overlays and economy; x1.5 RE of gamemd code
+#6025,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Implement Phobos DecloakDamagedTargets across warhead and shield damage paths behind the runtime switch; x1.5 RE of gamemd code
+#6026,T-83DE,code,tools,XS,0.25,1,1,0.25,Bump game core and Android crate versions to 0.4.9 for the next development cycle
+#6027+#6030+#6032+#6034+#6035+#6049+#6069+#6071,T-83DE,code,cleanup,L,4,1.5,1,6,Decouple AI team scripts behind a roster driver trait and extract them into the standalone sim-teams crate; x1.5 sim internals
+#6028,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Implement Phobos UnitPowerDrain to include present non-building units in house power totals; x1.5 RE of gamemd code
+#6029,T-C117,code,graphics,S,0.75,1.5,1,1.125,Implement Phobos RadarInvisibleToHouse in the live minimap radar visibility gate; x1.5 RE of gamemd code
+#6031,T-C117,code,gameplay,M,2,1.5,1,3,Implement Phobos custom falling damage landing cleanup and in-air type-change free fall with integration tests; x1.5 RE of gamemd code
+#6033,T-592B,code,gameplay,L,4,1.5,1,6,Adds experimental per-factory production queues with a bottom production bar and map-selection ordering across factories; x1.5 sim internals
+#6036,T-C117,docs,docs,XS,0.25,1,1,0.25,Document the Wasm Forces domain claim as a deploy-regroup residual in the Phobos AI dehardcode docs
+#6037+#6048,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Implement Phobos AreaGuardRange and MaxGuardRange for unit guard targeting and align oracle tests; x1.5 RE of gamemd code
+#6039,T-C117,code,tools,XS,0.25,1,1,0.25,Restore regression tests for Phobos last-legs keys AIFireSale AIAllToHunt and AIFireSaleDelay
+#6040,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Implement Phobos DisableOveroptimizationInTargeting to prevent early exit during target ring scans; x1.5 RE of gamemd code
+#6041,T-C117,code,tools,S,0.75,1,1,0.75,Enable Phobos INI include and inheritance directives in every build from document data
+#6042,T-C117,code,graphics,S,0.75,1.5,1,1.125,Support Phobos Refinery.UseNormalActiveAnim so refineries can play standard active animation slots; x1.5 RE of gamemd code
+#6043+#6064,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Implement Phobos building initial facing keys and mark the corresponding Atlas docs reviewed and implemented; x1.5 RE of gamemd code
+#6044+#6073,T-C117,code,gameplay,M,2,1.5,1,3,Implement six Phobos AI base-building keys with MCV deploy wall node and behavior tests; x1.5 RE of gamemd code
+#6045,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Add Phobos RevealToAll.Radius support for buildings that reveal the map; x1.5 RE of gamemd code
+#6047,T-C117,code,sound,S,0.75,1,1,0.75,Add Phobos VoicePickup aircraft voice cue for accepted carryall vehicle pickup orders
+#6050,T-C117,code,gameplay,S,0.75,1,1,0.75,Enable Phobos HideIfNoOre.Threshold ore-hiding check behind the runtime switch in every build
+#6053+#6055,T-C117,code,graphics,S,0.75,1,1,0.75,Port Phobos FlyNoWobbles aircraft wobble suppression to the runtime switch and add global-key test coverage
+#6054,T-C117,code,graphics,S,0.75,1,1,0.75,Port Phobos OreGathering custom harvester gather animations to the runtime switch in every build
+#6056,T-947E,code,graphics,S,0.75,1.5,1,1.125,Store terrain snapshot and packed candidate depth buffers as R32Uint bitcast bits so OpenGL compatibility GPUs without float render targets do not panic at startup; x1.5 renderer
+#6059,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Migrate older player saves to the always-enabled Phobos ore-gathering layout and add a frozen save fixture; x1.5 sim internals
+#6060,T-83DE,code,tools,M,2,1,1,2,Support copied game folders in platform app data directories so Linux AppImage and macOS launch without a folder chooser
+#6061,T-C117,code,tools,XS,0.25,1,1,0.25,Add a regression test pinning VERA AI base-defense counts above Ares per-side counts and clarify docs
+#6062+#6063,T-C117,docs,docs,S,0.75,1,1,0.75,Update Atlas front matter review state and translations for Phobos warhead self-damage and alternate FLH docs
+#6065,T-E346,code,graphics,S,0.75,1.5,1,1.125,Resolve NoSpawnAlt WO voxel variants from Image= rather than the section ID to match retail and Ares behavior; x1.5 RE of gamemd code
+#6066+#6086,T-C117,code,gameplay,M,2,1.5,1,3,Port Phobos crate rules including land-only placement vehicle caps reroll chances and HealBaseNoScatter; x1.5 RE of gamemd code
+#6067+#6085,T-C117,code,graphics,M,2,1.5,1,3,Add Phobos warhead animation enhancements and SplashList rules and fix scatter sentinel handling; x1.5 RE of gamemd code
+#6068,T-83DE,code,interface,M,2,1,1,2,Add launcher campaign faction banners theater backdrops and mission art with HUD alignment and VERA 20000 naming
+#6070+#6072+#6075+#6093+#6098+#6100+#6107,T-83DE,code,cleanup,L,4,1,1,4,Refactor client app layers bottom-up into seven disjoint workspace crates from leaf through frontend and close open state slots
+#6074,T-83DE,code,gameplay,M,2,1.5,1,3,Reproduce Phobos AlternateFLHs port lists for six or more ports while keeping five ports when Phobos is off; x1.5 RE of gamemd code
+#6076,T-83DE,code,tools,M,2,1,1,2,Add signed R2 launcher update manifests with one-click self-install and multi-OS launcher CI and version-sync checks
+#6078,T-83DE,code,interface,S,0.75,1,1,0.75,Add seven war-commander portraits to the launcher avatar selector with five-language localizations
+#6079+#6080,T-83DE,code,tools,M,2,1,1,2,Add repository statistics SVG chart across READMEs with static stats page generator and Rust grading skill
+#6081+#6087,T-83DE,code,interface,S,0.75,1,1,0.75,Update the VERA Online login cover artwork and render the emblem and legal notice as native DOM elements
+#6082+#6084,T-83DE,code,cleanup,L,4,1,1,4,Split the launcher frontend monolith and large Rust backend files into typed state views and focused submodules
+#6088,T-83DE,code,interface,reverted,0,1,1,0,Reordered launcher menu music playlist to put Target Position first; later undone by #6094
+#6089,T-83DE,code,gameplay,M,2,1.5,1,3,Fix Skirmish FFA observer map reveal and live FogOfWar visibility for seated spectators; x1.5 sim internals
+#6090,T-83DE,code,gameplay,M,2,1.5,1,3,Make VERA AI ground moves avoid neutral and friendly passive building footprints instead of attacking them; x1.5 sim internals
+#6091,T-83DE,code,sound,S,0.75,1.5,1,1.125,Play mind-control capture and release audio for observers and bind Yuri global superweapon sound references; x1.5 RE of gamemd code
+#6092,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Validate weapon range in batched target scans even when transient reload or cloak fire errors occur first; x1.5 RE of gamemd code
+#6094,T-83DE,code,interface,XS,0.25,1,1,0.25,Restore Claimed by the Void first in the launcher playlist and scale menu music output gain to 50%
+#6095,T-83DE,code,interface,L,4,1,1,4,Add a draggable faction-styled floating Cheat Panel GUI for offline Skirmish and Campaign games
+#6096,T-C117,code,gameplay,M,2,1.5,1,3,Port Phobos airburst projectile splits shrapnel SpawnLaser tracking and weapon-speed gravity; x1.5 RE of gamemd code
+#6101,T-C117,code,graphics,S,0.75,1.5,1,1.125,Port Phobos MissingCameo sidebar fallback rendering to the runtime switch with save migration; x1.5 renderer
+#6104,T-C117,code,graphics,S,0.75,1,1,0.75,Restrict Phobos ArtImageSwap to voxel aircraft matching native behavior and add multilingual docs
+#6105,T-C117,code,gameplay,L,4,1.5,1,6,Port Phobos weeder harvesting side weed counters UseWeeds superweapon charge and veinhole monsters; x1.5 sim internals
+#6106,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Finish Phobos projectile gravity chain including EMP cannon arc pitch and Gravity switch detection; x1.5 RE of gamemd code
+#6108,T-C117,code,graphics,S,0.75,1.5,1,1.125,Port Phobos custom water wakes for locomotor movement grapple victims and sinking hulls; x1.5 RE of gamemd code
+relay#1,T-379F,code,tools,S,0.75,1,1,0.75,Extract standalone relay repository and sync packaging with engine changes
+vera20k-shell@3708b97..172bfd1,T-379F,code,tools,M,2,1,1,2,Configure standalone vera20k-shell repo CI and release signing against separate engine checkout plus NDA policy README
+wasm-sdk#1,T-379F,code,tools,S,0.75,1,1,0.75,Add TypeScript SDK runtime modes memoryBytes helper and 32 KiB delivery area
+wasm-sdk#2+wasm-sdk#4,T-379F,docs,docs,S,0.75,1,1,0.75,Add bilingual English and Chinese wasm-sdk repository README with complete table of all 24 examples
+wasm-sdk#3+wasm-sdk#5,T-379F,docs,docs,S,0.75,1,1,0.75,Update example READMEs and source comments to match the standalone wasm-sdk repository layout
+wasm-sdk#6,T-BDA4,code,tools,L,4,1,1,4,Add the NetWasm C# SDK for VERA20K Wasm mods with typed APIs; project templates and ported example modules
+wasm-sdk#7,T-379F,code,tools,M,2,1,1,2,Extract Node-free build-core.js from TypeScript SDK so both CLI and browser Mod Workshop share compilation logic
+wasm-sdk#8,T-BDA4,code,tools,S,0.75,1,1,0.75,Sync the C# Wasm SDK to the engine RFC 0.5.0 ABI and add a skirmish bot module template
+Wavver20K (private),T-379F,code,tools,private,,,,10,work on private VERA20K mod workshop editor (4 merged PRs since 2026-11-19); AI-valued privately under rubric v1.6 (no per-PR breakdown since code is not public)
+vera20k-launcher (private),T-379F,code,interface,private,,,,123.25,work on private VERA20K web and desktop launcher (125 merged PRs since 2026-11-19); AI-valued privately under rubric v1.6 (no per-PR breakdown since code is not public)
+vera20k-launcher (private),T-BDA4,code,interface,private,,,,3,work on private VERA20K web and desktop launcher (3 merged PRs since 2026-11-19); AI-valued privately under rubric v1.6 (no per-PR breakdown since code is not public)
+vera20k-launcher (private),T-379F,docs,docs,private,,,,1.25,work on private VERA20K web and desktop launcher (16 merged PRs since 2026-11-19); AI-valued privately under rubric v1.6 (no per-PR breakdown since code is not public)
+vera20k-launcher (private),T-83DE,code,tools,private,,,,0.75,work on private VERA20K web and desktop launcher (1 merged PR since 2026-11-19); AI-valued privately under rubric v1.6 (no per-PR breakdown since code is not public)
+vera20k-lobby-server (private),T-379F,code,multiplayer,private,,,,42.75,work on private VERA20K lobby server (39 merged PRs since 2026-11-19); AI-valued privately under rubric v1.6 (no per-PR breakdown since code is not public)
+vera20k-lobby-server (private),T-379F,docs,docs,private,,,,0.25,work on private VERA20K lobby server (23 merged PRs since 2026-11-19); AI-valued privately under rubric v1.6 (no per-PR breakdown since code is not public)
+vera20k-services (private),T-83DE,code,multiplayer,private,,,,37.125,work on private VERA20K online play services (35 merged PRs since 2026-11-19); AI-valued privately under rubric v1.6 (no per-PR breakdown since code is not public)
+vera20k-services (private),T-C3E8,code,multiplayer,private,,,,6,work on private VERA20K online play services (2 merged PRs since 2026-11-19); AI-valued privately under rubric v1.6 (no per-PR breakdown since code is not public)
+vera20k-services (private),T-83DE,docs,docs,private,,,,1.25,work on private VERA20K online play services (19 merged PRs since 2026-11-19); AI-valued privately under rubric v1.6 (no per-PR breakdown since code is not public)
+vera20k-website (private),T-83DE,code,interface,private,,,,20.25,work on private vera20k.org website (21 merged PRs since 2026-11-19); AI-valued privately under rubric v1.6 (no per-PR breakdown since code is not public)
+vera20k-website (private),T-83DE,docs,docs,private,,,,3.75,work on private vera20k.org website (4 merged PRs since 2026-11-19); AI-valued privately under rubric v1.6 (no per-PR breakdown since code is not public)
+adjustment,T-83DE,code,,,,,,-185.5,maintainer-set 677 code (700 total) after review; AI value 862.5
+adjustment,T-379F,code,,,,,,-114.125,maintainer-set 187 code (200 total) after review; AI value 301.125
+adjustment,T-C117,code,,,,,,-111.75,maintainer-set 82 code (100 total) after review; AI value 193.75
+adjustment,T-997B,code,,,,,,10.625,maintainer-set 44 code (48 total) after review; AI value 33.375
