@@ -1,0 +1,409 @@
+item,id,category,type,size,base,difficulty,quality,value,note
+#6051+#6384,T-04BA,code,interface,M,2,1,1,2,Port touch panning and the system keyboard and SD-card saves and settings to Nintendo Switch homebrew
+#6077,T-592B,code,interface,XS,0.25,1,1,0.25,Add an optional setting that groups the digits of the sidebar credits; maintainer set XS because it is a tiny display option
+#6083,T-592B,code,gameplay,S,0.75,1.5,1,1.125,Finish the left support powers bar with correct per-building launches and a new replay version and clean map captures; x1.5 sim internals
+#6097,T-C117,code,gameplay,S,0.75,1,1,0.75,Switch on the already written Phobos InfantryAutoDeploy rule in every build so infantry can deploy by themselves when a target is in reach
+#6099,T-379F,code,gameplay,S,0.75,1.5,1,1.125,Stop Wasm modules that only watch from changing the course of a match; x1.5 sim internals
+#6102+#6137,T-C117,code,interface,S,0.75,1,1,0.75,Make the Phobos TimerBlinkColorScheme colour work in every build and on every battlefield countdown line
+#6103,T-379F,code,interface,S,0.75,1,1,0.75,Draw the Phobos superweapon column on screen instead of far outside the view
+#6109,T-83DE,code,interface,S,0.75,1,1,0.75,Remove leftover demo maps and invented queue counts and fake status rows and fixed season names from the live launcher
+#6110,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Add Phobos DamagedSpeed so mods can set how much damaged vehicles and ships slow down; x1.5 sim internals
+#6111,T-83DE,code,cleanup,M,2,1,1,2,Share one generator for match settings files in the launcher and type its Rust to TypeScript messages and split the regression tests by page
+#6112+#6114,T-C117,code,gameplay,M,2,1.5,1,3,Let AI teams accept Phobos stand-in unit types when recruiting and dropping members and when counting what to build including save conversion; x1.5 RE of gamemd code
+#6113,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Add Phobos paradrop mission settings that choose what infantry and vehicles do after landing for players and the AI; x1.5 RE of gamemd code
+#6115,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Add Phobos Explodes options for whether passengers die in the blast and whether buildings explode while being built or sold; x1.5 RE of gamemd code
+#6116,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Add Phobos custom depth and speed for units that travel underground; x1.5 RE of gamemd code
+#6117,T-83DE,code,cleanup,M,2,1,1,2,Restore failing main checks after several Phobos ports and make vein gas drift deterministic and fix shading in the superweapon sidebar column
+#6119,T-83DE,code,interface,S,0.75,1,1,0.75,Show a launcher online cover picture with the flag patch of the chosen language
+#6120,T-83DE,code,interface,L,4,1,1,4,Add eight launcher languages and follow the system language on first start; maintainer set code size L instead of the per-word translation rate because no native-speaker review is stated
+#6121,T-83DE,code,gameplay,M,2,1.5,1,3,Add a Superweapons tab to the offline cheat panel that grants and recharges and fires any superweapon and restores normal ownership afterwards; x1.5 sim internals
+#6123+#6129,T-83DE,code,tools,S,0.75,1,1,0.75,Fix the build and installer checks and missing cheat panel translations and overlong help lines that blocked the v0.4.9 release
+#6124+#6125+#6126+#6127+#6128+#6131+#6132+#6134,T-C117,docs,docs,S,0.75,1,1,0.75,Review seven Phobos feature pages in three languages against the code and correct their status and wrong descriptions
+#6133+#6143,T-83DE,code,graphics,L,4,1.5,1,6,Correct draw order and depth for sinking ships and harvester effects and voxel shadows and fogged buildings and beams and ground marks in two rounds; x1.5 renderer
+#6136+#6140+#6173,T-379F,code,cleanup,M,2,1,1,2,Cut build dependencies so interface and audio and network code no longer rebuild with every simulation edit
+#6138+#6147+#6148+#6151,T-83DE,code,cleanup,L,4,1,1,4,Finish splitting the client into workspace crates by extracting the online layer and both capture tools and cutting leftover cross-layer dependencies
+#6139,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Let Phobos power plant enhancers also boost the power that units supply; x1.5 RE of gamemd code
+#6141+#6142,T-83DE,code,interface,M,2,1.5,1,3,Show in Planning Mode where selected moving and attacking units are headed even without queued waypoints; x1.5 RE of gamemd code
+#6144,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Add two Phobos options for exact repair step cost and for letting moving units take their next mission; x1.5 RE of gamemd code
+#6145,T-C117,code,gameplay,S,0.75,1,1,0.75,Add Phobos global defaults for warhead scatter prevention and the two mind control line offsets
+#6146+#6149,T-83DE,code,graphics,M,2,1.5,1,3,Draw alpha glows and deploy animations and cloaked mind-control rings and fogged units and per-factory badges from captured frame data so they no longer vanish or crash; x1.5 renderer
+#6150+#6205+#6221,T-83DE,code,tools,S,0.75,1,1,0.75,Shorten release builds by using parallel link-time optimization on three platforms and training the optimizer with the game itself
+#6152,T-83DE,code,cleanup,L,4,1.5,1,6,Split shared simulation state and production and radiation and saves and replays into their own workspace crates; x1.5 sim internals
+#6153,T-83DE,docs,docs,XS,0.25,1,1,0.25,Document the survival leaderboard and player win history in the English and German and Chinese lobby protocol guides
+#6154,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Add Phobos Parasite.AllowWaterExit to control whether parasites may leave their victim on water; x1.5 RE of gamemd code
+#6155,T-C117,code,gameplay,M,2,1.5,1,3,Add Phobos harvester settings for guarding an area and unload amount and load and dump speed and searching for closer ore after unloading; x1.5 RE of gamemd code
+#6156+#6170,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Add Phobos attack approach options for pursuing a moving target and stopping once in range; x1.5 RE of gamemd code
+#6157,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Add Phobos prone speed settings and a land-only option for infantry secondary fire animations with save conversion; x1.5 RE of gamemd code
+#6158,T-C117,code,interface,S,0.75,1,1,0.75,Add Phobos options to place beacons in campaign and skirmish and to replace the oldest beacon when all are used
+#6160,T-83DE,code,tools,XS,0.25,1,1,0.25,Bump all engine and Android and launcher version entries to 0.5.0 for the next development cycle
+#6161,T-83DE,code,interface,M,2,1,1,2,Let the launcher start offline skirmishes with per-factory queues by checking the offline rules and refreshing them after a mismatch
+#6162,T-C117,code,gameplay,M,2,1.5,1,3,Add eight Phobos vehicle deploy keys for facing and directional or reversed animations and terrain limits on where a vehicle may deploy; x1.5 RE of gamemd code
+#6164,T-83DE,code,interface,L,4,1,1,4,Edit the game options and keyboard bindings from the desktop launcher through a new versioned options request that the engine validates and saves
+#6166,T-83DE,code,interface,M,2,1,1,2,Simplify the launcher skirmish and room pages with a bottom action bar and a More Options view and a color picker list and steady scrolling
+#6167+#6175,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Pick a vehicle destruction animation by facing or at random as Phobos does and keep the death details with save conversion; x1.5 RE of gamemd code
+#6168,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Add Phobos Ammo.AddOnDeploy so deploying or undeploying a vehicle changes its ammo; x1.5 RE of gamemd code
+#6169+#6183+#6192,T-83DE,code,tools,M,2,1,1,2,Let two compatible Cargo jobs overlap across worktrees with a fair queue and faster test group selection and fix skipped test filters
+#6171,T-C117,code,gameplay,M,2,1.5,1,3,Add six Phobos keys for how far vehicles tilt and how much they slow down when crushing vehicles or walls; x1.5 RE of gamemd code
+#6172,T-C117,code,gameplay,M,2,1.5,1,3,Add Phobos KeepTargetOnMove so vehicles keep firing at their target while following a move order with range rules and save support; x1.5 RE of gamemd code
+#6174,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Add Phobos sinking settings for which ships sink and how fast and whether a squid drags them down; x1.5 RE of gamemd code
+#6176,T-C117,code,graphics,S,0.75,1.5,1,1.125,Add Phobos turret recoil handling for vehicles and a weapon key that turns recoil off; x1.5 RE of gamemd code
+#6177,T-379F,code,multiplayer,M,2,1.5,1,3,Fix online desyncs caused by map drawing writing to shared simulation state; x1.5 sim internals
+#6178,T-C117,code,gameplay,M,2,1.5,1,3,Keep Phobos zero-speed vehicles fixed in place across movement and firing and let turretless vehicles track targets while reloading; x1.5 RE of gamemd code
+#6179,T-C117,code,interface,S,0.75,1,1,0.75,Add Phobos IFV type selection by weapon mode for the select key and clicks and band selection
+#6180,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Add Phobos FiringForceScatter to control whether attacking aircraft make targeted ground units scatter; x1.5 RE of gamemd code
+#6181,T-372B,code,cleanup,S,0.75,1,1,0.75,Write the log file on its own thread so a slow disk no longer freezes the game
+#6182+#6248,T-C117,code,gameplay,M,2,1.5,1,3,Add Phobos spawn distance and height and map edge choices for spy planes and paradrops and airstrikes including where aircraft retreat; x1.5 RE of gamemd code
+#6184,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Add Phobos options for spawner buildings losing their aircraft without power and for launched missiles aiming at the target cell; x1.5 RE of gamemd code
+#6185+#6370,T-83DE,docs,docs,XS,0.25,1,1,0.25,Rewrite the goal prompt skill so prompts are short and self-contained and name their evidence
+#6186,T-C117,code,gameplay,L,4,1.5,1,6,Port Phobos extended aircraft missions with waypoints and area guard and attack-move and smoother flight and landing approach and handling when no airfield is left; x1.5 RE of gamemd code
+#6187+#6200+#6213+#6226+#6263+#6277+#6375,T-83DE,code,gameplay,XL,8,1.5,1,12,Add Corridor A* group pathfinding that takes vehicles through gaps and bridges in lanes and keeps columns rolling plus a Move Together order; now the default with a switch in match setup; x1.5 sim internals
+#6188,T-C3E8,code,interface,XS,0.25,1,1,0.25,Free the locked cursor while the in-game menu is open
+#6189,T-C3E8,code,interface,M,2,1,1,2,Stop high-rate mice from starving frames and game ticks on Windows; maintainer set M instead of S because fast mice made matches unplayable
+#6190,T-F712,code,interface,M,2,1.5,1,3,Add offline trainer chat commands for ore and money and power and building plus live AI difficulty and income with a Cheat Panel tab; x1.5 sim internals; maintainer set M x1.5 like #6121 because it extends an existing feature
+#6191,T-379F,code,gameplay,S,0.75,1.5,1,1.125,Keep buildings whose hidden-unit marker may still act awake so idle sleep cannot change results; x1.5 sim internals
+#6193,T-C335,code,interface,M,2,1,1,2,Add an optional player-colored outline of the area where the building being placed may stand
+#6194+#6227+#6444+#6445,T-C117,code,gameplay,M,2,1.5,1,3,Complete the Phobos airburst and split projectile port with full child weapons and correct range and scatter and targeting of vehicle-like buildings; x1.5 RE of gamemd code
+#6195+#6222+#6223,T-83DE,code,tools,M,2,1,1,2,Check free space before Cargo cache cleanup and keep recently used caches and add optional macOS storage maintenance for worktrees
+#6197,T-1F0E,code,gameplay,M,2,1.5,1,3,Fix Slave Miners around bridges and cliffs and let them return fire at attackers in range; x1.5 sim internals
+#6198,T-83DE,code,tools,S,0.75,1,1,0.75,Run Wasm modules through the interpreter and add platform fallbacks so the engine compiles for Nintendo Switch homebrew
+#6199,T-83DE,code,interface,L,4,1,1,4,Rework the launcher with a first-run checklist and settings remembered per match mode and saved skirmish rules and a resizable chat column and scaling to window size
+#6201,T-83DE,docs,docs,XS,0.25,1,1,0.25,Move the Linux and Windows test badges and the Bilibili badges in the README and its eleven translations
+#6202+#6209,T-83DE,code,interface,L,4,1,1,4,Keep all game settings in VERA.INI across engine and launcher and installer and Android and import older settings files once and safely
+#6203,T-83DE,code,interface,S,0.75,1,1,0.75,Move Replays from the main menu to the Load Saved Game page
+#6204,T-83DE,code,interface,M,2,1,1,2,Show map download and readiness state beside each player in launcher rooms and keep routine notices out of the chat
+#6206+#6210,T-83DE,code,gameplay,L,4,1.5,1,6,Add VERA AI as a fourth opponent choice with its own scouting and attack planning and ally support and return Brutal to the original Hard AI; x1.5 sim internals
+#6207,T-83DE,code,interface,S,0.75,1,1,0.75,Show the running ranked season before its first result in the launcher and tell loading and failed and empty leaderboards apart
+#6208,T-83DE,code,interface,M,2,1,1,2,Open a clear pause menu with direct Themes and Keyboard buttons and group in-game settings under Game Controls
+#6211,T-83DE,code,maps,M,2,1,1,2,Add a Commander's Choice map list and size and player filters in the game and launcher and find maps inside extracted map packs
+#6214+#6215+#6216+#6217,T-83DE,code,interface,M,2,1,1,2,Make Android camera panning match the zoom level and let players set camera stick and pinch zoom separately and pan the minimap safely and queue build batches
+#6218,T-83DE,code,gameplay,M,2,1.5,1,3,Teach VERA AI to weigh building values and power plants per enemy and to keep attack groups together on one target; x1.5 sim internals
+#6219,T-5D8B,code,interface,M,2,1,1,2,Add optional Android touch gestures for the classic sidebar with aimed force fire and two-finger scrolling
+#6220,T-83DE,code,cleanup,S,0.75,1.5,1,1.125,Narrow aircraft mission inputs and share the fallback airfield lookup to restore the ownership check; x1.5 sim internals
+#6224+#6225+#6236,T-83DE,code,tools,M,2,1,1,2,Coordinate engine and launcher and Android releases in the release skill and add a recovery tool that retries only temporary failures
+#6228,T-83DE,code,tools,XS,0.25,1,1,0.25,Update the launcher test tools Happy DOM and Vitest
+#6229,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Add the Phobos CurleyShuffle override so each aircraft type can choose its attack run movement; x1.5 RE of gamemd code
+#6230+#6237+#6253+#6324,T-C117,code,gameplay,M,2,1.5,1,3,Add Phobos landing and docking and production facings for aircraft per building and dock slot and place the free aircraft of a new helipad at its dock; x1.5 RE of gamemd code
+#6231+#6234+#6235,T-C117,code,tools,S,0.75,1,1,0.75,Show intended differences separately from unfinished work in the Docs Atlas and tag three Phobos pages with them
+#6232+#6239,T-83DE,code,tools,S,0.75,1,1,0.75,Repair the library tests that blocked the v0.5.0 release by compacting draw records and shortening control hints and covering both pathfinders
+#6238,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Add the Phobos IsALoaner setting for aircraft that leave the map after their job; x1.5 RE of gamemd code
+#6240+#6256,T-83DE,code,multiplayer,L,4,1.5,1,6,Let several players command one faction in ordinary rooms and in installed campaign missions with per-player roles and replays; x1.5 netcode
+#6241,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Add Phobos delays between paradrop drops and after the last one including planes that fly straight off the map; x1.5 RE of gamemd code
+#6242,T-379F,code,multiplayer,M,2,1,1,2,Report what a match start would check so launcher rooms can spot mismatched games before launch
+#6244,T-C3E8,code,interface,S,0.75,1,1,0.75,Scroll the Choose Map lists with the mouse wheel in Skirmish and online rooms
+#6245+#6298+#6386,T-C3E8,code,interface,L,4,1,1,4,Redesign the online room roster with status and ready marks and a chat drawer and a start countdown the host can abort
+#6246,T-83DE,code,interface,S,0.75,1,1,0.75,Open dropdowns when players click the selected value and not only the arrow
+#6247,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Keep mind-controlled civilian vehicles protected from automatic guard fire in Red Alert 2 mode; x1.5 RE of gamemd code
+#6249,T-C117,code,gameplay,M,2,1.5,1,3,Let the AI plan up to four buildings ahead when the building queue is on and enable building queue controls at runtime with save conversion; x1.5 sim internals
+#6250,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Add Phobos landing animations for aircraft and a multiplier for how fast crashing aircraft spin; x1.5 RE of gamemd code
+#6251,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Keep enemy units visible under satellite coverage with translucent fog while hostile gap areas stay hidden; x1.5 sim internals
+#6252,T-83DE,code,sound,S,0.75,1,1,0.75,List music tracks supplied only as AUD files in the music menu and read their length
+#6254,T-C117,code,graphics,S,0.75,1,1,0.75,Add the Phobos option that keeps a building at its normal draw depth during its build and sell animation
+#6255,T-83DE,code,gameplay,S,0.75,1,1,0.75,Let players evacuate garrisoned buildings held by a second campaign house they control
+#6257,T-83DE,code,interface,M,2,1,1,2,Align the Choose Map page with roomier titles and directly selectable player counts and readable start markers on crowded maps
+#6258,T-83DE,code,graphics,S,0.75,1.5,1,1.125,Reuse the terrain draw order and light each visible cell once to cut the CPU time spent preparing terrain; x1.5 renderer
+#6259,T-83DE,code,interface,S,0.75,1,1,0.75,Show the restart message and let Quit close the Android app after a finished game file import
+#6260,T-83DE,code,interface,S,0.75,1,1,0.75,Let players browse and download online library maps from Skirmish without signing in
+#6261,T-83DE,code,gameplay,M,2,1.5,1,3,Raise Planning Mode waypoint paths to 20000 units with grouped orders that stay in step across peers and replays; x1.5 sim internals
+#6262,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Add Phobos ConsideredVehicle so a building can count as a vehicle for repair and selection and sale sounds and capture messages; x1.5 RE of gamemd code
+#6264,T-83DE,code,interface,XS,0.25,1,1,0.25,Shorten one Portuguese hint to fit the status line and restore the Android mod dialog build
+#6265,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Keep the driver of a captured Ares vehicle linked to it so both sides of the boarding record agree; x1.5 RE of gamemd code
+#6266,T-83DE,code,graphics,S,0.75,1.5,1,1.125,End the Giant Squid launch animation when it grabs a ship so no second set of tentacles is drawn; x1.5 RE of gamemd code
+#6267,T-83DE,code,tools,S,0.75,1,1,0.75,Reuse the built architecture checker between runs and turn maintenance count limits into warnings
+#6268+#6362,T-C3E8,code,sound,M,2,1,1,2,Play only each edition's own music by default with a Mix Edition Playlists option
+#6269,T-379F,code,gameplay,S,0.75,1,1,0.75,Let a Wasm bot give its own house money and instant production and unlocked prerequisites
+#6270,T-83DE,code,interface,S,0.75,1,1,0.75,Scale the skirmish map-change warning and its buttons with the menu on large displays
+#6271,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Load custom campaign maps whose house entries introduce a country that the rules do not list; x1.5 RE of gamemd code
+#6272+#6312+#6331+#6356,T-64AE,code,gameplay,L,4,1.5,1,6,Add fourteen more fixes under Fix Original Gameplay Bugs for computer harvesters and reactors and bunkers and walls and aircraft pads; x1.5 RE of gamemd code
+#6273,T-83DE,code,tools,XS,0.25,1,1,0.25,Isolate two sign-in tests and make the duplicate relay reply test deterministic
+#6274,T-83DE,code,gameplay,M,2,1.5,1,3,Keep units and buildings that share one name in a mod separate through sidebar production and orders and saves; x1.5 sim internals
+#6275+#6279+#6424+#6487,T-83DE,code,cleanup,XL,8,1.5,1,12,Redesign unit data into dense columns with parallel simulation phases and frame capture so battles with tens of thousands of units run markedly faster; x1.5 sim internals
+#6276,T-379F,code,gameplay,S,0.75,1.5,1,1.125,Hand a stopped Wasm bot's house to the native AI instead of leaving it idle; x1.5 sim internals
+#6278,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Add Phobos SellBuildupLength to set how long the sell animation runs for buildings that turn back into vehicles; x1.5 RE of gamemd code
+#6280,T-372B,code,cleanup,M,2,1.5,1,3,Remove objects from every display layer in constant time to stop freezes in crowded modded battles; x1.5 sim internals
+#6281,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Add Phobos settings for how many Tesla Troopers keep a coil online or overcharge it and how much each one counts; x1.5 RE of gamemd code
+#6282,T-83DE,docs,docs,S,0.75,1,1,0.75,Clarify in three languages which Phobos extensions ship and how the switch works
+#6283,T-83DE,code,gameplay,M,2,1.5,1,3,Let Ares units see and clear shroud beyond ten cells including terrain blocking and fog regrowth and AI scouting; x1.5 RE of gamemd code
+#6284,T-C117,code,sound,S,0.75,1,1,0.75,Add the Phobos option to silence building damage sounds and limit the damaged power plant factor to buildings
+#6285,T-83DE,code,interface,XS,0.25,1,1,0.25,Use the selected map team limit instead of a fixed four in Quick Team Setup
+#6286,T-83DE,code,gameplay,S,0.75,1,1,0.75,Ignore malformed NPatch side wall lists so later walls keep their correct side
+#6287,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Add Phobos damage and fire rate multipliers and wall sounds per garrisoned building and tank bunker; x1.5 RE of gamemd code
+#6288,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Apply Phobos open-topped range bonuses and capture effects only to passengers that really boarded; x1.5 RE of gamemd code
+#6289,T-83DE,code,graphics,S,0.75,1.5,1,1.125,Stop tall city buildings losing their roof or left edge when drawn under Fog of War; x1.5 renderer
+#6290,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Mirror Phobos launch offsets correctly on alternate shots and keep tracked beams aligned as the shooter turns; x1.5 RE of gamemd code
+#6291,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Add Phobos BarracksExitCell so modded barracks can choose where new infantry walk out; x1.5 RE of gamemd code
+#6292,T-83DE,docs,docs,S,0.75,1,1,0.75,Explain macOS installation and where to find the game files across all twelve READMEs
+#6293,T-83DE,code,tools,XS,0.25,1,1,0.25,Restore skirmish replay tests for both modes and check map identity across folders
+#6294,T-EB53,code,interface,M,2,1,1,2,Show small symbols under units for the upgrade crates they hold with a pop-up when one is gained
+#6295,T-83DE,code,tools,XS,0.25,1,1,0.25,Remove retired Phobos and VeraX feature flags from five simulation crates
+#6296,T-C117,code,gameplay,M,2,1.5,1,3,Add Phobos grinder rules for who and what may be recycled with custom sounds and a weapon that fires from earned credits and save support; x1.5 RE of gamemd code
+#6297+#6385+#6390,T-C3E8,code,multiplayer,M,2,1,1,2,Let room hosts turn Auto-ready off so guests accept by hand and call back guests whose game is in the background
+#6299,T-C117,code,gameplay,M,2,1.5,1,3,Add Phobos limits on which units cost-reducing plants discount and which factories speed up production including refunds; x1.5 RE of gamemd code
+#6300,T-C117,code,gameplay,M,2,1.5,1,3,Add Phobos repair speed and amount and cost settings for repair depots and airfields and hospitals and armories; x1.5 RE of gamemd code
+#6301,T-83DE,code,tools,S,0.75,1,1,0.75,Speed up build scripts and test discovery and point the quickstarts to the faster build profile
+#6302,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Land aircraft on their configured pad on modded airfields with more than eight docks; x1.5 RE of gamemd code
+#6303,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Keep wall damage and crater layout intact when a map adds a building with the same name; x1.5 RE of gamemd code
+#6304,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Keep Ares building effects active while temporal attacks hide only their animations; x1.5 RE of gamemd code
+#6305,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Stop full custom infantry harvesters from digging a second load and unify where their ore is stored; x1.5 sim internals
+#6306,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Apply Phobos per-target warhead effects on special impacts such as Ivan bombs and mind control and temporal hits; x1.5 RE of gamemd code
+#6308,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Add Phobos building options for charging before each burst shot and attack waypoints and cloning without power; x1.5 RE of gamemd code
+#6309,T-64AE,code,tools,S,0.75,1,1,0.75,Speed up the headless match tool by hashing the game state only for the observations it reports
+#6310,T-64AE,code,cleanup,S,0.75,1.5,1,1.125,Run parallel simulation work on the calling thread when only one worker exists so headless matches stop stalling; x1.5 sim internals
+#6311,T-83DE,code,interface,M,2,1,1,2,Keep launcher dropdowns and color pickers open while lobby updates and scrolling happen in the background
+#6313,T-64AE,code,gameplay,M,2,1.5,1,3,Let VERA AI time and aim its own paratrooper drops at weak spots or in defense of its base; x1.5 sim internals
+#6314+#6323,T-83DE,code,tools,M,2,1,1,2,Rename the desktop launcher with clean upgrades on Windows and Linux and give both macOS installers new artwork and layout
+#6315,T-64AE,code,gameplay,M,2,1.5,1,3,Make VERA AI keep a home guard while attacking and post anti-aircraft units where enemy aircraft struck; x1.5 sim internals
+#6316,T-64AE,code,gameplay,M,2,1.5,1,3,Make VERA AI place new refineries beside ore its other refineries do not serve; x1.5 sim internals
+#6317,T-64AE,code,gameplay,S,0.75,1.5,1,1.125,Make VERA AI count each house firepower and firing rate when it weighs a fight; x1.5 sim internals
+#6318,T-64AE,code,gameplay,S,0.75,1.5,1,1.125,Make VERA AI land transports already at sea when a land route to the enemy opens; x1.5 sim internals
+#6319,T-EB53,code,interface,reverted,0,1,1,0,Observer statistics panel with tables and graphs for watchers and replays; removed two days later
+#6320,T-64AE,code,gameplay,M,2,1.5,1,3,Make VERA AI keep dogs and other disguise detectors guarding its key buildings against enemy spies; x1.5 sim internals
+#6321+#6373,T-C117,code,gameplay,M,2,1.5,1,3,Port Phobos tank bunker improvements with centred docking and safer exits and a state delay and a key that lets more vehicles enter; x1.5 RE of gamemd code
+#6322,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Add Phobos BuildingRadioLink.SyncOwner to choose whether docked units change sides with a captured building; x1.5 RE of gamemd code
+#6325,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Add Phobos global and per-building retry delays for armed buildings on guard; x1.5 RE of gamemd code
+#6326,T-C117,code,graphics,S,0.75,1.5,1,1.125,Add Phobos idle and firing and low-power frame blocks for SHP building turrets; x1.5 RE of gamemd code
+#6327+#6347,T-83DE,code,interface,S,0.75,1,1,0.75,Give the desktop launcher its own icon set sized natively for Windows and Linux and macOS
+#6328,T-EB53,code,interface,M,2,1,1,2,Add zoom reset and attack-move mode and deselect buttons to the Android command bar
+#6333,T-C117,code,gameplay,M,2,1.5,1,3,Add Phobos building DeployFire so buildings can fire at their own cell on command and an option to hide alpha glows during buildup; x1.5 RE of gamemd code
+#6334+#6376+#6380,T-C117,code,gameplay,L,4,1.5,1,6,Port Phobos terrain object extensions covering animation and death effects and damaged and crumbling frames plus passable or buildable terrain and minimap colour and palettes; x1.5 RE of gamemd code
+#6335,T-83DE,code,interface,S,0.75,1,1,0.75,Show newly added skirmish maps without a restart and remove the VeraX leftovers and the Phobos test watermark
+#6336,T-64AE,code,interface,M,2,1,1,2,Scroll every open drop-down and the saved-game and movie and replay and LAN lists with the mouse wheel
+#6337+#6659+#6664,T-64AE,code,gameplay,M,2,1.5,1,3,Improve VERA AI build order and power reserve and refinery timing and air strike routes and anti-air kiting and shore expansion; x1.5 sim internals; maintainer set M instead of L for small measured gain
+#6338,T-64AE,code,interface,M,2,1,1,2,Show the installed Chinese edition's own game text for Simplified Chinese and convert Traditional text when needed
+#6339,T-83DE,code,multiplayer,M,2,1,1,2,Tell players when edited or damaged original art archives are why a multiplayer match refused to start
+#6340,T-64AE,code,gameplay,S,0.75,1.5,1,1.125,Keep Phobos object counting off in games without Phobos so loaded saves stay identical to uninterrupted play; x1.5 sim internals
+#6341,T-64AE,code,interface,XS,0.25,1,1,0.25,Rename the Health Bars choices and help text for what they show in all languages
+#6344,T-379F,code,multiplayer,S,0.75,1.5,1,1.125,Stop slow browser pages from ending a match as disconnected when the player leaves; x1.5 netcode
+#6345,T-C3E8,code,multiplayer,S,0.75,1,1,0.75,Let the browser play gateway accept relays listed by name and keep matches connected when an address changes
+#6346,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Stop the AI training new spy watchers during a raid and use the real guard range and plan posts faster; x1.5 sim internals
+#6348+#6399+#6401+#6432+#6603,T-83DE,code,multiplayer,L,4,1,1,4,Make online matches watchable live by default with spectator chat and passworded watching and show all running games in the lobby; with texts in 12 languages
+#6349,T-379F,code,tools,S,0.75,1,1,0.75,Use the game folder a launcher names before checking settings so Windows launches stop failing
+#6351+#6354+#6662+#6663,T-64AE,code,gameplay,M,2,1.5,1,3,Stop computer-only rules from overriding bot orders for captures and base defense and allied targets and Construction Yard packing; x1.5 sim internals
+#6352,T-64AE,code,tools,M,2,1,1,2,Let the headless benchmark seat Wasm bots and report each bot result and budget use
+#6353,T-64AE,code,gameplay,M,2,1.5,1,3,Give Wasm bot seats the player's economy without the hidden computer income and refund and starting money bonuses; x1.5 sim internals
+#6355,T-64AE,code,gameplay,M,2,1.5,1,3,Make VERA AI place tech buildings away from enemies and ships and wall them in; x1.5 sim internals
+#6357,T-64AE,code,gameplay,M,2,1.5,1,3,Make VERA AI treat routes cut by mendable bridges or breakable walls as reachable instead of switching to an island plan; x1.5 sim internals
+#6358,T-64AE,code,gameplay,M,2,1.5,1,3,Let Wasm modules give computer units Planning Mode waypoint paths and loops with save support; x1.5 sim internals
+#6359,T-64AE,code,gameplay,S,0.75,1,1,0.75,Let Wasm modules read whether bridges stand and react when one collapses
+#6360+#6665,T-64AE,code,gameplay,M,2,1.5,1,3,Make VERA AI fill IFVs only with infantry worth more aboard than on foot; x1.5 sim internals
+#6361,T-64AE,code,gameplay,M,2,1.5,1,3,Improve VERA AI on island maps with better fleet targets and unit saving and naval anti-aircraft and leaner bases; x1.5 sim internals
+#6363,T-64AE,code,gameplay,S,0.75,1.5,1,1.125,Fix Wasm module random draws that returned a constant for very wide ranges; x1.5 sim internals
+#6364,T-64AE,code,gameplay,M,2,1.5,1,3,Make VERA AI send each harvester to the safest and most profitable ore field; x1.5 sim internals
+#6365,T-64AE,code,gameplay,S,0.75,1.5,1,1.125,Let VERA AI garrison civilian buildings in Red Alert 2 mode and rate enemy garrisons correctly; x1.5 sim internals
+#6366,T-64AE,code,gameplay,S,0.75,1.5,1,1.125,Stop VERA AI from spending defense money on tank bunkers it never fills; x1.5 sim internals
+#6367,T-C117,code,gameplay,M,2,1.5,1,3,Port Phobos Iron Curtain and Force Shield options for organic targets and extra tint and keeping the effect through deployment; x1.5 RE of gamemd code
+#6371,T-C117,code,gameplay,M,2,1.5,1,3,Port Phobos chrono teleport options for sparkle timing and warp delays and per-type warp animation lists; x1.5 RE of gamemd code
+#6372,T-83DE,code,multiplayer,S,0.75,1,1,0.75,Let rooms with Auto-ready off start without every guest having to accept the final settings a second time
+#6374,T-83DE,code,cleanup,S,0.75,1,1,0.75,Give external spawn launch modules and logs and docs neutral names and retire an unused setup script
+#6377,T-83DE,code,multiplayer,M,2,1.5,1,3,Track clock drift and link jitter in online pacing so long matches stop stuttering for players with fast clocks; x1.5 netcode
+#6378,T-C117,code,gameplay,L,4,1.5,1,6,Raise the overlay type limit from 255 to 65535 across maps and rendering and export and saves and add Phobos adjacent wall damage; x1.5 sim internals
+#6382+#6388+#6409+#6457+#6462+#6606,T-83DE,code,interface,L,4,1,1,4,Add shareable Play Profiles that switch menus and rules and controls with mod-supplied profiles and Basic and Advanced menus and safe saving
+#6383,T-83DE,code,multiplayer,M,2,1,1,2,Let the browser gateway learn relays from the lobby so new ones reach browser players without a deploy
+#6387,T-83DE,code,interface,S,0.75,1,1,0.75,Make the Choose Map search box clickable with a caret and editing keys while typing anywhere still searches
+#6389,T-83DE,docs,docs,guide,2,1,1,2,Add a step-by-step guide to hosting a relay from setup through updates and retirement
+#6391+#6394+#6398+#6404,T-83DE,code,gameplay,L,4,1.5,1,6,Extend the Wasm module API with unit micro routines and refused-order events and control group and rules reads and budget checks; x1.5 sim internals
+#6396,T-83DE,code,gameplay,S,0.75,1,1,0.75,Keep Wasm bots chosen in the Skirmish menu instead of silently falling back to the built-in AI
+#6397+#6481,T-83DE,code,gameplay,M,2,1.5,1,3,Keep the AI building queue in base-plan order and within its power budget so it no longer builds itself into low power; x1.5 sim internals
+#6402,T-83DE,code,gameplay,M,2,1,1,2,Add an optional Unit Rebalance toggle for Skirmish and multiplayer that buffs three Soviet vehicles
+#6403,T-83DE,code,gameplay,M,2,1,1,2,Let mods and launch files switch Phobos on and enable its eight engine bug fixes whenever it runs
+#6405,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Allow clicking and box-selecting buildings that straddle the edge of the playable map; x1.5 RE of gamemd code
+#6406,T-83DE,code,interface,S,0.75,1,1,0.75,Hide the duplicate window frame on the Deepin Linux desktop
+#6407,T-83DE,code,graphics,M,2,1.5,1,3,Draw walls with house-colour pixels in the right player colour for stock Yuri walls and modded walls; x1.5 renderer
+#6408+#6414,T-83DE,code,multiplayer,M,2,1.5,1,3,Stop local input and client modules and drawing code from changing shared match state and causing desyncs and guard against it happening again; x1.5 sim internals
+#6410+#6419+#6561+#6604,T-83DE,code,interface,S,0.75,1,1,0.75,Add an optional slot for player co-pilot modules in offline games with isolated storage and order limits; its menus and bundled module were later hidden; maintainer set S instead of M because the menus were hidden again before release
+#6411,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Extend the optional Unit Rebalance with Tank Destroyer buffs and homing missiles that track moving targets; x1.5 sim internals
+#6412,T-4A5F,code,cleanup,M,2,1.5,1,3,Keep aircraft and drone spawn state in one world-owned store instead of a second copy on each object; x1.5 sim internals
+#6413,T-83DE,code,cleanup,S,0.75,1,1,0.75,Repair the workspace test build and clear compiler warnings and stale feature gates across every build variant
+#6415,T-E8FF,code,tools,XS,0.25,1,1,0.25,Add a read-only check that lists launcher game modes VERA does not support; maintainer set XS instead of S because nothing in the game uses it yet
+#6416+#6434+#6437,T-83DE,code,multiplayer,L,4,1.5,1,6,Let live spectators fast-forward to the current moment and watch in Observer Mode with complete visibility and working input and chat; x1.5 netcode
+#6417,T-C117,code,gameplay,M,2,1.5,1,3,Add Phobos targeting delays per side and unit type for AI and human players plus spreading of first target scans; x1.5 RE of gamemd code
+#6418,T-83DE,code,gameplay,L,4,1.5,1,6,Coordinate allied VERA AI players with shared build-up and joint attacks and mutual base defense without sharing hidden enemy information; x1.5 sim internals
+#6420,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Add the Phobos setting that converts delivered ore to a chosen type at storage refineries; x1.5 RE of gamemd code
+#6421,T-E1DF,docs,docs,translation,13.23,1,1,13.23,Translate VERA's interface text into Ukrainian: about 8820 source words
+#6422,T-83DE,code,cleanup,M,2,1.5,1,3,Cut VERA AI thinking time and frame spikes by analyzing each computer player in parallel over shared map data; x1.5 sim internals
+#6423,T-C117,code,graphics,S,0.75,1.5,1,1.125,Add Phobos options for fire particle rotation and gas drift speed; x1.5 RE of gamemd code
+#6425,T-C117,code,gameplay,M,2,1.5,1,3,Port Phobos voxel debris limits plus trailers and splashes and warhead effects when debris lands; x1.5 RE of gamemd code
+#6426,T-C117,code,graphics,M,2,1.5,1,3,Add Phobos turret and multi-part and height-scaled voxel shadows plus the fixed voxel light source; x1.5 renderer
+#6427,T-C117,code,gameplay,M,2,1.5,1,3,Let mind-controlled MCVs deploy and pack up while keeping their controller and choose who sees radial range indicators; x1.5 RE of gamemd code
+#6429,T-C117,code,tools,XS,0.25,1,1,0.25,Repair two unit drawing tests that were failing on main
+#6430,T-83DE,code,graphics,S,0.75,1.5,1,1.125,Keep combined voxel shadows within their buffer and gun shadows visible on shorter animations; x1.5 renderer
+#6433,T-C117,code,gameplay,M,2,1.5,1,3,Port Phobos per-type drop pod overrides for flight and landing and weapon and artwork; x1.5 RE of gamemd code
+#6435,T-E346,code,interface,S,0.75,1,1,0.75,Add a Quick Team Setup action that gives computer players the map starts in order
+#6438,T-C117,code,graphics,S,0.75,1.5,1,1.125,Add Phobos electric bolt options for hidden strands and arc detail and duration and muzzle tracking and draw depth; x1.5 RE of gamemd code
+#6439,T-C117,code,gameplay,M,2,1.5,1,3,Add Phobos weapon settings for random reload delay and disk laser radius and separate ambient damage warheads; x1.5 RE of gamemd code
+#6440+#6441,T-C117,code,gameplay,M,2,1.5,1,3,Add Phobos weapon firing options for FireOnce reset and charge turret delays and aircraft passenger drops plus tracked muzzle animations and laser depth; x1.5 RE of gamemd code
+#6442,T-592B,code,interface,M,2,1,1,2,Add optional widescreen campaign loading pages with a start prompt and faction-colored mission text
+#6443,T-C117,code,graphics,S,0.75,1.5,1,1.125,Add Phobos warhead options for combat light chance and detail level and black flashes; x1.5 RE of gamemd code
+#6447,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Add the Kratos option that lets computer players keep allied targets; x1.5 RE of gamemd code
+#6448,T-83DE,code,interface,reverted,0,1,1,0,Remove the observer statistics panel and graphs that #6319 had added
+#6449,T-83DE,code,gameplay,L,4,1.5,1,6,Fix about 30 serious regressions after v0.5.0 across simulation and save consistency and spectating and shadows and VERA AI and menus; x1.5 sim internals
+#6450,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Add the Phobos option that limits warhead screen shake to explosions near the local view; x1.5 RE of gamemd code
+#6451,T-83DE,code,interface,S,0.75,1,1,0.75,Browse the Choose Map list with the Up and Down arrow keys while typing still edits the search
+#6452,T-83DE,code,interface,S,0.75,1,1,0.75,Restore a localized OK button on every Skirmish Game Options page
+#6453,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Complete Phobos warhead animations with radiation-site detonations and correct random draw order and saved creation intervals; x1.5 RE of gamemd code
+#6454,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Add Phobos warhead debris animations and per-type debris limits and conventional water handling; x1.5 RE of gamemd code
+#6455+#6460,T-C117,code,gameplay,L,4,1.5,1,6,Port Kratos animation damage control and debris water behaviour and voxel debris with owner credit; x1.5 RE of gamemd code
+#6456,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Add Phobos warhead settings that scale or override how strongly explosions rock vehicles; x1.5 RE of gamemd code
+#6458+#6459,T-83DE,code,multiplayer,M,2,1,1,2,Keep host rules and ready settings and computer seats when an online room changes host in the launcher; also fix spectator pause and replay settings
+#6461,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Add Phobos warhead conditions on target health and veterancy and neutral ownership before effects apply; x1.5 RE of gamemd code
+#6463,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Add Phobos parasite options for particles and culling targets and custom squid grapple animations; x1.5 RE of gamemd code
+#6464,T-83DE,code,multiplayer,S,0.75,1,1,0.75,Let the lobby check a registered relay through the browser gateway before players come online and explain relay setup
+#6465,T-C117,code,gameplay,M,2,1.5,1,3,Let mobile units extend the build area as Kratos base nodes for players and the computer; x1.5 RE of gamemd code
+#6466+#6473+#6594,T-83DE,code,graphics,M,2,1.5,1,3,Make battlefield wheel zoom smooth and tunable with steady rendering and a clean stop at the map edges; x1.5 renderer
+#6467,T-C117,docs,docs,S,0.75,1,1,0.75,Split the long Kratos page into feature pages in three languages and add missing Chinese translations
+#6468,T-83DE,code,interface,S,0.75,1,1,0.75,Add an opt-in launcher setting that sends anonymous counts of opens and update steps and fatal online game exits
+#6469,T-83DE,code,multiplayer,S,0.75,1.5,1,1.125,Measure blocked network time and foreground frame gaps and peak unit counts in the optional online finish report; x1.5 netcode
+#6470,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Add nine Phobos warhead overrides for Jumpjet movement of lifted targets; x1.5 RE of gamemd code
+#6471,T-C117,code,interface,M,2,1,1,2,Draw Kratos health text labels on units and buildings as values or percentages or custom digit art
+#6474,T-C117,code,gameplay,M,2,1.5,1,3,Add Phobos armour and firepower scaling for temporal weapons and stacking modes for psychedelic warheads; x1.5 RE of gamemd code
+#6475+#6477+#6479,T-83DE,code,multiplayer,M,2,1.5,1,3,Let browser players join matches across relays and play with standard desktop builds from the same source; x1.5 netcode
+#6476,T-C117,code,gameplay,M,2,1.5,1,3,Add Phobos mind-control threat delay and nonprovocative warheads and berserk effects on allies; x1.5 RE of gamemd code
+#6478,T-83DE,code,interface,S,0.75,1,1,0.75,Show the Ares campaign mission list when a mod enables it through an included interface file
+#6480,T-83DE,code,sound,S,0.75,1,1,0.75,Try compatible 48 kHz audio output on Linux before falling back to 44.1 kHz
+#6482,T-83DE,code,interface,S,0.75,1,1,0.75,Keep edge scrolling from shaking the camera while it follows a unit
+#6483,T-83DE,code,interface,S,0.75,1,1,0.75,Add West vs East and North vs South team splits by map position to launcher Skirmish
+#6484,T-83DE,code,interface,S,0.75,1,1,0.75,Offer Random Allies and Random Soviets as country choices in launcher Skirmish
+#6485,T-83DE,code,interface,S,0.75,1,1,0.75,Add an optional Toggle Power keyboard shortcut for offline campaigns and Skirmish
+#6486,T-83DE,code,gameplay,M,2,1,1,2,Add an optional production queue limit of 50 to 1000 orders for offline Skirmish
+#6488,T-83DE,code,interface,S,0.75,1,1,0.75,Hide sidebar shortcuts that are not active and stop their saved keys from being taken silently
+#6489,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Stop frozen construction yards from spending credits while keeping paid progress when gameplay fixes are enabled; x1.5 sim internals
+#6490+#6493+#6508+#6515+#6530+#6536,T-C117,code,cleanup,M,2,1.5,1,3,Trim pathfinding and combat and trigger bookkeeping in very large battles with unchanged results; x1.5 sim internals
+#6494,T-C117,code,interface,M,2,1.5,1,3,Show Kratos rolling damage and repair numbers with text or art styles fed by the damage step; x1.5 sim internals
+#6496,T-C117,code,interface,M,2,1,1,2,Show the Kratos build-range preview as lines or cells or custom art while placing a building
+#6497+#6506+#6507,T-C117,code,gameplay,L,4,1.5,1,6,Port Phobos animation extensions for spawned fires and water impacts and weapon damage and attachment and crater ore and detached sounds; x1.5 RE of gamemd code
+#6498,T-379F,code,tools,L,4,1,1,4,Load mods and maps from encrypted archives through a launcher-supplied Wasm decoder on desktop and browser and Android
+#6501,T-57FD,code,tools,S,0.75,1,1,0.75,Add regression tests for an amphibious demolition unit crossing water and planting its charge; maintainer set S instead of XS because it holds three tests like #5066
+#6502,T-57FD,code,tools,XS,0.25,1,1,0.25,Add a regression test for harvesters returning to work after their refinery is lost and rebuilt
+#6503,T-57FD,code,tools,XS,0.25,1,1,0.25,Skip foot-mission comparison tests with a clear message when the local rules files are not the reference copies
+#6504,T-83DE,code,cleanup,S,0.75,1.5,1,1.125,Restore the single-threaded browser build and share one rule set between serial and parallel pathfinding queues; x1.5 sim internals
+#6505+#6544+#6573+#6597,T-83DE,code,cleanup,L,4,1.5,1,6,Split unit storage and turn order into separate crates and give each simulation and menu and online system control of only the state it uses; restores loading of v0.4.9 saves; x1.5 sim internals
+#6509+#6534+#6537+#6625+#6724+#6732,T-379F,code,cleanup,L,4,1.5,1,6,Split entity state and stores and movement and combat code out of the simulation runtime into lower crates for faster builds; x1.5 sim internals
+#6510,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Complete Phobos shields so they survive type changes and healers target units with damaged shields; x1.5 RE of gamemd code
+#6511,T-C117,code,gameplay,M,2,1.5,1,3,Port Kratos aircraft pitch while climbing or diving plus spawned aircraft launch and landing directions; x1.5 RE of gamemd code
+#6513,T-C117,code,interface,S,0.75,1,1,0.75,Restore the mouse cursor after loading a save from the main menu when a mission ended with input locked
+#6514,T-EB53,code,gameplay,S,0.75,1.5,1,1.125,Let units of a player-controlled house enter its allies' transports and buildings as campaign missions expect; x1.5 RE of gamemd code
+#6516+#6540,T-C117,code,gameplay,S,0.75,1.5,1,1.125,Let players unload transports and deploy units of a second campaign house by clicking them; x1.5 RE of gamemd code
+#6519,T-EB53,code,interface,S,0.75,1,0.75,0.5625,Make the launcher accept whole pasted invite messages and explain where to paste an invite link; x0.75 maintainer rework (53% of source lines)
+#6522+#6621,T-C117,code,graphics,M,2,1.5,1,3,Add Phobos animation palettes and tiled drawing and cloaked translucency and restore building animation colours; x1.5 renderer
+#6523+#6524+#6526,T-83DE,docs,docs,S,0.75,1,1,0.75,Refresh the README status and platform notes and remove the Bilibili badges across all 12 languages
+#6529+#6602,T-83DE,code,sound,M,2,1,1,2,Follow audio device changes on desktop and recover cleanly when the sound device is lost
+#6533,T-C117,code,tools,XS,0.25,1,1,0.25,Let driverless test scenes run computer teams without scripts instead of stopping a debug build
+#6539,T-83DE,code,cleanup,XS,0.25,1,1,0.25,Move large loading states to the heap so Linux debug tests stop overflowing the stack
+#6560,T-83DE,docs,docs,S,0.75,1,1,0.75,Document every room rule in the lobby protocol and add texts in 14 languages explaining why a room is unranked
+#6589,T-379F,code,interface,XS,0.25,1,1,0.25,Fix the Android build and open the keyboard on the Play Profiles page
+#6592,T-1D2F,code,interface,M,2,1,1,2,Group the random-map options into six tabs so nothing pages or scrolls
+#6593,T-83DE,code,gameplay,L,4,1.5,1,6,Match the original game more closely in selection and cursors and orders and radar pings and tooltips and unit deploy and docking behavior; x1.5 RE of gamemd code
+#6595+#6598,T-83DE,code,graphics,M,2,1.5,1,3,Reduce draw calls and uploads for shadows and health bars and cloaked units and steady frames with identical pictures; x1.5 renderer
+#6596+#6615+#6616+#6617+#6618,T-83DE,code,graphics,L,4,1.5,1,6,Smooth the battlefield at every zoom level with filtered terrain and sprites and vehicles and continuous lighting while 100% stays pixel-exact; x1.5 renderer
+#6599,T-83DE,code,tools,XS,0.25,1,1,0.25,Fix a release build break from a debug-only check
+#6600,T-83DE,code,interface,S,0.75,1,1,0.75,Give long notice dialogs a taller box so text is not squeezed and shorten include error messages
+#6601,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Keep disabled queue keys from switching Phobos on and show the right cursor for mod superweapons that reuse stock actions; x1.5 RE of gamemd code
+#6605+#6626,T-83DE,code,tools,M,2,1,1,2,Give optional content decoder modules time and memory limits and a bounded cache and keep signed Mac builds from being killed when they run
+#6610,T-83DE,code,graphics,M,2,1.5,1,3,Scale health bars and labels and status markers and floating numbers smoothly with units and buildings while zooming; x1.5 renderer
+#6611,T-83DE,code,graphics,L,4,1.5,1,6,Fade lamp and radiation light smoothly across the ground on every battlefield while keeping a hint of the classic tile pattern; x1.5 renderer
+#6612,T-83DE,code,gameplay,M,2,1.5,1,3,Apply Ares impact-spawned infantry ownership and shared-artwork building palettes and legacy superweapon cursor settings; x1.5 RE of gamemd code
+#6613,T-83DE,code,tools,XS,0.25,1,1,0.25,Bump engine and Android and launcher versions to 0.5.1 for the release
+#6614,T-BFAD,code,cleanup,XS,0.25,1,1,0.25,Remove a leftover diagnostic that scanned every object and filled the log when a house could build nothing
+#6619+#6622,T-83DE,code,tools,S,0.75,1,1,0.75,Fix 0.5.1 release blockers in library tests and ARM64 Linux profiling builds and shorten overlong status hints in 11 languages
+#6620,T-83DE,docs,docs,XS,0.25,1,1,0.25,Replace the shared README header picture with new parachutist artwork across all 12 language versions
+#6623,T-C117,code,cleanup,S,0.75,1,1,0.75,Share one reader for packaged multiplayer map entries between the map list and duel map check
+#6624,T-C117,code,interface,S,0.75,1,1,0.75,Derive six-tab sidebar counts and the active tab from one owner instead of two
+#6627,T-C117,docs,docs,XS,0.25,1,1,0.25,Fix outdated paths and commands in docs and build cache help text
+#6628,T-83DE,code,graphics,S,0.75,1.5,1,1.125,Hide pickup crates and their shadows on unseen ground when translucent fog is enabled; x1.5 renderer
+#6629,T-83DE,code,multiplayer,M,2,1.5,1,3,Adjust online game speed in smaller steps from sustained player load and recover faster after short stalls; x1.5 netcode
+#6630,T-BFAD,code,cleanup,XS,0.25,1,1,0.25,Keep the list of supported map file extensions in one place for map listing and lookup; maintainer set XS because players see no difference
+#6642,T-C117,code,graphics,S,0.75,1.5,1,1.125,Bring back damage smoke on yellow and red health objects right after loading a save; x1.5 sim internals
+#6651,T-BFAD,code,cleanup,S,0.75,1,1,0.75,Look up each viewer once per fog regrowth sweep instead of once per map cell; maintainer set x1.0 because the issue already named the cause and the fix
+#6653,T-83DE,code,multiplayer,M,2,1.5,1,3,Retry lost peer timing requests before a match starts and cancel starts that would leave only one player; x1.5 netcode
+#6655+#6727+#6733,T-83DE,code,gameplay,M,2,1.5,1,3,Queue formation lines in Planning Mode with Z and F and show each unit its own route including after loading a save; x1.5 sim internals
+#6656,T-83DE,code,graphics,M,2,1.5,1,3,Cut drawing time in crowded battles by drawing vehicle parts from one instance and skipping hidden bodies; x1.5 renderer; maintainer set M instead of L because the large gains need very big armies at wide zoom
+#6660,T-64AE,code,gameplay,S,0.75,1.5,1,1.125,Let units VERA AI captures reach its own Grinder or Bio Reactor instead of being ordered elsewhere; x1.5 sim internals
+#6661,T-64AE,code,gameplay,S,0.75,1.5,1,1.125,Make VERA AI claim each nearby civilian building with one soldier before filling any; x1.5 sim internals
+#6667,T-64AE,code,gameplay,S,0.75,1.5,1,1.125,Make the VERA AI army wait at the edge of its base between attacks instead of out in the field; x1.5 sim internals
+#6668,T-64AE,code,gameplay,M,2,1.5,1,3,Make VERA AI expand to second and third bases at safe remote ore fields from about minute eight; x1.5 sim internals
+#6669,T-C117,code,graphics,S,0.75,1,1,0.75,Stop typing on-screen messages from doubling battlefield redraws and slowing the game
+#6670,T-64AE,code,gameplay,S,0.75,1.5,1,1.125,Make VERA AI build land units during raids and rebuild a lost barracks early and keep manned bunkers; x1.5 sim internals
+#6672,T-BFAD,code,gameplay,S,0.75,1.5,1,1.125,Make Lightning Storms and bridge explosions work in Red Alert 2 mode when Ares rules are on; x1.5 RE of gamemd code
+#6675,T-BFAD,code,cleanup,S,0.75,1,0.75,0.5625,Avoid scanning every object when the AI picks harvesters and when Planning Mode paths are drawn; x0.75 maintainer rework (64% of source lines); maintainer set x1.0 because the issue already named the cause and the fix
+#6677,T-1D2F,code,graphics,S,0.75,1.5,1,1.125,Remove black dots between HD ground tiles at in-between zoom levels; x1.5 renderer
+#6678,T-BFAD,code,cleanup,S,0.75,1,1,0.75,Use precomputed animation lookups for vehicles and aircraft instead of a name search per object each frame; maintainer set x1.0 because the issue already named the cause and the fix
+#6681,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Track airborne units on the full map span so anti-air ships and blasts pick the correct aircraft; x1.5 sim internals
+#6682,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Check Iron Curtain protection before blast damage falloff so small blasts and nearby aircraft are handled correctly; x1.5 RE of gamemd code
+#6683,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Clear trees behind infantry when a Magnetron drops a vehicle so the vehicle lands instead of crashing; x1.5 RE of gamemd code
+#6684,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Measure armor and firepower crate range to the center of a building foundation instead of its bib; x1.5 RE of gamemd code
+#6685,T-83DE,code,gameplay,XS,0.25,1.5,1,0.375,Time hover vehicle bobbing and landing from the stored scenario identity so it stays consistent; x1.5 sim internals
+#6686+#6687,T-83DE,code,maps,M,2,1.5,1,3,Keep orders and rally points and exported terrain and start positions correct past column 999 on Colossal maps; x1.5 sim internals
+#6688,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Keep the original selection priority in control groups so centering a mixed group no longer drops infantry; x1.5 RE of gamemd code
+#6689,T-83DE,code,multiplayer,M,2,1,1,2,Ask the host before a map switch removes room guests or moves them to spectator seats
+#6690,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Place each house base and support units together at match start and try allocated edge cells first; x1.5 RE of gamemd code
+#6691,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Cancel production in sidebar button order when several prerequisites are lost at once; x1.5 RE of gamemd code
+#6692,T-83DE,code,maps,S,0.75,1.5,1,1.125,Stop random-map land growth at the last eligible cell so sea maps match the original generator; x1.5 RE of gamemd code
+#6693,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Remove occupants trapped in a destroyed garrison so they no longer block victory or hold unit slots; x1.5 sim internals
+#6694,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Measure the whole low bridge before demolition so the gap opens at its middle; x1.5 RE of gamemd code
+#6695,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Keep pathfinding working on fragmented maps with more than 65535 movement regions; x1.5 sim internals
+#6696,T-83DE,code,interface,S,0.75,1,1,0.75,Center the camera correctly on very large selected or starting armies on big maps
+#6697,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Make vehicles wait inside a tunnel until the exit is clear instead of emerging through trees or crushing miners; x1.5 sim internals
+#6698,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Keep airstrike markers when another unit is stopped and finish Stop orders for aircraft lost at map edges; x1.5 sim internals
+#6699,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Keep queued jumpjet destinations when power loss or warp freezes the unit so it resumes afterwards; x1.5 sim internals
+#6700,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Refuse repair and attack clicks on ships that have already sunk below the waterline cutoff; x1.5 sim internals
+#6701,T-83DE,code,maps,S,0.75,1,1,0.75,Write recruitment permissions into exported maps so neutral defenders behave the same after loading
+#6702+#6719,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Discard infantry placed on missing map cells and retire stray guards beyond the map while keeping legal edge positions; x1.5 RE of gamemd code
+#6703,T-83DE,docs,docs,XS,0.25,1,1,0.25,Document how repeated relay probe failures affect routes for new matches
+#6704,T-83DE,code,maps,S,0.75,1,1,0.75,Reset omitted neutral settings when opening a saved random map so no extra neutral buildings appear
+#6705,T-83DE,code,maps,S,0.75,1.5,1,1.125,Choose random-map uphill ramp sites in the original order so plateaus open on the intended side; x1.5 RE of gamemd code
+#6706,T-83DE,code,gameplay,M,2,1,1,2,Let each skirmish slot choose Westwood or VERA AI directly and remove the Original AI toggle from menus and profiles and launcher
+#6707,T-C117,code,tools,XS,0.25,1,1,0.25,Add a regression test for armed buildings turning when a missile hits them and drop an outdated note
+#6708+#6714+#6721,T-83DE,code,multiplayer,M,2,1,1,2,Keep players and spectators and computer seats consistent as online rooms change map or mode or lose members
+#6709,T-83DE,code,interface,S,0.75,1,1,0.75,Recall camera bookmarks at the correct height on sloped terrain
+#6710,T-83DE,code,interface,M,2,1,1,2,Move online campaign selection into Choose Map and rebuild the campaign room with mission briefings and faction emblems; maintainer set M instead of L because the campaigns could already be played
+#6711,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Show Ivan bomb clocks and the disarm cursor to houses late in large rosters and to player-controlled campaign houses; x1.5 sim internals
+#6712,T-83DE,code,maps,S,0.75,1.5,1,1.125,Place authored craters and scorch marks in map order including on slopes and under overlays; x1.5 RE of gamemd code
+#6713,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Keep queued aircraft when airfield space drops and block only new purchases; x1.5 RE of gamemd code
+#6715,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Count Planning Mode capacity correctly for houses beyond the first 32 and preserve it in saves; x1.5 sim internals
+#6716,T-83DE,code,interface,M,2,1,1,2,Keep lobby commands out of match chat and beacon labels and leave input-method text editable until Enter
+#6717,T-83DE,code,tools,XS,0.25,1,1,0.25,Bump engine and Android and launcher versions to 0.5.2 for the release
+#6718,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Update the local selection when Planning Mode routes join or close so the next order reaches the intended units; x1.5 RE of gamemd code
+#6720,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Round the elevation sight bonus as the original does so units on high plateaus reveal the correct area; x1.5 RE of gamemd code
+#6723,T-C117,code,cleanup,S,0.75,1.5,1,1.125,Use owner and structure indexes for computer house strategy checks instead of walking every object; x1.5 sim internals
+#6725,T-83DE,code,triggers,M,2,1.5,1,3,Run offline selection triggers as each unit is selected so ownership and route changes apply before the next one; x1.5 sim internals
+#6726+#6729,T-83DE,code,interface,M,2,1,1,2,Group game types and online maps in Choose Map and add terrain thumbnails and player counts and short titles to the list
+#6730,T-1D2F,code,graphics,S,0.75,1.5,1,1.125,Let HD art packs replace the voxel guns on buildings with their own pictures and animation; x1.5 renderer
+#6731,T-379F,code,gameplay,S,0.75,1,1,0.75,Let Wasm modules read which bot plays each house and its status and difficulty
+#6734,T-1D2F,code,graphics,M,2,1.5,1,3,Tilt HD vehicle pictures with the ground on slopes by reprojecting them from the vehicle model; x1.5 renderer
+#6735,T-83DE,code,tools,S,0.75,1,1,0.75,Start one fresh game after a macOS update and log the restart so failed relaunches can be traced
+#6736,T-83DE,docs,docs,XS,0.25,1,1,0.25,Invite testers and translators and mapmakers and coders to the project Discord across all 12 READMEs
+#6737,T-83DE,code,graphics,S,0.75,1.5,1,1.125,Match animation names regardless of capitalization so custom effects draw with their own palettes and shadows; x1.5 renderer
+#6738,T-83DE,code,multiplayer,M,2,1,1,2,Offer Reconnect to Match when the launcher restarts after an interruption and return the player to the original seat
+#6739,T-83DE,code,tools,M,2,1,1,2,Share one Android library between game and map previews and compress fonts and translations to nearly halve the app size
+#6740,T-83DE,code,graphics,M,2,1.5,1,3,Load HD map previews straight into a compact scene to cut peak memory on desktop and Android; x1.5 renderer
+#6743,T-83DE,code,gameplay,S,0.75,1.5,1,1.125,Fix a crash that stopped campaigns with pre-garrisoned buildings from loading; x1.5 sim internals
+#6749,T-83DE,code,multiplayer,XS,0.25,1,1,0.25,Default new online and LAN rooms and Quick Match to 60 FPS game speed instead of 45
+relay#2,T-379F,code,multiplayer,S,0.75,1,1,0.75,Sync the standalone relay with the engine for lagging player notices; safer connection renewal and updated crates
+vera20k-migrate@9b85ef9..677fdef,T-BDA4,code,tools,M,2,1,1,2,Add a desktop tool that converts saves both ways between engine versions 0.4.0 and 0.5.2 for Windows macOS and Linux; maintainer set M instead of L because the game already upgrades old saves itself
+vera20k-shell#1,T-04BA,code,interface,L,4,1,1,4,Add the Nintendo Switch homebrew shell with its own window and input backend runtime graphics patches and build tooling
+vera20k-shell#3,T-83DE,code,interface,S,0.75,1,1,0.75,Let the engine save the imported Android game folder in VERA.INI so existing preferences survive
+vera20k-shell#4,T-83DE,code,interface,S,0.75,1,1,0.75,Keep finger gestures working on Android pen displays by giving the pen sole control until it lifts
+vera20k-shell#5,T-83DE,code,interface,XS,0.25,1,1,0.25,Hide the on-screen camera stick in Android battles when the player turns it off
+vera20k-shell#6,T-83DE,code,interface,S,0.75,1,1,0.75,Add single batch and endless production choices to the Android build drawer in 13 languages
+vera20k-shell#8,T-83DE,code,tools,S,0.75,1,1,0.75,Load Android map previews from the shared game library so the test APK drops from 179 to 96 MB
+wasm-sdk#9+wasm-sdk#11,T-83DE,code,tools,M,2,1,1,2,Add faction-independent AutoPlay bot and co-pilot Wasm examples with an in-game settings panel and update the Rust SDK to RFC 0.6.7; maintainer set M instead of L because these are example modules
+wasm-sdk#10,T-83DE,code,tools,S,0.75,1,1,0.75,Bring the TypeScript SDK up to RFC 0.6.7 with routines; order and query helpers and tests
+wasm-sdk#12,T-3C9F,code,tools,S,0.75,1,1,0.75,Refactor the C# SDK public API to spans and typed enums to avoid temporary arrays and unsafe pointers
+wasm-sdk#13,T-BDA4,code,tools,S,0.75,1,1,0.75,Upgrade the C# SDK examples and templates to NetWasm 0.17.0 and lower its new SIMD comparisons to scalar Wasm
+wasm-sdk#16,T-BDA4,code,tools,XS,0.25,1,1,0.25,Pin the C# SDK toolchain version in one shared file instead of every project
+wasm-sdk@4273671..f7ba08a,T-BDA4,code,tools,M,2,1,1,2,Split the TypeScript SDK from a new npm project generator and prepare the Rust and TypeScript SDKs for public package registries
+wasm-sdk@d1af80f..39bd1c0,T-BDA4,code,tools,M,2,1,1,2,Sync the C# SDK with RFC 0.6.2; add searches that resume across frames; memory settings and a shared library in the mod template
+wasm-sdk@f658926,T-BDA4,code,tools,XS,0.25,1,1,0.25,Update C# event comparisons in examples and tests for typed enums
+Wavver20K (private),T-379F,code,tools,private,,,,1.5,work on private VERA20K mod workshop editor (2 merged PRs since 2026-12-11); AI-valued privately under rubric v1.6 (no per-PR breakdown since code is not public)
+vera20k-launcher (private),T-379F,code,interface,private,,,,21.25,work on private VERA20K web and desktop launcher (27 merged PRs since 2026-12-11); AI-valued privately under rubric v1.6 (no per-PR breakdown since code is not public)
+vera20k-launcher (private),T-379F,docs,docs,private,,,,0.25,work on private VERA20K web and desktop launcher (4 merged PRs since 2026-12-11); AI-valued privately under rubric v1.6 (no per-PR breakdown since code is not public)
+vera20k-lobby-server (private),T-379F,code,multiplayer,private,,,,14,work on private VERA20K lobby server (13 merged PRs since 2026-12-11); AI-valued privately under rubric v1.6 (no per-PR breakdown since code is not public)
+vera20k-lobby-server (private),T-379F,docs,docs,private,,,,0.25,work on private VERA20K lobby server (6 merged PRs since 2026-12-11); AI-valued privately under rubric v1.6 (no per-PR breakdown since code is not public)
+vera20k-services (private),T-83DE,code,multiplayer,private,,,,33.875,work on private VERA20K online play services (34 merged PRs since 2026-12-11); AI-valued privately under rubric v1.6 (no per-PR breakdown since code is not public)
+vera20k-services (private),T-83DE,docs,docs,private,,,,1,work on private VERA20K online play services (21 merged PRs since 2026-12-11); AI-valued privately under rubric v1.6 (no per-PR breakdown since code is not public)
+vera20k-services (private),T-C3E8,code,multiplayer,private,,,,2.75,work on private VERA20K online play services (2 merged PRs since 2026-12-11); AI-valued privately under rubric v1.6 (no per-PR breakdown since code is not public)
+vera20k-website (private),T-83DE,code,interface,private,,,,4.75,work on private vera20k.org website (4 merged PRs since 2026-12-11); AI-valued privately under rubric v1.6 (no per-PR breakdown since code is not public)
+vera20k-website (private),T-83DE,docs,docs,private,,,,2,work on private vera20k.org website (1 merged PR since 2026-12-11); AI-valued privately under rubric v1.6 (no per-PR breakdown since code is not public)
+adjustment,T-C117,code,,,,,,-118.25,maintainer-set 68 code (70 total) after review; AI value 186.25
+adjustment,T-E1DF,docs,,,,,,-5.23,maintainer-set 8 after review; AI value 13.23
+adjustment,T-EB53,code,,,,,,-1.6875,maintainer-set 4 after review; AI value 5.6875
+adjustment,T-1F0E,code,,,,,,1,maintainer-set 4 after review; AI value 3

@@ -192,3 +192,28 @@ date,id,tibtre,category,notes
 2026-12-11,T-F3DD,2,docs,1 PR (#4828); value 2 (valuations/2026-12-11.csv; rubric v1.6)
 2026-12-11,T-57FD,1,docs,2 PRs (#5118 #5121); value 1 (valuations/2026-12-11.csv; rubric v1.6)
 2026-12-11,T-46EC,0.5,docs,1 PR (#5134); value 0.25 (valuations/2026-12-11.csv; rubric v1.6)
+2026-12-21,T-83DE,392,code,182 items from 257 PRs (#6109 to #6749; each listed in the valuations file); plus vera20k-shell#3 vera20k-shell#4 vera20k-shell#5 vera20k-shell#6 vera20k-shell#8 wasm-sdk#9 wasm-sdk#11 wasm-sdk#10; private VERA20k repos: vera20k-services (34 PRs) and vera20k-website (4 PRs); value 392.125 (valuations/2026-12-21.csv; rubric v1.6)
+2026-12-21,T-64AE,68,code,32 items from 41 PRs (#6272 to #6670; each listed in the valuations file); value 68.125 (valuations/2026-12-21.csv; rubric v1.6)
+2026-12-21,T-C117,68,code,97 items from 124 PRs (#6097 to #6723; each listed in the valuations file); AI value 186.25 (valuations/2026-12-21.csv; rubric v1.6); maintainer-set 68 (70 total) after review
+2026-12-21,T-379F,62.5,code,14 items from 21 PRs (#6099 to #6732; each listed in the valuations file); plus relay#2; private VERA20k repos: Wavver20K (2 PRs) and vera20k-launcher (27 PRs) and vera20k-lobby-server (13 PRs); value 62.25 (valuations/2026-12-21.csv; rubric v1.6)
+2026-12-21,T-C3E8,14.5,code,7 items from 12 PRs (#6188 #6189 #6244 #6245 #6268 #6297 #6298 #6345 #6362 #6385 #6386 #6390); private VERA20k repos: vera20k-services (2 PRs); value 14.5 (valuations/2026-12-21.csv; rubric v1.6)
+2026-12-21,T-1D2F,7.5,code,4 PRs (#6592 #6677 #6730 #6734); value 7.25 (valuations/2026-12-21.csv; rubric v1.6)
+2026-12-21,T-BDA4,7.5,code,vera20k-migrate@9b85ef9..677fdef wasm-sdk#13 wasm-sdk#16 wasm-sdk@4273671..f7ba08a wasm-sdk@d1af80f..39bd1c0 wasm-sdk@f658926; value 7.25 (valuations/2026-12-21.csv; rubric v1.6)
+2026-12-21,T-04BA,6,code,1 item from 2 PRs (#6051 #6384); plus vera20k-shell#1; value 6 (valuations/2026-12-21.csv; rubric v1.6)
+2026-12-21,T-1F0E,4,code,1 PR (#6197); AI value 3 (valuations/2026-12-21.csv; rubric v1.6); maintainer-set 4 after review
+2026-12-21,T-372B,4,code,2 PRs (#6181 #6280); value 3.75 (valuations/2026-12-21.csv; rubric v1.6)
+2026-12-21,T-EB53,4,code,5 PRs (#6294 #6319 #6328 #6514 #6519); AI value 5.6875 (valuations/2026-12-21.csv; rubric v1.6); maintainer-set 4 after review
+2026-12-21,T-592B,3.5,code,3 PRs (#6077 #6083 #6442); value 3.375 (valuations/2026-12-21.csv; rubric v1.6)
+2026-12-21,T-BFAD,3.5,code,6 PRs (#6614 #6630 #6651 #6672 #6675 #6678); value 3.6875 (valuations/2026-12-21.csv; rubric v1.6)
+2026-12-21,T-4A5F,3,code,1 PR (#6412); value 3 (valuations/2026-12-21.csv; rubric v1.6)
+2026-12-21,T-F712,3,code,1 PR (#6190); value 3 (valuations/2026-12-21.csv; rubric v1.6)
+2026-12-21,T-5D8B,2,code,1 PR (#6219); value 2 (valuations/2026-12-21.csv; rubric v1.6)
+2026-12-21,T-C335,2,code,1 PR (#6193); value 2 (valuations/2026-12-21.csv; rubric v1.6)
+2026-12-21,T-57FD,1.5,code,3 PRs (#6501 #6502 #6503); value 1.25 (valuations/2026-12-21.csv; rubric v1.6)
+2026-12-21,T-3C9F,1,code,wasm-sdk#12; value 0.75 (valuations/2026-12-21.csv; rubric v1.6)
+2026-12-21,T-E346,1,code,1 PR (#6435); value 0.75 (valuations/2026-12-21.csv; rubric v1.6)
+2026-12-21,T-E8FF,0.5,code,1 PR (#6415); value 0.25 (valuations/2026-12-21.csv; rubric v1.6)
+2026-12-21,T-83DE,9.5,docs,11 items from 14 PRs (#6153 to #6736; each listed in the valuations file); private VERA20k repos: vera20k-services (21 PRs) and vera20k-website (1 PR); value 9.5 (valuations/2026-12-21.csv; rubric v1.6)
+2026-12-21,T-E1DF,8,docs,1 PR (#6421); AI value 13.23 (valuations/2026-12-21.csv; rubric v1.6); maintainer-set 8 after review
+2026-12-21,T-C117,2,docs,3 items from 10 PRs (#6124 #6125 #6126 #6127 #6128 #6131 #6132 #6134 #6467 #6627); value 1.75 (valuations/2026-12-21.csv; rubric v1.6)
+2026-12-21,T-379F,0.5,docs,private VERA20k repos: vera20k-launcher (4 PRs) and vera20k-lobby-server (6 PRs); value 0.5 (valuations/2026-12-21.csv; rubric v1.6)
