@@ -32,7 +32,7 @@ BALANCES = HERE / "BALANCES.md"
 VALUATIONS = HERE / "valuations"
 DONATIONS = HERE / "DONATIONS.csv"
 # The smallest amount paid out, in euros (RULES.md).
-PAYOUT_LIMIT = Decimal(20)
+PAYOUT_LIMIT = Decimal(40)
 
 # How BALANCES.md names each valuation `type` and each ledger category.
 WORK_NAMES = {

@@ -68,43 +68,68 @@ Generated from [`LEDGER.csv`](LEDGER.csv) - 218 grant(s), 6180 tibtre in circula
 
 ## Owed from donations
 
-Generated from [`DONATIONS.csv`](DONATIONS.csv) - 81.70 euros shared out, 29.67 paid, 52.03 still owed. A payout is made once someone is owed at least 20 euros.
+Generated from [`DONATIONS.csv`](DONATIONS.csv) - 734.40 euros shared out, 29.67 paid, 704.73 still owed. A payout is made once someone is owed at least 40 euros.
 
 | Contributor | Share (euros) | Paid (euros) | Owed (euros) | Ready to pay |
 |---|---|---|---|---|
-| libi | 11.14 | 0.00 | 11.14 |  |
-| 1372704087 | 8.99 | 0.00 | 8.99 |  |
-| Krisztiaan | 6.49 | 0.00 | 6.49 |  |
-| EncoreAlpha | 5.64 | 0.00 | 5.64 |  |
-| 996666925 | 3.45 | 0.00 | 3.45 |  |
-| HaoJun0823 | 2.55 | 0.00 | 2.55 |  |
-| DavidTanner | 2.51 | 0.00 | 2.51 |  |
-| baixiong443 | 2.08 | 0.00 | 2.08 |  |
-| CCDawn | 2.02 | 0.00 | 2.02 |  |
-| AdrianLuo-X | 1.78 | 0.00 | 1.78 |  |
-| flitting | 1.55 | 0.00 | 1.55 |  |
-| ckbk456 | 1.16 | 0.00 | 1.16 |  |
-| iamapig120 | 0.95 | 0.00 | 0.95 |  |
-| ckbk123 | 0.38 | 0.00 | 0.38 |  |
-| 1152207863 | 0.31 | 0.00 | 0.31 |  |
-| adamanteye | 0.15 | 0.00 | 0.15 |  |
-| jamesulip | 0.15 | 0.00 | 0.15 |  |
-| luckyvermeil | 0.15 | 0.00 | 0.15 |  |
-| Flactine | 0.12 | 0.00 | 0.12 |  |
-| himhp | 0.11 | 0.00 | 0.11 |  |
-| yeungtuzi | 0.08 | 0.00 | 0.08 |  |
-| spy442299 | 0.04 | 0.00 | 0.04 |  |
-| hathlife | 0.03 | 0.00 | 0.03 |  |
-| icharge | 0.03 | 0.00 | 0.03 |  |
-| jhaizhou-ops | 0.03 | 0.00 | 0.03 |  |
-| yychatgpt0521-oss | 0.03 | 0.00 | 0.03 |  |
-| ain-soph | 0.02 | 0.00 | 0.02 |  |
-| Dave-he | 0.02 | 0.00 | 0.02 |  |
-| 928274 | 0.01 | 0.00 | 0.01 |  |
-| deftdawg | 0.01 | 0.00 | 0.01 |  |
-| jarvis-jhk | 0.01 | 0.00 | 0.01 |  |
-| munument1 | 0.01 | 0.00 | 0.01 |  |
-| VVoidV | 0.01 | 0.00 | 0.01 |  |
-| wenrui1245 | 0.01 | 0.00 | 0.01 |  |
-| wulusai2333 | 0.01 | 0.00 | 0.01 |  |
-| zzzzzzzh321 | 29.67 | 29.67 | 0.00 |  |
+| hrusten | 163.17 | 0.00 | 163.17 | yes |
+| libi | 137.97 | 0.00 | 137.97 | yes |
+| zzzzzzzh321 | 108.23 | 29.67 | 78.56 | yes |
+| 1372704087 | 66.79 | 0.00 | 66.79 | yes |
+| HaoJun0823 | 30.95 | 0.00 | 30.95 |  |
+| EncoreAlpha | 30.67 | 0.00 | 30.67 |  |
+| Krisztiaan | 23.17 | 0.00 | 23.17 |  |
+| 996666925 | 18.35 | 0.00 | 18.35 |  |
+| ain-soph | 18.19 | 0.00 | 18.19 |  |
+| spy442299 | 12.45 | 0.00 | 12.45 |  |
+| icharge | 10.26 | 0.00 | 10.26 |  |
+| DavidTanner | 8.97 | 0.00 | 8.97 |  |
+| CCDawn | 8.67 | 0.00 | 8.67 |  |
+| hathlife | 8.57 | 0.00 | 8.57 |  |
+| jhaizhou-ops | 8.47 | 0.00 | 8.47 |  |
+| baixiong443 | 7.44 | 0.00 | 7.44 |  |
+| iamapig120 | 7.21 | 0.00 | 7.21 |  |
+| yychatgpt0521-oss | 6.98 | 0.00 | 6.98 |  |
+| AdrianLuo-X | 6.35 | 0.00 | 6.35 |  |
+| Dave-he | 5.98 | 0.00 | 5.98 |  |
+| flitting | 5.52 | 0.00 | 5.52 |  |
+| ckbk456 | 4.14 | 0.00 | 4.14 |  |
+| jarvis-jhk | 3.98 | 0.00 | 3.98 |  |
+| munument1 | 3.09 | 0.00 | 3.09 |  |
+| deftdawg | 2.99 | 0.00 | 2.99 |  |
+| Flactine | 2.01 | 0.00 | 2.01 |  |
+| wulusai2333 | 1.90 | 0.00 | 1.90 |  |
+| VVoidV | 1.70 | 0.00 | 1.70 |  |
+| POCTlK | 1.59 | 0.00 | 1.59 |  |
+| 928274 | 1.50 | 0.00 | 1.50 |  |
+| Fisheatingcats | 1.39 | 0.00 | 1.39 |  |
+| ckbk123 | 1.37 | 0.00 | 1.37 |  |
+| wenrui1245 | 1.20 | 0.00 | 1.20 |  |
+| 1152207863 | 1.10 | 0.00 | 1.10 |  |
+| yeungtuzi | 0.97 | 0.00 | 0.97 |  |
+| Diauo | 0.79 | 0.00 | 0.79 |  |
+| icdada | 0.79 | 0.00 | 0.79 |  |
+| leosnake2208 | 0.79 | 0.00 | 0.79 |  |
+| lixueming123 | 0.79 | 0.00 | 0.79 |  |
+| Marukon | 0.79 | 0.00 | 0.79 |  |
+| PoemCat | 0.70 | 0.00 | 0.70 |  |
+| OuterCloud | 0.60 | 0.00 | 0.60 |  |
+| adamanteye | 0.55 | 0.00 | 0.55 |  |
+| jamesulip | 0.55 | 0.00 | 0.55 |  |
+| luckyvermeil | 0.55 | 0.00 | 0.55 |  |
+| himhp | 0.41 | 0.00 | 0.41 |  |
+| bl4ck291 | 0.40 | 0.00 | 0.40 |  |
+| hamad-saif | 0.40 | 0.00 | 0.40 |  |
+| hsyysy | 0.40 | 0.00 | 0.40 |  |
+| zcql | 0.40 | 0.00 | 0.40 |  |
+| AIRsLight | 0.30 | 0.00 | 0.30 |  |
+| ToyosatomiminoMiko | 0.30 | 0.00 | 0.30 |  |
+| frg2089 | 0.20 | 0.00 | 0.20 |  |
+| liaowake | 0.20 | 0.00 | 0.20 |  |
+| noobtech777 | 0.20 | 0.00 | 0.20 |  |
+| TC999 | 0.20 | 0.00 | 0.20 |  |
+| tyrad | 0.20 | 0.00 | 0.20 |  |
+| xmanter | 0.20 | 0.00 | 0.20 |  |
+| zhonglijiezhao | 0.20 | 0.00 | 0.20 |  |
+| SITUVNgcd | 0.10 | 0.00 | 0.10 |  |
+| trufflolz | 0.10 | 0.00 | 0.10 |  |
