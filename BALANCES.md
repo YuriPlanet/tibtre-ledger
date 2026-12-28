@@ -72,16 +72,16 @@ Generated from [`DONATIONS.csv`](DONATIONS.csv) - 734.40 euros shared out, 29.67
 
 | Contributor | Share (euros) | Paid (euros) | Owed (euros) | Ready to pay |
 |---|---|---|---|---|
-| hrusten | 163.17 | 0.00 | 163.17 | yes |
 | libi | 137.97 | 0.00 | 137.97 | yes |
+| hrusten | 135.62 | 0.00 | 135.62 | yes |
 | zzzzzzzh321 | 108.23 | 29.67 | 78.56 | yes |
 | 1372704087 | 66.79 | 0.00 | 66.79 | yes |
+| spy442299 | 40.00 | 0.00 | 40.00 | yes |
 | HaoJun0823 | 30.95 | 0.00 | 30.95 |  |
 | EncoreAlpha | 30.67 | 0.00 | 30.67 |  |
 | Krisztiaan | 23.17 | 0.00 | 23.17 |  |
 | 996666925 | 18.35 | 0.00 | 18.35 |  |
 | ain-soph | 18.19 | 0.00 | 18.19 |  |
-| spy442299 | 12.45 | 0.00 | 12.45 |  |
 | icharge | 10.26 | 0.00 | 10.26 |  |
 | DavidTanner | 8.97 | 0.00 | 8.97 |  |
 | CCDawn | 8.67 | 0.00 | 8.67 |  |
