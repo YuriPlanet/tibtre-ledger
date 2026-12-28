@@ -68,7 +68,7 @@ Generated from [`LEDGER.csv`](LEDGER.csv) - 218 grant(s), 6180 tibtre in circula
 
 ## Owed from donations
 
-Generated from [`DONATIONS.csv`](DONATIONS.csv) - 734.40 euros shared out, 29.67 paid, 704.73 still owed. A payout is made once someone is owed at least 40 euros.
+Generated from [`DONATIONS.csv`](DONATIONS.csv) - 734.40 euros shared out, 69.67 paid, 664.73 still owed. A payout is made once someone is owed at least 40 euros.
 
 | Contributor | Share (euros) | Paid (euros) | Owed (euros) | Ready to pay |
 |---|---|---|---|---|
@@ -76,7 +76,6 @@ Generated from [`DONATIONS.csv`](DONATIONS.csv) - 734.40 euros shared out, 29.67
 | hrusten | 135.62 | 0.00 | 135.62 | yes |
 | zzzzzzzh321 | 108.23 | 29.67 | 78.56 | yes |
 | 1372704087 | 66.79 | 0.00 | 66.79 | yes |
-| spy442299 | 40.00 | 0.00 | 40.00 | yes |
 | HaoJun0823 | 30.95 | 0.00 | 30.95 |  |
 | EncoreAlpha | 30.67 | 0.00 | 30.67 |  |
 | Krisztiaan | 23.17 | 0.00 | 23.17 |  |
@@ -133,3 +132,4 @@ Generated from [`DONATIONS.csv`](DONATIONS.csv) - 734.40 euros shared out, 29.67
 | zhonglijiezhao | 0.20 | 0.00 | 0.20 |  |
 | SITUVNgcd | 0.10 | 0.00 | 0.10 |  |
 | trufflolz | 0.10 | 0.00 | 0.10 |  |
+| spy442299 | 40.00 | 40.00 | 0.00 |  |
